@@ -13,6 +13,7 @@ Selected engineering case studies and educational labs covering RTL design, FPGA
 - [Chip Lab IDE](projects/05-chip-lab-ide/README.md) — FPGA development workflow and build automation; documentation pending review.
 - [CDC RAM UART](projects/06-cdc-ram-uart/README.md) — Practice lab: 20 MHz write domain and 10 MHz read/UART domain. Verification and CDC reports pending.
 - [RISC-V SoC](projects/07-riscv-soc/README.md) — Planned educational SoC integration lab using PicoRV32.
+- [Blackfin Embedded IP PBX](projects/08-blackfin-ip-pbx/README.md) — ADSP-BF533, Si32260 ProSLIC, SPORT/TDM, DMA, uClinux and Asterisk integration case study.
 
 ## Publication status
 
