@@ -1,0 +1,75 @@
+# Blackfin-Based Embedded IP PBX — ADSP-BF533 and Si32260
+
+**Portfolio case study | Embedded system integration, voice interfaces, DMA, and uClinux**
+
+> Documentation in progress. The architecture below combines confirmed project experience with engineering design considerations. Exact board configurations, measured results, and source-code details require verification against the original hardware and firmware.
+
+## Project overview
+
+This embedded IP PBX project integrates an Analog Devices **ADSP-BF533 Blackfin processor** with **Silicon Labs Si32260 ProSLIC** devices to support analog subscriber lines and VoIP services. The implementation involved **uClinux porting/build work** and **Asterisk integration**.
+
+The key integration problem is moving real-time voice samples between an analog line interface and software call-processing functions while maintaining control of the SLIC hardware.
+
+## System architecture (conceptual)
+
+```text
+                 SIP / RTP / VoIP network
+                           |
+                  Asterisk / uClinux
+                           |
+                  ADSP-BF533 Blackfin
+                   |       |       |
+              SPORT/DMA   SPI   Ethernet*
+                   |       |       |
+             PCM/TDM   SLIC control
+                   \       /
+                  Si32260 ProSLIC
+                         |
+                  Analog FXS lines
+```
+
+* Ethernet controller/connection and driver implementation details must be confirmed from the original board. This block is shown as a system-level requirement, not as a verified wiring diagram.
+
+## Technical contributions and discussion topics
+
+- **Processor and peripheral integration:** Blackfin SPORT for PCM/TDM voice data and a separate control path for ProSLIC configuration.
+- **Real-time data movement:** DMA-based voice-buffer transfers, including buffer ownership, interrupt behavior, and latency considerations.
+- **Embedded software:** uClinux build/porting, hardware-facing driver integration, and Asterisk call-processing integration.
+- **System validation:** Clock/frame alignment, PCM slot mapping, full-duplex operation, ring/hook events, and end-to-end call behavior.
+
+See [System Architecture](docs/System_Architecture.md), [SPORT/TDM](docs/SPORT_TDM_Interface.md), [DMA](docs/DMA_Architecture.md), [uClinux and Asterisk](docs/uClinux_Asterisk_Integration.md), and [Validation](docs/System_Validation.md).
+
+## Hardware/software boundary
+
+| Layer | Function | Evidence status |
+| --- | --- | --- |
+| Application | Asterisk/IP PBX service | Project experience described; version and configuration pending |
+| OS | uClinux on Blackfin | Port/build work described; kernel version pending |
+| Processor | ADSP-BF533 | Identified processor |
+| Voice data | SPORT and PCM/TDM | Integration focus; exact routing/time slots pending |
+| Control | ProSLIC register configuration | Interface implementation details pending |
+| Analog line | Si32260 | Identified SLIC; number of devices/FXS ports pending |
+| Networking | Ethernet to SIP/RTP network | Hardware/driver evidence pending |
+
+## Key engineering challenges
+
+1. Align the SPORT data format, slot assignment, clock polarity, and frame sync with the Si32260 PCM interface.
+2. Keep continuous full-duplex sample flow with bounded interrupt overhead using DMA and explicit buffer management.
+3. Correctly separate the **real-time sample path** from the **low-rate SLIC configuration/event path**.
+4. Integrate voice data flow into the embedded OS and Asterisk without buffer underrun/overrun.
+
+## Relevance to FPGA emulation and SoC integration
+
+Although this is a **Blackfin embedded system rather than an FPGA emulation platform**, the work applies directly to SoC discussions: peripheral integration, bus-to-memory data movement, DMA, clock-domain assumptions, software bring-up, debugging, and system-level verification. It should **not** be presented as proof of RTL development or multi-FPGA partitioning by itself.
+
+## Documentation status / evidence needed
+
+- [ ] Confirm number of Si32260 devices and total FXS ports.
+- [ ] Confirm exact SPORT instance, PCM/TDM time slots, slot width, frame-sync and clock configuration.
+- [ ] Confirm ProSLIC control wiring (SPI and/or required additional signaling).
+- [ ] Confirm DMA channels, descriptors/buffer scheme, DMA interrupt handling, and buffer sizes.
+- [ ] Attach redacted schematic/block diagram and board photos if publishable.
+- [ ] Confirm Ethernet controller, bootloader, uClinux kernel version, Asterisk version, and driver boundaries.
+- [ ] Provide actual timing, call-load, audio-quality, and latency measurements before stating quantitative results.
+
+**Publication note:** Do not upload proprietary schematics, firmware, customer data, credentials, or unapproved company source code.
