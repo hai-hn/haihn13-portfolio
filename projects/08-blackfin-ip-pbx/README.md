@@ -73,3 +73,29 @@ Although this is a **Blackfin embedded system rather than an FPGA emulation plat
 - [ ] Provide actual timing, call-load, audio-quality, and latency measurements before stating quantitative results.
 
 **Publication note:** Do not upload proprietary schematics, firmware, customer data, credentials, or unapproved company source code.
+
+
+## Project artifact folders
+
+The following directories are ready for uploading reviewed evidence and approved source material:
+
+| Directory | Purpose |
+| --- | --- |
+| [hardware/schematic](hardware/schematic/) | Schematics and circuit documentation |
+| [hardware/pcb](hardware/pcb/) | PCB layout and board fabrication materials |
+| [hardware/bom](hardware/bom/) | Sanitized bill of materials |
+| [software/bootloader](software/bootloader/) | Bootloader configuration and logs |
+| [software/kernel](software/kernel/) | uClinux kernel build and board support |
+| [software/drivers/sport-dma](software/drivers/sport-dma/) | SPORT/TDM and DMA driver |
+| [software/drivers/slic-si32260](software/drivers/slic-si32260/) | Si32260 control software |
+| [software/drivers/ethernet](software/drivers/ethernet/) | Ethernet driver |
+| [software/application/asterisk](software/application/asterisk/) | Asterisk integration |
+| [datasheets](datasheets/) | Technical references and datasheet links |
+| [images/board](images/board/) | Board photos |
+| [images/architecture](images/architecture/) | System block diagrams |
+| [test/logic-analyzer](test/logic-analyzer/) | Digital signal captures |
+| [test/logs](test/logs/) | Build, boot and runtime logs |
+| [test/results](test/results/) | Validation results |
+| [releases](releases/) | Hardware/software revisions |
+
+Folders currently contain preparation notes only; original engineering artifacts have not been uploaded yet. **This repository is public.** Review intellectual-property rights, license terms, credentials, and sensitive information before uploading source code, schematics, or logs.
