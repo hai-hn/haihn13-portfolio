@@ -25,3 +25,11 @@ The checks below are **suggested verification activities**, not a claim that the
 ## Interview discussion
 - Differentiate simulation, electrical/board bring-up, driver testing, and end-to-end validation.
 - Explain how you isolate an intermittent audio defect to clocking, SPORT formatting, DMA buffer flow, OS scheduling, or RTP jitter.
+
+## Verification extension: digital audio and SIP load
+
+Use a staged test matrix: first digital loopback with known slot patterns; then one-channel full-duplex calls; then multiple simultaneous channels and prolonged traffic. Associate each test with the board revision, firmware version, programmed clock/slot map, test duration and error counters.
+
+The reviewed IMS Bench SIPp reference describes scenario-driven traffic setup and performance reporting. SIPp can be used for repeatable signaling tests: call attempts, successful establishment, teardown, failure rate and response time. Separate signaling load from RTP/voice quality validation; test media independently using an audio/RTP endpoint and instrumented device. A successful SIP dialog does not prove continuous two-way PCM transfer.
+
+Report offered load and achieved load separately; distinguish planned targets from actual observations. No benchmark, MOS, maximum calls or measured latency can be derived from a reference document alone.

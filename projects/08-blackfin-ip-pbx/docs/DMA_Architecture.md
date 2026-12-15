@@ -1,31 +1,57 @@
-# DMA Architecture and Real-Time Buffering
+# DMA architecture and real-time buffering
 
-## Why DMA?
-SPORT receives and transmits data continuously. Servicing every individual sample with CPU interrupts adds overhead and makes latency sensitive to software scheduling. A DMA-based design moves chunks of samples between peripheral and memory; CPU interrupts can occur at buffer boundaries rather than on every sample.
+The voice port serves a periodic sample stream; DMA transfers blocks between SPORT and memory while the processor is free to run control and VoIP software. The details below are a device-reference analysis and example architecture, not recovered project code.
 
-## Conceptual flow
+## BF533 hardware DMA resources
 
-```text
-RX: Si32260 -> SPORT RX -> DMA -> RX buffer -> voice processing
-TX: voice processing -> TX buffer -> DMA -> SPORT TX -> Si32260
+The family provides eight peripheral DMA channels and two memory-to-memory streams. The default peripheral assignment in Hardware Reference Ch. 9, Table 9-16 is:
+
+| Peripheral | Default channel |
+| --- | ---: |
+| SPORT0 RX | 1 |
+| SPORT0 TX | 2 |
+| SPORT1 RX | 3 |
+| SPORT1 TX | 4 |
+
+Assignments can be changed through peripheral mapping. Confirm the actual driver configuration before calling any of these the project channels.
+
+## Data path and control
+
+```mermaid
+flowchart LR
+  S["SPORT RX"] --> R["Peripheral DMA (memory write)"]
+  R --> RB["RX buffer A/B"]
+  RB --> V["Software audio pipeline"]
+  V --> TB["TX buffer A/B"]
+  TB --> T["Peripheral DMA (memory read)"]
+  T --> O["SPORT TX"]
 ```
 
-## Engineering considerations
-- Circular/ping-pong buffers and ownership transitions.
-- Proper DMA configuration, channel mapping, word size, and memory stride.
-- Correct treatment of cache coherency and DMA-visible memory, if applicable to the platform/configuration.
-- Overrun/underrun detection and recovery.
-- Bounded work in interrupt context.
-- Synchronization between DMA buffer completion and the software audio pipeline.
-- RX/TX alignment for full-duplex traffic.
+- DMA_CONFIG establishes direction, transfer width, 1D/2D mode, completion interrupt and flow mode.
+- START_ADDR, X_COUNT and X_MODIFY describe a contiguous or strided transfer; 2D mode adds Y_COUNT/Y_MODIFY.
+- Autobuffer mode repeats its programmed work unit without a descriptor fetch. Descriptor array/list modes load transfer parameters from memory and can link buffers.
+- Completion and error state must be acknowledged/checked; buffer reuse must respect hardware/software ownership.
+- The SPORT packed versus unpacked slot mode changes DMA buffer shape. Do not equate an 8-bit PCM wire sample to an 8-bit memory access without checking the peripheral interface requirements.
 
-## Illustrative interrupt rate
-With **8 kHz** audio and **80 samples per channel per DMA period**, a period covers **10 ms**, implying **100 buffer periods/s per direction**, independent of channel count in a properly aggregated TDM frame. This is a design illustration, **not** an observed interrupt rate or a verified buffer configuration of this project.
+## Example buffer sizing and latency (not a measured result)
 
-## Interview question
-**Why DMA instead of interrupt-per-sample?**
+For a hypothetical 16-channel 8 kHz narrowband stream, 80 samples per channel per buffer gives a 10 ms period. If each active channel occupies one 16-bit memory container:
 
-> DMA reduces CPU servicing overhead and provides more predictable continuous data movement. I would manage buffers at defined boundaries, monitor underrun/overrun, and measure latency under realistic call load.
+- 80 x 16 = 1,280 memory words per direction per period.
+- 1,280 x 2 = 2,560 bytes per period per direction.
+- A two-buffer scheme consumes 5,120 bytes per direction, 10,240 bytes total excluding headers and descriptors.
+- One completion per period gives 100 RX and 100 TX completion events per second if both directions use separate IRQs. Interrupt rate depends on the descriptor and interrupt configuration.
+- A larger period reduces service frequency but increases buffering latency; it does not determine end-to-end RTP latency by itself.
 
-## Evidence to add
-Actual DMA register/descriptor setup, ISR/handler flow, buffer allocation, and measured CPU utilization.
+## Correctness hazards
+
+| Risk | Design response |
+| --- | --- |
+| CPU reads a partially written buffer | Hand over ownership only after DMA completion; track buffer index/generation |
+| CPU reuses TX buffer too early | Keep DMA-owned region immutable until it completes |
+| Cache incoherency | Use the platform-appropriate DMA allocation/synchronization API; verify DMA accessibility and alignment |
+| Wrong slot packing | Match active-channel mask, DMA transfer width and interleaving |
+| Missed interrupt / scheduling delay | Track monotonic completion counters and overrun/underrun events |
+| Bus contention | Evaluate memory bank placement, other DMA traffic and service-time measurements |
+
+Reference: [BF533 Hardware Reference](https://www.analog.com/media/en/dsp-documentation/processor-manuals/adsp-bf533_hwr_rev3.6.pdf), Ch. 9 (including Table 9-16) and Ch. 12 (multichannel data packing, p. 12-64). Actual buffers, descriptors, IRQ rate and CPU usage are pending driver source or measurements.

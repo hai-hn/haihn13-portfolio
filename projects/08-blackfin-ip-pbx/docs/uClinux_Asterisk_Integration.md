@@ -33,3 +33,16 @@ Asterisk / SIP and RTP
 - Performance and call-capacity measurements.
 
 Do not publish third-party or employer-confidential source code without permission.
+
+## Reference-derived bring-up sequence (not a historical build log)
+
+1. Establish CPU/clock/reset/debug and a working serial console.
+2. Identify bootloader and flash boot mode, initialize external RAM, and capture the bootloader memory test/boot log.
+3. Configure the Blackfin kernel/toolchain, memory map, Ethernet interface and IRQ/DMA resources; boot to shell.
+4. Bring up SLIC control (identification/status, reset and events) independently of the audio datapath.
+5. Validate SPORT and DMA data with known samples, then integrate the telephony channel abstraction.
+6. Verify one local analog-to-IP call or loopback, then expand channel count and observe timing, resource usage and failures.
+
+The IP04/IP08 schematics describe a serial flash / NAND boot arrangement as a reference; the BF531 circuit materials instead include parallel NOR flash identifiers. Neither is proof of the final board boot method.
+
+The VisualDSP++ 5.0 compiler manual was reviewed for interrupt context, memory sections and MMR access. It is **not evidence** that VisualDSP++ was used to build uClinux; recover the actual Blackfin Linux cross-toolchain and build commands from the original project before documenting them.

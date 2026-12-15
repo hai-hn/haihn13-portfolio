@@ -6,7 +6,7 @@
 
 ## Project overview
 
-This embedded IP PBX project integrates an Analog Devices **ADSP-BF533 Blackfin processor** with **Silicon Labs Si32260 ProSLIC** devices to support analog subscriber lines and VoIP services. The implementation involved **uClinux porting/build work** and **Asterisk integration**.
+This embedded IP PBX project integrates an Analog Devices **Blackfin processor** with **Silicon Labs Si32260 ProSLIC** devices to support analog subscriber lines and VoIP services. The implementation involved **uClinux porting/build work** and **Asterisk integration**.
 
 The key integration problem is moving real-time voice samples between an analog line interface and software call-processing functions while maintaining control of the SLIC hardware.
 
@@ -17,7 +17,7 @@ The key integration problem is moving real-time voice samples between an analog 
                            |
                   Asterisk / uClinux
                            |
-                  ADSP-BF533 Blackfin
+                  Blackfin processor
                    |       |       |
               SPORT/DMA   SPI   Ethernet*
                    |       |       |
@@ -45,7 +45,7 @@ See [System Architecture](docs/System_Architecture.md), [SPORT/TDM](docs/SPORT_T
 | --- | --- | --- |
 | Application | Asterisk/IP PBX service | Project experience described; version and configuration pending |
 | OS | uClinux on Blackfin | Port/build work described; kernel version pending |
-| Processor | ADSP-BF533 | Identified processor |
+| Processor | Blackfin family | BF533 reference reviewed; actual board revision/part number pending confirmation |
 | Voice data | SPORT and PCM/TDM | Integration focus; exact routing/time slots pending |
 | Control | ProSLIC register configuration | Interface implementation details pending |
 | Analog line | Si32260 | Identified SLIC; number of devices/FXS ports pending |
@@ -64,6 +64,7 @@ Although this is a **Blackfin embedded system rather than an FPGA emulation plat
 
 ## Documentation status / evidence needed
 
+- [ ] Confirm final processor part number and match it to the assembled board revision.
 - [ ] Confirm number of Si32260 devices and total FXS ports.
 - [ ] Confirm exact SPORT instance, PCM/TDM time slots, slot width, frame-sync and clock configuration.
 - [ ] Confirm ProSLIC control wiring (SPI and/or required additional signaling).
@@ -74,6 +75,18 @@ Although this is a **Blackfin embedded system rather than an FPGA emulation plat
 
 **Publication note:** Do not upload proprietary schematics, firmware, customer data, credentials, or unapproved company source code.
 
+
+## Reference-based technical review (15 December 2026)
+
+The project archive contains **35 files** across Blackfin processor manuals, ProSLIC documentation, third-party IP04/IP08 schematics and historical legacy board designs. All files were inventoried and inspected at an appropriate level; long manuals were reviewed for relevant chapters and binary CAD for format and identifiers.
+
+- [Complete source-by-source review](docs/Reference_Review.md) — document purpose, relevance, archive duplicates and limitations.
+- [Hardware reference comparison](docs/Hardware_Reference_Review.md) — separates the BF531 circuit, BF527 mainboard and third-party IP04/IP08 designs from this PBX.
+- [Si32260 integration](docs/Si32260_Interface.md) — PCM voice data, control interface, and design checks.
+- [SPORT/TDM](docs/SPORT_TDM_Interface.md) and [DMA](docs/DMA_Architecture.md) — BF533 multichannel/ DMA operation with illustrative calculations.
+- [Software integration](docs/uClinux_Asterisk_Integration.md) and [System validation](docs/System_Validation.md) — bring-up and test approach.
+
+**Evidence boundary:** The reference schematics have not yet been established as the final Blackfin–Si32260 assembly. BF533 remains the processor family reference, not a verified fitted part for every board. Only original documentation summaries are published; no confidential PDF, private Drive link, raw CAD or source firmware is copied here.
 
 ## Project artifact folders
 
