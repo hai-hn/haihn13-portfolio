@@ -15,6 +15,10 @@ Selected engineering case studies and educational labs covering RTL design, FPGA
 - [RISC-V SoC](projects/07-riscv-soc/README.md) — Planned educational SoC integration lab using PicoRV32.
 - [Blackfin Embedded IP PBX](projects/08-blackfin-ip-pbx/README.md) — ADSP-BF533, Si32260 ProSLIC, SPORT/TDM, DMA, uClinux and Asterisk integration case study.
 
+## Technical notes
+
+- [01 — SoC Architecture and Integration](technical-notes/01-soc-architecture/README.md) — eleven architectural subsystems, FPGA emulation considerations, verification plan and official references.
+
 ## Publication status
 
 This portfolio is under development. Project descriptions, implementation evidence and results will be reviewed before publication. No proprietary source code is included.
