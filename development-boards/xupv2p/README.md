@@ -93,7 +93,9 @@ I used the VDEC1 daughter board with the XUPV2P platform for FPGA-based video ca
 
 ## Project experience
 
-- FPGA-based video capture using XUPV2P and the VDEC1 daughter board.
+- **FPGA Video Capture:** Video acquisition using the XUPV2P and Digilent VDEC1 daughter board (ADV7183B).
+- **MicroBlaze uClinux Porting:** Porting uClinux to the MicroBlaze soft-core processor on the FPGA platform.
+- **PowerPC MontaVista Linux Porting:** Porting MontaVista Linux to the embedded PowerPC 405 hard-core processor.
 
 ## Development environment
 
