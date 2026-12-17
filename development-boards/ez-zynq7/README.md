@@ -14,9 +14,9 @@ EZ-ZYNQ7 combines the EBAZ4205 Zynq-7010 main board with an expansion daughter b
 
 ## Hardware interfaces
 
-![EZ-ZYNQ7 hardware map showing the 18-pin I/O header, two buttons, two LEDs, UART bridge, Micro-USB, HDMI, Ethernet, UART header, S2, microSD and JTAG](images/ez-zynq7-interfaces.jpg)
+![EZ-ZYNQ7 hardware map showing the 18-pin I/O header, two buttons, LEDs D2 and D3, UART bridge, Micro-USB, HDMI, Ethernet, UART header, S2, microSD and JTAG](images/ez-zynq7-interfaces.jpg)
 
-The original photo shows the expansion board on the left and the EBAZ4205 on the right. S2 is the upper black button next to the UART header. The 18-pin header includes power and ground.
+This AI-edited illustration shows the expansion board on the left and the EBAZ4205 on the right. S2 is the upper black button next to the UART header. The 18-pin header includes power and ground.
 
 ## Main board — EBAZ4205
 
