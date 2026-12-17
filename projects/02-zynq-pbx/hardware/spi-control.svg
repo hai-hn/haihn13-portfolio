@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1220" viewBox="0 0 1800 1220" font-family="DejaVu Sans, sans-serif"><title>Zynq PBX | SPI and interrupt routing</title>
+<rect x="0" y="0" width="1800" height="1220" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="42" y="56" font-size="38" font-weight="700" fill="#102f4b" text-anchor="start">Zynq PBX   /   SPI control and module selection</text>
+<text x="45" y="100" font-size="22" font-weight="400" fill="#185ea0" text-anchor="start">Proposed wiring   •   8 independent chip selects   •   2 channels per chip   •   Si32260 60-pin reference</text>
+<rect x="35" y="133" width="1730" height="442" fill="#eff6fc" stroke="none" stroke-width="2"/>
+<rect x="60" y="165" width="293" height="370" fill="#ffffff" stroke="#185ea0" stroke-width="2"/>
+<rect x="60" y="165" width="293" height="41" fill="#185ea0" stroke="none" stroke-width="2"/>
+<text x="206.5" y="193" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Zynq PS</text>
+<text x="206.5" y="242.975" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">M_AXI_GP0</text>
+<text x="206.5" y="297.475" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Control SmartConnect</text>
+<text x="206.5" y="351.975" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">M00 → SPI</text>
+<text x="206.5" y="406.475" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">M01 → GPIO</text>
+<text x="206.5" y="460.975" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">IRQ_F2P via xlconcat</text>
+<text x="206.5" y="515.4749999999999" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Read both channels</text>
+<rect x="530" y="165" width="365" height="165" fill="#ffffff" stroke="#185ea0" stroke-width="2"/>
+<rect x="530" y="165" width="365" height="41" fill="#185ea0" stroke="none" stroke-width="2"/>
+<text x="712.5" y="193" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">AXI Quad SPI</text>
+<text x="712.5" y="235.36666666666667" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Standard SPI  •  8-bit transfers</text>
+<text x="712.5" y="276.0333333333333" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">SS[7:0]  •  one active low</text>
+<text x="712.5" y="316.7" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">MISO from selected chip</text>
+<rect x="530" y="370" width="365" height="165" fill="#ffffff" stroke="#714199" stroke-width="2"/>
+<rect x="530" y="370" width="365" height="41" fill="#714199" stroke="none" stroke-width="2"/>
+<text x="712.5" y="398" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">AXI GPIO</text>
+<text x="712.5" y="440.3666666666667" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">CH1  •  shared reset output</text>
+<text x="712.5" y="481.0333333333333" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">CH2  •  8 synchronized inputs</text>
+<text x="712.5" y="521.7" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Input change interrupt</text>
+<path d="M353 241H530" stroke="#185ea0" stroke-width="4"/>
+<path d="M530 241l-13 -7v14Z" fill="#185ea0"/>
+<path d="M353 241l13 -7v14Z" fill="#185ea0"/>
+<text x="441.5" y="229" font-size="17" font-weight="700" fill="#185ea0" text-anchor="middle">AXI4-Lite</text>
+<path d="M353 429H530" stroke="#185ea0" stroke-width="4"/>
+<path d="M530 429l-13 -7v14Z" fill="#185ea0"/>
+<path d="M353 429l13 -7v14Z" fill="#185ea0"/>
+<text x="441.5" y="417" font-size="17" font-weight="700" fill="#185ea0" text-anchor="middle">AXI4-Lite</text>
+<path d="M530 504H353" stroke="#714199" stroke-width="4"/>
+<path d="M353 504l13 -7v14Z" fill="#714199"/>
+<text x="441.5" y="492" font-size="17" font-weight="700" fill="#714199" text-anchor="middle">GPIO IRQ</text>
+<rect x="1390" y="165" width="348" height="370" fill="#ffffff" stroke="#007669" stroke-width="2"/>
+<rect x="1390" y="165" width="348" height="41" fill="#007669" stroke="none" stroke-width="2"/>
+<text x="1564.0" y="193" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Si32260 × 8</text>
+<text x="1564.0" y="242.975" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">SCLK 31   /   SDI 33</text>
+<text x="1564.0" y="297.475" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">SDO 32</text>
+<text x="1564.0" y="351.975" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">CSB 30</text>
+<text x="1564.0" y="406.475" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">RST 13</text>
+<text x="1564.0" y="460.975" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">INTB 14</text>
+<text x="1564.0" y="515.4749999999999" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Pull-up per INTB</text>
+<path d="M895 235H1390" stroke="#185ea0" stroke-width="4"/>
+<path d="M1390 235l-13 -7v14Z" fill="#185ea0"/>
+<text x="1142.5" y="223" font-size="17" font-weight="700" fill="#185ea0" text-anchor="middle">SCLK + MOSI   /   shared</text>
+<path d="M895 323H1390" stroke="#185ea0" stroke-width="4"/>
+<path d="M1390 323l-13 -7v14Z" fill="#185ea0"/>
+<text x="1142.5" y="311" font-size="17" font-weight="700" fill="#185ea0" text-anchor="middle">CSB[7:0]   /   dedicated</text>
+<path d="M895 390H1390" stroke="#185ea0" stroke-width="4"/>
+<path d="M1390 390l-13 -7v14Z" fill="#185ea0"/>
+<text x="1142.5" y="378" font-size="17" font-weight="700" fill="#185ea0" text-anchor="middle">RSTB   /   shared</text>
+<path d="M1390 284H895" stroke="#007669" stroke-width="4"/>
+<path d="M895 284l13 -7v14Z" fill="#007669"/>
+<text x="1142.5" y="272" font-size="17" font-weight="700" fill="#007669" text-anchor="middle">MISO   /   shared SDO</text>
+<rect x="1048" y="430" width="191" height="86" fill="#ffffff" stroke="#714199" stroke-width="2"/>
+<rect x="1048" y="430" width="191" height="41" fill="#714199" stroke="none" stroke-width="2"/>
+<text x="1143.5" y="458" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">2-FF sync</text>
+<text x="1143.5" y="501.65" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">× 8 inputs</text>
+<path d="M1390 479H1239" stroke="#714199" stroke-width="4"/>
+<path d="M1239 479l13 -7v14Z" fill="#714199"/>
+<text x="1314.5" y="467" font-size="17" font-weight="700" fill="#714199" text-anchor="middle">INTB[7:0]</text>
+<path d="M1048 479H895" stroke="#714199" stroke-width="4"/>
+<path d="M895 479l13 -7v14Z" fill="#714199"/>
+<text x="971.5" y="467" font-size="17" font-weight="700" fill="#714199" text-anchor="middle">8 levels</text>
+<text x="45" y="625" font-size="23" font-weight="700" fill="#102f4b" text-anchor="start">01    Backplane map    /    Each column represents one plug-in module</text>
+<rect x="46" y="655" width="206" height="223" fill="#ffffff" stroke="#007669" stroke-width="2"/>
+<rect x="46" y="655" width="206" height="41" fill="#007669" stroke="none" stroke-width="2"/>
+<text x="149.0" y="683" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 1</text>
+<text x="149.0" y="727.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">CSB[0]   •   INTB[0]</text>
+<text x="149.0" y="772.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">A   →   FXS 1</text>
+<text x="149.0" y="817.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">B   →   FXS 2</text>
+<text x="149.0" y="862.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">TS0   /   TS1</text>
+<rect x="260" y="655" width="206" height="223" fill="#ffffff" stroke="#007669" stroke-width="2"/>
+<rect x="260" y="655" width="206" height="41" fill="#007669" stroke="none" stroke-width="2"/>
+<text x="363.0" y="683" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 2</text>
+<text x="363.0" y="727.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">CSB[1]   •   INTB[1]</text>
+<text x="363.0" y="772.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">A   →   FXS 3</text>
+<text x="363.0" y="817.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">B   →   FXS 4</text>
+<text x="363.0" y="862.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">TS2   /   TS3</text>
+<rect x="474" y="655" width="206" height="223" fill="#ffffff" stroke="#007669" stroke-width="2"/>
+<rect x="474" y="655" width="206" height="41" fill="#007669" stroke="none" stroke-width="2"/>
+<text x="577.0" y="683" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 3</text>
+<text x="577.0" y="727.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">CSB[2]   •   INTB[2]</text>
+<text x="577.0" y="772.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">A   →   FXS 5</text>
+<text x="577.0" y="817.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">B   →   FXS 6</text>
+<text x="577.0" y="862.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">TS4   /   TS5</text>
+<rect x="688" y="655" width="206" height="223" fill="#ffffff" stroke="#aa520b" stroke-width="2"/>
+<rect x="688" y="655" width="206" height="41" fill="#aa520b" stroke="none" stroke-width="2"/>
+<text x="791.0" y="683" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 4</text>
+<text x="791.0" y="727.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">CSB[3]   •   INTB[3]</text>
+<text x="791.0" y="772.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">A   →   FXS 7</text>
+<text x="791.0" y="817.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">B   →   FXS 8</text>
+<text x="791.0" y="862.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">TS6   /   TS7</text>
+<rect x="902" y="655" width="206" height="223" fill="#ffffff" stroke="#007669" stroke-width="2"/>
+<rect x="902" y="655" width="206" height="41" fill="#007669" stroke="none" stroke-width="2"/>
+<text x="1005.0" y="683" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 5</text>
+<text x="1005.0" y="727.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">CSB[4]   •   INTB[4]</text>
+<text x="1005.0" y="772.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">A   →   FXS 9</text>
+<text x="1005.0" y="817.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">B   →   FXS 10</text>
+<text x="1005.0" y="862.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">TS8   /   TS9</text>
+<rect x="1116" y="655" width="206" height="223" fill="#ffffff" stroke="#007669" stroke-width="2"/>
+<rect x="1116" y="655" width="206" height="41" fill="#007669" stroke="none" stroke-width="2"/>
+<text x="1219.0" y="683" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 6</text>
+<text x="1219.0" y="727.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">CSB[5]   •   INTB[5]</text>
+<text x="1219.0" y="772.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">A   →   FXS 11</text>
+<text x="1219.0" y="817.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">B   →   FXS 12</text>
+<text x="1219.0" y="862.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">TS10   /   TS11</text>
+<rect x="1330" y="655" width="206" height="223" fill="#ffffff" stroke="#007669" stroke-width="2"/>
+<rect x="1330" y="655" width="206" height="41" fill="#007669" stroke="none" stroke-width="2"/>
+<text x="1433.0" y="683" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 7</text>
+<text x="1433.0" y="727.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">CSB[6]   •   INTB[6]</text>
+<text x="1433.0" y="772.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">A   →   FXS 13</text>
+<text x="1433.0" y="817.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">B   →   FXS 14</text>
+<text x="1433.0" y="862.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">TS12   /   TS13</text>
+<rect x="1544" y="655" width="206" height="223" fill="#ffffff" stroke="#007669" stroke-width="2"/>
+<rect x="1544" y="655" width="206" height="41" fill="#007669" stroke="none" stroke-width="2"/>
+<text x="1647.0" y="683" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 8</text>
+<text x="1647.0" y="727.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">CSB[7]   •   INTB[7]</text>
+<text x="1647.0" y="772.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">A   →   FXS 15</text>
+<text x="1647.0" y="817.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">B   →   FXS 16</text>
+<text x="1647.0" y="862.75" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">TS14   /   TS15</text>
+<text x="45" y="938" font-size="23" font-weight="700" fill="#102f4b" text-anchor="start">02    Example    /    Off-hook event on FXS 8</text>
+<rect x="46" y="974" width="391" height="157" fill="#ffffff" stroke="#714199" stroke-width="2"/>
+<rect x="46" y="974" width="391" height="41" fill="#714199" stroke="none" stroke-width="2"/>
+<text x="241.5" y="1002" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Detect</text>
+<text x="241.5" y="1053.35" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">INTB[3] goes low</text>
+<text x="241.5" y="1110.35" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Synchronize and read GPIO</text>
+<path d="M437 1060H484" stroke="#102f4b" stroke-width="4"/>
+<path d="M484 1060l-13 -7v14Z" fill="#102f4b"/>
+<rect x="484" y="974" width="391" height="157" fill="#ffffff" stroke="#185ea0" stroke-width="2"/>
+<rect x="484" y="974" width="391" height="41" fill="#185ea0" stroke="none" stroke-width="2"/>
+<text x="679.5" y="1002" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Select</text>
+<text x="679.5" y="1053.35" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Assert only CSB[3]</text>
+<text x="679.5" y="1110.35" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Read module 4 over SPI</text>
+<path d="M875 1060H922" stroke="#102f4b" stroke-width="4"/>
+<path d="M922 1060l-13 -7v14Z" fill="#102f4b"/>
+<rect x="922" y="974" width="391" height="157" fill="#ffffff" stroke="#aa520b" stroke-width="2"/>
+<rect x="922" y="974" width="391" height="41" fill="#aa520b" stroke="none" stroke-width="2"/>
+<text x="1117.5" y="1002" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Identify</text>
+<text x="1117.5" y="1053.35" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Check A and B status</text>
+<text x="1117.5" y="1110.35" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">B reports off-hook → FXS 8</text>
+<path d="M1313 1060H1360" stroke="#102f4b" stroke-width="4"/>
+<path d="M1360 1060l-13 -7v14Z" fill="#102f4b"/>
+<rect x="1360" y="974" width="391" height="157" fill="#ffffff" stroke="#007669" stroke-width="2"/>
+<rect x="1360" y="974" width="391" height="41" fill="#007669" stroke="none" stroke-width="2"/>
+<text x="1555.5" y="1002" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Recheck</text>
+<text x="1555.5" y="1053.35" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Service pending events</text>
+<text x="1555.5" y="1110.35" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Rescan all active inputs</text>
+<text x="900" y="1183" font-size="20" font-weight="400" fill="#102f4b" text-anchor="middle">Pin numbers refer to the IC package. Verify connector routing and INTB function before assigning FPGA pins.</text></svg>

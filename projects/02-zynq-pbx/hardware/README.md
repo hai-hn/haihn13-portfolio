@@ -32,6 +32,34 @@ Use FCLK_CLK0 at 100 MHz for both interconnects, PS AXI ports, DMA including SG,
 | FSYNC, DRX | Out | Frame pulse and serialized playback data |
 | DTX | In | Shared capture bus. Each channel must release the bus outside its assigned slot. |
 
+## SPI control and module selection
+
+[![Shared SPI, individual chip selects and interrupt routing](spi-control.svg)](spi-control.svg)
+
+Use one AXI Quad SPI instance in standard mode. Connect SS[7:0] directly to the eight active-low CSB inputs. Keep all selects high when idle and allow at most one low during transfers. The selected chip serves two channels. Use the channel field of the SPI command to address A or B independently. PCM streaming continues during register access.
+
+| Si32260 signal | 60-pin IC pin | Connection |
+|---|---:|---|
+| SCLK | 31 | Shared SPI clock |
+| SDI | 33 | Shared MOSI from FPGA |
+| SDO | 32 | Shared MISO to FPGA, high impedance when deselected |
+| CSB | 30 | One select per socket |
+| RST | 13 | Shared active-low reset, labelled RSTB on the backplane |
+| INTB/DTXENB | 14 | Select interrupt function, one open-drain line and pull-up per socket |
+
+The proposed control interface needs 20 PL signals including reset and interrupts, excluding PCM. Verify the connector exposes separate interrupt lines. If INTB is wired together, poll all installed chips on interrupt. Confirm pin function, pull-up voltage, SPI mode, SCLK rate and CS timing before implementation. See [Si32260/1 Rev. 1.4, pages 42–43](https://www.mouser.com/datasheet/2/368/si3226x-pcm-datasheet-1800071.pdf#page=42).
+
+### Locating a line event
+
+1. Synchronize each INTB independently through two flip-flops in the GPIO clock domain. This assumes the source holds its request until serviced. Capture short pulses separately if required.
+2. Route the GPIO change interrupt through xlconcat. Read the synchronized levels at startup and on each interrupt. Use the inverted low byte masked by installed sockets to find every pending module.
+3. For example, GPIO input 0xF7 indicates module 4. Drive SS[7:0] to 0xF7 during its transaction. Check both channels. An off-hook on B maps to FXS 8 and PCM slot 7.
+4. Service and clear events according to the device register definitions. Acknowledge the GPIO interrupt and rescan pending levels before returning. Bound retries and report a stuck-low line.
+
+### Hardware checks
+
+Probe SCLK, MOSI, MISO, SS and synchronized INTB using an ILA. Check idle selects, one selected device, simultaneous requests on two sockets, events on both channels of one chip and an interrupt already active at reset release. Verify MISO turnaround electrically on the populated backplane.
+
 ## Custom RTL inside pcm_tdm_bridge
 
 [![Full-duplex PCM bridge, clock boundaries and 16-slot frame map](pcm-tdm-bridge.svg)](pcm-tdm-bridge.svg)
