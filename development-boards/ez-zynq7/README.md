@@ -1,18 +1,20 @@
-# EBAZ4205 — Zynq-7010 Development Board
+# EZ-ZYNQ7 — FPGA & SoC Training Platform
 
 ## Overview
 
 <a href="https://github.com/xjtuecho/EBAZ4205"><img align="left" src="https://raw.githubusercontent.com/xjtuecho/EBAZ4205/master/image/01-PCB-TL.jpg" alt="EBAZ4205 board top view" width="300" hspace="16"></a>
 
-**AMD Xilinx Zynq-7000 SoC Development Platform**
+**EZ-ZYNQ7 — EBAZ4205 Main Board + Expansion Daughter Board**
 
-A repurposed Ebit mining-controller board used as an FPGA and SoC training platform for ARM/FPGA development, embedded Linux and hands-on hardware/software integration.
+EZ-ZYNQ7 combines the EBAZ4205 Zynq-7010 main board with an expansion daughter board providing 18-pin I/O for IoT devices, HDMI and UART. The platform is used for FPGA and SoC teaching, ARM/FPGA development, embedded Linux and hands-on hardware/software integration.
 
-Photo: [xjtuecho/EBAZ4205](https://github.com/xjtuecho/EBAZ4205).
+Main board photo: [xjtuecho/EBAZ4205](https://github.com/xjtuecho/EBAZ4205).
 
 <br clear="all">
 
-## Hardware specifications
+## Main board — EBAZ4205
+
+### Hardware specifications
 
 | Component | Specification |
 |---|---|
@@ -74,7 +76,7 @@ The community schematic labels test points TP1 (3V3), TP2 (VDD_1V5), TP3 (1V8), 
 
 ## Expansion daughter board
 
-The EBAZ4205 extension daughter board provides a convenient platform for connecting external IoT devices, HDMI displays and UART serial devices during FPGA and SoC training.
+The EZ-ZYNQ7 expansion daughter board provides a convenient platform for connecting external IoT devices, HDMI displays and UART serial devices during FPGA and SoC training.
 
 ![EBAZ4205 expansion daughter board architecture](ebaz4205-extension-board.svg)
 
@@ -89,7 +91,7 @@ The diagram shows the functional interfaces of the training setup. Connector pin
 
 ## Teaching & hands-on labs
 
-The EBAZ4205 is used as a platform for FPGA and SoC teaching. The following are suitable lab topics for this platform:
+The EZ-ZYNQ7 is used as a platform for FPGA and SoC teaching. The following are suitable lab topics for this platform:
 
 | Lab topic | Technical focus |
 |---|---|
