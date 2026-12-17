@@ -10,6 +10,12 @@ The Zynq PBX pairs an **8-layer Zynq core board** with a **4-layer backplane**. 
 
 The drawing illustrates eight modules serving **16 analog lines**. The core board layout follows the [MicroZed reference architecture](../../development-boards/microzed/). The installed module count, peripheral routing and exact PS/PL partition remain unconfirmed.
 
+## Vivado hardware design
+
+[IP connections, backplane signals and custom RTL](hardware/)
+
+[![Proposed Vivado block design](hardware/vivado-pbx.svg)](hardware/vivado-pbx.svg)
+
 ## Voice and control paths
 
 The design question is how to move a continuous stream of voice samples while software handles events such as a subscriber picking up the phone. The diagram proposes two paths.
