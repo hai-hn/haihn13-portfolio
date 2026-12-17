@@ -21,6 +21,10 @@ The design question is how to move a continuous stream of voice samples while so
 
 For an incoming call, software selects a module and a channel to ring the correct phone. When the subscriber answers, the audio path must use the time slots assigned to that same line. A phone can ring correctly even when its audio is routed to the wrong slot.
 
+## Software reference build
+
+[Buildroot and Asterisk on ZedBoard](software/) adapts the FX08 echo and voicemail applications for an ARM Linux lab. The custom line-card driver and board boot configuration remain separate integration tasks.
+
 ## Integration checks
 
 These checks describe how to validate the proposed architecture. No hardware measurements are reported here.
