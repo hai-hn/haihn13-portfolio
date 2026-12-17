@@ -70,6 +70,12 @@ Sheet 6 shows two regulators fed by the same DC input. Sheet 3 adds four LM1117-
 
 The separate **2.048 MHz oscillator Y2** on sheet 3 supplies the PCM clock network. Follow PCLK1–PCLK4 to the four module headers and compare each clock with FSYNC. At the Si32260 target frame rate of 8 kHz, 2.048 MHz gives 256 bit periods per frame. The actual slot assignments depend on the firmware.
 
+## FX08 reference schematic
+
+[FX08 IP PBX schematic, Rev. 1.0.1 (PDF, 6 pages)](references/FX08.pdf) · Li Yuqian, 23 July 2008
+
+The FX08 reference board has eight module headers. My board uses four dual-channel Si32260 modules. To trace the FX08 connections, follow the BF533 on page 2 and the CPLD on page 3 to the module headers on page 5 and the telephone jacks on page 6.
+
 ## Four-layer layout considerations
 
 The SDRAM and Ethernet buses share routing space with the voice interfaces. A layout review should check reference-plane continuity under the clocks, the length of branches to the Ethernet controllers and the return path at signal-layer transitions. These are review criteria for a reconstruction.
