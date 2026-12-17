@@ -2,7 +2,7 @@
 
 ## Overview
 
-<a href="https://www.amd.com/en/products/system-on-modules/kria/k26/kv260-vision-starter-kit.html"><img align="left" width="330" hspace="16" src="https://www.amd.com/content/dam/amd/en/images/products/som/2362834-kv260-product.jpg" alt="AMD Kria KV260 Vision AI Starter Kit"></a>
+<a href="https://www.amd.com/en/products/system-on-modules/kria/k26/kv260-vision-starter-kit.html"><img align="left" width="330" hspace="16" src="images/kv260.jpg" alt="AMD Kria KV260 Vision AI Starter Kit"></a>
 
 **Smart Camera development with Yocto Linux and FPGA acceleration**
 
@@ -14,9 +14,9 @@ The kit pairs a K26 system-on-module (SOM) with a vision carrier card. The SOM c
 
 ## Hardware interfaces
 
-[![AMD KV260 carrier card connector guide](https://www.amd.com/content/dam/amd/en/images/products/som/2350618-kv260-product-specs.jpg)](https://www.amd.com/content/dam/amd/en/documents/products/som/kria/k26/kv260-product-brief.pdf#page=2)
+[![KV260 carrier card connector guide](images/kv260-interfaces.jpg)](images/kv260-interfaces.jpg)
 
-[AMD product photos and connector guide](https://www.amd.com/en/products/system-on-modules/kria/k26/kv260-vision-starter-kit.html) · [Connector assignments in UG1089](https://docs.amd.com/r/en-US/ug1089-kv260-starter-kit/Interfaces)
+[Board image source](https://github.com/vortexgpgpu/vortex_tutorials/blob/main/Exercises/expected/a13/kv260.jpg) · [AMD product photos and connector guide](https://www.amd.com/en/products/system-on-modules/kria/k26/kv260-vision-starter-kit.html) · [Connector assignments in UG1089](https://docs.amd.com/r/en-US/ug1089-kv260-starter-kit/Interfaces)
 
 | Connector | Interface | Signal path |
 |---|---|---|
