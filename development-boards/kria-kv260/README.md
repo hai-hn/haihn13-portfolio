@@ -72,6 +72,38 @@ The diagram shows the carrier connections at the SOM boundary. The DPU and video
 | Boot storage | 512 Mb (64 MiB) QSPI flash for firmware, microSD for Linux |
 | eMMC | Unpopulated on the starter kit SOM |
 
+## Clock architecture
+
+![PS-to-PL clocks, carrier references and camera data path](images/kv260-clocks.svg)
+
+The K26 oscillator drives `PS_REF_CLK`. The PS can supply up to four clocks to the PL. Check the implemented Vivado clock report for the actual AXI and DPU frequencies.
+
+On the Rev B carrier, the Si5332 generates 125, 25, 48, 24, 26 and 27 MHz outputs. The Linux device tree assigns 27, 26 and 125 MHz to PS-GTR references 0, 1 and 2 respectively.
+
+**Video clock crossings.** The bottom row shows a camera data path. The sensor clock lane does not set the AXI4-Stream frequency. If the receiver and downstream video logic use asynchronous clocks, use a clock converter or asynchronous FIFO. Check the crossing with `report_cdc -details` and verify frame boundaries under backpressure in simulation.
+
+[AMD DS987 – PS reference](https://docs.amd.com/r/en-US/ds987-k26-som/Sideband-Signals) · [AMD PG201 – PS ports](https://docs.amd.com/r/en-US/pg201-zynq-ultrascale-plus-processing-system/Port-Descriptions) · [Rev B clock assignments](https://github.com/Xilinx/linux-xlnx/blob/master/arch/arm64/boot/dts/xilinx/zynqmp-sck-kv-g-revB.dtso)
+
+## Boot architecture
+
+![QSPI boot firmware hands off to microSD through U-Boot](images/kv260-boot.svg)
+
+The default QSPI32 boot path reaches U-Boot using firmware on the SOM. The boot image includes the first-stage bootloader (FSBL), platform management firmware (PMUFW), Arm Trusted Firmware (ATF) and U-Boot. The A/B firmware scheme provides a fallback image. The final two blocks show the Yocto Smart Camera use case.
+
+**Debug checkpoint.** Capture the serial log through J4. If U-Boot starts but Linux does not, check microSD detection, the selected boot entry and the kernel and device tree paths. If Linux starts but cannot mount the root file system, compare the kernel’s `root=` argument with the card’s partition identifiers.
+
+[AMD UG1089 – Primary boot device](https://docs.amd.com/r/en-US/ug1089-kv260-starter-kit/Primary-Boot-Device) · [Firmware and OS handoff](https://docs.amd.com/r/en-US/ug1089-kv260-starter-kit/Boot-Devices-and-Firmware-Overview)
+
+## Power supply architecture
+
+![12 V carrier input, 5 V SOM supply and PS and PL peripheral enables](images/kv260-power.svg)
+
+The carrier supplies 5 V at up to 3 A to the SOM. Once that rail is valid, the carrier releases the active-low power-off signal. The SOM sequences its internal rails and signals the carrier to enable PS peripheral supplies, then PL peripheral supplies and the HPIO and HDIO bank voltages.
+
+**Power measurement.** The INA260 at I²C address `0x40` monitors the 5 V SOM supply. To evaluate the Smart Camera workload, compare idle, capture-only and inference power at the same resolution and frame rate. Report these as SOM measurements. Whole-kit power requires a separate reading at J12.
+
+[AMD DS986 – Electrical specifications](https://docs.amd.com/r/en-US/ds986-kv260-starter-kit/Power-and-Electrical) · [AMD DS987 – Power sequencing](https://docs.amd.com/r/en-US/ds987-k26-som/Power-Sequencing) · [TI INA260 datasheet](https://www.ti.com/lit/ds/symlink/ina260.pdf)
+
 ## Smart Camera integration
 
 A useful way to debug the system is to isolate capture, inference and display. The following checks apply to a reference pipeline. They describe how to verify each stage.
