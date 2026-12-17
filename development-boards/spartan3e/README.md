@@ -54,6 +54,31 @@ The board uses a 5 V DC input. IC7 is a single triple-output regulator, while IC
 
 Reference: [UG230, Appendix A — Voltage Regulators and schematic sheet 5](https://docs.amd.com/api/khub/documents/i9UMJ_HB4ZrxxAQtrVxSww/content#page=140), and [Chapter 13 — DDR SDRAM](https://docs.amd.com/api/khub/documents/i9UMJ_HB4ZrxxAQtrVxSww/content#page=105).
 
+## Component datasheets and references
+
+| Component / Part number | Board function | Datasheet / Reference |
+| --- | --- | --- |
+| Xilinx XC3S500E | Main FPGA | [AMD DS312 — Spartan-3E family](https://docs.amd.com/api/khub/documents/2Q1ujx53XGev4neIVdL3hw/content) |
+| Xilinx XCF04S | 4 Mbit configuration PROM | [AMD DS123 — Platform Flash](https://docs.amd.com/v/u/en-US/ds123) |
+| Xilinx XC2C64A | Configuration CPLD | [AMD DS311 — CoolRunner-II](https://docs.amd.com/v/u/en-US/ds311) |
+| Micron MT46V32M16 | 64 MiB DDR SDRAM | [Micron 512 Mb DDR datasheet (DigiKey archive)](https://media.digikey.com/pdf/Data%20Sheets/Micron%20Technology%20Inc%20PDFs/MT46V128M4%2C_64M8%2C_32M16.pdf) |
+| Intel StrataFlash J3 | 16 MiB parallel NOR flash | [Intel J3 series datasheet (DigiKey archive)](https://media.digikey.com/pdf/Data%20Sheets/Intel%20PDFs/28F128J3%2C%20256J3%2C%20320J3%2C%20640J3.pdf) |
+| STMicroelectronics M25P16 | 2 MiB SPI flash | [ST M25P16 datasheet (DigiKey archive)](https://media.digikey.com/pdf/Data%20Sheets/ST%20Microelectronics%20PDFS/M25P16.pdf) |
+| SMSC LAN83C185 | 10/100 Ethernet PHY | [Microchip / SMSC datasheet](https://ww1.microchip.com/downloads/en/DeviceDoc/83c185.pdf) |
+| MAX3232 | Dual RS-232 transceiver | [Analog Devices / Maxim datasheet and product information](https://www.analog.com/en/products/max3232.html) · [TI reference](https://www.ti.com/product/MAX3232) |
+| Texas Instruments TPS75003 (IC7) | FPGA triple-output power regulator | [TI TPS75003 datasheet](https://www.ti.com/lit/ds/symlink/tps75003.pdf) |
+| Linear Technology LTC3412 (IC8) | DDR buck regulator | [Analog Devices LTC3412 datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/3412fc.pdf) |
+| Auxiliary 1.8 V regulator (IC9) | USB–JTAG and CPLD supply | [UG230 — Voltage Regulators](https://docs.amd.com/api/khub/documents/i9UMJ_HB4ZrxxAQtrVxSww/content#page=140) |
+| Resistor divider | DDR / FPGA 1.25 V reference | [UG230 — DDR SDRAM interface](https://docs.amd.com/api/khub/documents/i9UMJ_HB4ZrxxAQtrVxSww/content#page=105) |
+| 50 MHz oscillator | FPGA system clock | [UG230 — Clock Sources](https://docs.amd.com/api/khub/documents/i9UMJ_HB4ZrxxAQtrVxSww/content#page=22) |
+| Embedded USB–JTAG | Programming and debug | [UG230 — USB programming](https://docs.amd.com/api/khub/documents/i9UMJ_HB4ZrxxAQtrVxSww/content#page=29) |
+| Character LCD, VGA, PS/2, GPIO, expansion | User interfaces and expansion | [UG230 — Board interfaces and schematics](https://docs.amd.com/v/u/en-US/ug230) |
+| Linear Technology LTC1407A-1 | On-board ADC | [Analog Devices LTC1407A-1 datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/14071fb.pdf) |
+| Linear Technology LTC6912 | Programmable analog pre-amplifier | [Analog Devices LTC6912 datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/6912fa.pdf) |
+| Linear Technology LTC2624 | Four-channel DAC | [Analog Devices LTC2624 family datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/2604fd.pdf) |
+
+The analog capture and DAC devices are listed for completeness (UG230, Chapters 9–10 and Appendix A). Links identify the device or family documentation, not a verified board BOM or ordering suffix. Legacy memory datasheets are manufacturer documents hosted by DigiKey. Where the exact device is unidentified, the board manual is provided instead of a guessed datasheet.
+
 ## Project experience
 
 - FPGA-based embedded processor system using MicroBlaze.
