@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="565" viewBox="0 0 1040 565" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="725" viewBox="0 0 1040 725" role="img" aria-labelledby="title desc">
 <title id="title">Xilinx Spartan-3E Starter Kit board-level architecture</title>
 <desc id="desc">A large XC3S500E FPGA is connected to smaller peripheral blocks on the left and right via straight horizontal arrows. Functional overview of UG230; not a pin-level schematic.</desc>
-<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 Z" fill="#344a60"/></marker></defs>
-<rect width="1040" height="565" fill="#ffffff"/>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 Z" fill="#344a60"/></marker><marker id="powerArrow" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 Z" fill="#9b542c"/></marker></defs>
+<rect width="1040" height="725" fill="#ffffff"/>
 <g font-family="Arial, Helvetica, sans-serif" fill="#18324c">
 <text x="20" y="28" font-size="22" font-weight="bold">Spartan-3E FPGA Starter Kit</text>
 <text x="20" y="49" font-size="13" fill="#52677b">Board-level functional architecture • XC3S500E edition (UG230)</text>
@@ -21,5 +21,23 @@
 <g><path d="M795 297 H695" fill="none" stroke="#344a60" stroke-width="1.8" marker-end="url(#arrow)" marker-start="url(#arrow)"/><text x="745" y="287" text-anchor="middle" font-size="13" fill="#344a60">SPI</text><rect x="795" y="264" width="225" height="66" fill="#edf3f8" stroke="#54718a" stroke-width="1.4"/><text x="907.5" y="291" font-weight="bold" font-size="15" text-anchor="middle">ST M25P16</text><text x="907.5" y="311" font-size="13" text-anchor="middle">2 MiB serial flash</text></g>
 <g><path d="M795 389 H695" fill="none" stroke="#344a60" stroke-width="1.8" marker-end="url(#arrow)" marker-start="url(#arrow)"/><text x="745" y="379" text-anchor="middle" font-size="13" fill="#344a60">MII</text><rect x="795" y="356" width="225" height="66" fill="#edf3f8" stroke="#54718a" stroke-width="1.4"/><text x="907.5" y="383" font-weight="bold" font-size="15" text-anchor="middle">SMSC LAN83C185</text><text x="907.5" y="403" font-size="13" text-anchor="middle">10/100 Ethernet PHY</text></g>
 <g><path d="M795 481 H695" fill="none" stroke="#344a60" stroke-width="1.8" marker-end="url(#arrow)" marker-start="url(#arrow)"/><text x="745" y="471" text-anchor="middle" font-size="13" fill="#344a60">UART</text><rect x="795" y="448" width="225" height="66" fill="#edf3f8" stroke="#54718a" stroke-width="1.4"/><text x="907.5" y="475" font-weight="bold" font-size="15" text-anchor="middle">MAX3232</text><text x="907.5" y="495" font-size="13" text-anchor="middle">2 × RS-232 (DB9)</text></g>
-<text x="20" y="552" font-size="12" fill="#52677b">Functional connections only. Bidirectional arrows indicate data/control exchange, not individual pin directions.</text>
+<g fill="#783f20" stroke="#9b542c" stroke-width="1.8">
+<path d="M382.5 596 V530" fill="none" marker-end="url(#powerArrow)"/>
+<path d="M657.5 596 V530" fill="none" marker-end="url(#powerArrow)"/>
+<path d="M770 641 H795" fill="none" marker-end="url(#powerArrow)"/>
+<rect x="20" y="596" width="225" height="90" fill="#fff2e6"/>
+<rect x="270" y="596" width="225" height="90" fill="#fff2e6"/>
+<rect x="545" y="596" width="225" height="90" fill="#fff2e6"/>
+<rect x="795" y="596" width="225" height="90" fill="#fff2e6"/>
+</g>
+<g fill="#783f20" font-size="13">
+<text x="20" y="566" font-size="16" font-weight="bold">POWER SUPPLY · 5 V DC INPUT</text>
+<text x="395" y="550">1.2 / 2.5 / 3.3 V</text><text x="670" y="550">2.5 V (Bank 3)</text>
+<g text-anchor="middle">
+<text x="132.5" y="619" font-size="15" font-weight="bold">IC9 · 1.8 V regulator</text><text x="132.5" y="642">USB–JTAG circuitry</text><text x="132.5" y="661">CPLD VCCINT</text>
+<text x="382.5" y="619" font-size="15" font-weight="bold">IC7 · TI TPS75003</text><text x="382.5" y="640">1.2 V VCCINT · 2.5 V VCCAUX</text><text x="382.5" y="661">3.3 V VCCO (Banks 0–2)</text>
+<text x="657.5" y="619" font-size="15" font-weight="bold">IC8 · LTC3412</text><text x="657.5" y="640">2.5 V DDR VDD / VDDQ</text><text x="657.5" y="661">FPGA VCCO (Bank 3)</text>
+<text x="907.5" y="619" font-size="15" font-weight="bold">Resistor divider</text><text x="907.5" y="640">2.5 V → 1.25 V VREF</text><text x="907.5" y="661">FPGA + DDR SDRAM</text>
+</g></g>
+<text x="20" y="713" font-size="12" fill="#52677b">Functional connections only. Bidirectional arrows indicate data/control exchange, not individual pin directions.</text>
 </g></svg>
