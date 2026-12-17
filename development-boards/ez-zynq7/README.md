@@ -36,6 +36,10 @@ This AI-edited illustration shows the expansion board on the left and the EBAZ42
 
 Component population can vary between board revisions; part numbers above refer to the published schematic rather than inspection of a specific unit.
 
+### Main board PCB layout
+
+[![EBAZ4205 PCB routing with three expansion headers along the lower edge](images/ebaz4205-pcb-layout.webp)](images/ebaz4205-pcb-layout.webp)
+
 ## Board-level architecture
 
 ![EBAZ4205 Zynq-7010 board architecture](ebaz4205-board-architecture.svg)
