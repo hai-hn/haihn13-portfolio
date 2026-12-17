@@ -8,6 +8,17 @@ I designed a custom processor board around the Texas Instruments AM335x for SunO
 
 *PowerPBX Core Board Rev. 1.0. The silkscreen identifies SunOcean Technology and the 2015 design date.*
 
+## Why I moved from Blackfin to AM335x
+
+I encountered recurring software faults while running the [eight-port Blackfin PBX](../blackfin-bf533-ip-pbx/) on uClinux. Blackfin provided memory protection but lacked the virtual-to-physical address translation needed for conventional Linux process isolation. I chose the AM335x because its Arm Cortex-A8 MMU lets Linux give each process a separate virtual address space.
+
+I kept the modular telephony architecture and doubled the line capacity. Both designs use one dual-channel Si32260 per module.
+
+| Design | Linux memory model | Voice modules | FXS ports |
+|---|---|---:|---:|
+| Blackfin IP PBX | uClinux (NOMMU) | 4 | 8 |
+| SunOcean PowerPBX | Linux with Cortex-A8 MMU | 8 | 16 |
+
 ## Hardware design
 
 The core board hosts the processor. The telephony carrier connects the system to analog phones through eight plug-in modules, each with one dual-channel Si32260 ProSLIC. Together they provide 16 FXS ports.

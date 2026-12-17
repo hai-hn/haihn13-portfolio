@@ -12,6 +12,10 @@ This embedded IP PBX project integrates an Analog Devices **Blackfin processor**
 
 The key integration problem is moving real-time voice samples between an analog line interface and software call-processing functions while maintaining control of the SLIC hardware.
 
+## Platform migration
+
+Recurring faults on the uClinux build led me to select an MMU-enabled Linux platform for the next design. I retained the modular Si32260 voice interface in [SunOcean PowerPBX](../../pcb-design/powerpbx-am335x-coreboard/#why-i-moved-from-blackfin-to-am335x) and expanded from eight to sixteen FXS ports.
+
 ## Modular hardware
 
 I designed the four-layer mainboard in Cadence OrCAD / Allegro. Four plug-in modules each carry one Si32260 dual ProSLIC, providing eight FXS ports in total.
