@@ -1,6 +1,6 @@
 # Zynq PBX — Core board and backplane
 
-[PCB Design](../) · [Si32260 module](../module-fxs-32260/)
+[PCB Design](../) · [Zynq PBX project](../../projects/02-zynq-pbx/) · [Si32260 module](../module-fxs-32260/)
 
 The 8-layer Zynq core board plugs into a 4-layer backplane. The backplane follows the modular layout of the [Blackfin IP PBX](../blackfin-bf533-ip-pbx/#my-four-layer-design-based-on-ip08) and accepts dual-channel Si32260 modules.
 
