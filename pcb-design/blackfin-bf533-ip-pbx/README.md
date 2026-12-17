@@ -8,7 +8,9 @@ I designed the **four-layer Blackfin mainboard** in **Cadence OrCAD / Allegro** 
 
 ![Blackfin connected to four dual-channel Si32260 modules](images/modular-ports.svg)
 
-Blue traces show the shared PCM/TDM voice path. Green traces show the SPI control path through the CPLD. The diagram numbers the two ports on each module consecutively for clarity.
+[Blackfin and CPLD pins, J100–J400, clock timing and Si32260 packages](pin-map.md)
+
+Blue traces show the shared PCM/TDM voice path. Green traces show the reconstructed SPORT1 control path through the CPLD. The diagram numbers the two ports on each module consecutively for clarity.
 
 The original layout files are no longer available. The diagrams reconstruct the hardware interfaces without assigning copper layers, trace geometry or a final bill of materials.
 
@@ -62,7 +64,7 @@ For an Ethernet bring-up check, capture both chip selects while reading one cont
 
 Sheet 6 shows two regulators fed by the same DC input. Sheet 3 adds four LM1117-3.3 regulators (U13–U16) for the module supplies. Sheet 1 shows the 1.2 V and 3.3 V rails alongside the reset supervisors. During bring-up, check the rails and reset release before probing the external bus.
 
-The separate **2.048 MHz oscillator Y2** on sheet 3 supplies the PCM clock network. Follow PCLK1–PCLK4 to the four module headers and compare each clock with FSYNC. At an assumed 8 kHz frame rate, 2.048 MHz gives 256 bit periods per frame. The actual slot assignments depend on the firmware.
+The separate **2.048 MHz oscillator Y2** on sheet 3 supplies the PCM clock network. Follow PCLK1–PCLK4 to the four module headers and compare each clock with FSYNC. At the Si32260 target frame rate of 8 kHz, 2.048 MHz gives 256 bit periods per frame. The actual slot assignments depend on the firmware.
 
 ## Four-layer layout considerations
 
