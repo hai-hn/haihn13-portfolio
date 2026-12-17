@@ -18,7 +18,7 @@ The diagram shows how the Astfin2 0.4.0 driver selects each FX08 module through 
 
 ## My four-layer design based on IP08
 
-I designed the four-layer Blackfin mainboard in Cadence OrCAD / Allegro using the IP08 schematic as a reference. This design uses four dual-channel Si32260 modules for eight FXS ports.
+I designed the four-layer Blackfin mainboard in Cadence OrCAD / Allegro using the IP08 schematic as a reference. This design uses four [dual-channel Si32260 modules](../module-fxs-32260/) for eight FXS ports.
 
 [47-pin and 60-pin comparison](images/module-pin-reference.svg) · [Pin mapping and clock timing](pin-map.md)
 
