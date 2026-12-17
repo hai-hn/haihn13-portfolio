@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" font-family="Arial, sans-serif" text-anchor="middle" fill="#153450">
+<title>Blackfin IP PBX — conceptual hardware interfaces</title>
+<rect width="1000" height="350" fill="white"/>
+<text x="500" y="40" font-size="23" font-weight="bold">Blackfin IP PBX  /  Voice and control interfaces</text>
+<rect x="24" y="75" width="320" height="242" rx="10" fill="#e4f1ff" stroke="#235b91"/>
+<rect x="525" y="75" width="246" height="242" rx="10" fill="#dbf5f1" stroke="#317c77"/>
+<rect x="850" y="144" width="135" height="100" rx="8" fill="#f3f7fb" stroke="#54748f"/>
+<g font-size="20" font-weight="bold"><text x="184" y="112">Blackfin processor</text><text x="648" y="112">Si32260 ProSLIC</text></g>
+<g font-size="17"><rect x="44" y="141" width="280" height="52" rx="6" fill="white"/><text x="184" y="173">DMA buffers ↔ SPORT</text><text x="434" y="155">PCM / TDM</text><text x="648" y="173">Voice samples</text><path d="M351 167h167" stroke="#235b91" stroke-width="2"/><path d="M345 167l10 -6v12Z M524 167l-10 -6v12Z"/><rect x="44" y="228" width="280" height="52" rx="6" fill="white"/><text x="184" y="260">SPI controller</text><text x="434" y="242">SPI</text><text x="648" y="260">Control registers</text><path d="M351 254h167" stroke="#235b91" stroke-width="2"/><path d="M345 254l10 -6v12Z M524 254l-10 -6v12Z"/><text x="810" y="182">FXS</text><path d="M776 195h69" stroke="#235b91" stroke-width="2"/><path d="M772 195l10 -6v12Z M849 195l-10 -6v12Z"/><text x="917" y="189">Analog</text><text x="917" y="212">telephone</text></g></svg>

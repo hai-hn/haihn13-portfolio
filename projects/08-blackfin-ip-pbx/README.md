@@ -4,6 +4,8 @@
 
 > Documentation in progress. The architecture below combines confirmed project experience with engineering design considerations. Exact board configurations, measured results, and source-code details require verification against the original hardware and firmware.
 
+[PCB design and voice interface diagram](../../pcb-design/blackfin-bf533-ip-pbx/)
+
 ## Project overview
 
 This embedded IP PBX project integrates an Analog Devices **Blackfin processor** with **Silicon Labs Si32260 ProSLIC** devices to support analog subscriber lines and VoIP services. The implementation involved **uClinux porting/build work** and **Asterisk integration**.
