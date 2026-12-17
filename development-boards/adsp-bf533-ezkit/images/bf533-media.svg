@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="416" viewBox="0 0 1160 416" role="img"><title>Audio and Video Signal Paths</title>
+<defs><marker id="a" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#415c76"/></marker></defs><rect width="1160" height="416" fill="white"/><g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" fill="#152f4c">
+<text x="580" y="33" font-size="25" font-weight="bold">Audio and Video Signal Paths</text>
+<rect x="29" y="61" width="232" height="68" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="145" y="90" font-size="18" font-weight="bold">Analog input</text>
+<text x="145" y="113" font-size="16" font-weight="normal">J5  ·  4 channels</text>
+<path d="M261 95h58" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="319" y="61" width="232" height="68" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="435" y="90" font-size="18" font-weight="bold">AD1836A</text>
+<text x="435" y="113" font-size="16" font-weight="normal">ADC</text>
+<path d="M551 95h58" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="609" y="61" width="232" height="68" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="725" y="90" font-size="18" font-weight="bold">SPORT0 RX</text>
+<text x="725" y="113" font-size="16" font-weight="normal">Audio samples</text>
+<path d="M841 95h58" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="899" y="61" width="232" height="68" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="1015" y="90" font-size="18" font-weight="bold">DMA</text>
+<text x="1015" y="113" font-size="16" font-weight="normal">Input buffer</text>
+<rect x="29" y="150" width="232" height="68" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="145" y="179" font-size="18" font-weight="bold">Output buffer</text>
+<text x="145" y="202" font-size="16" font-weight="normal">DMA</text>
+<path d="M261 184h58" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="319" y="150" width="232" height="68" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="435" y="179" font-size="18" font-weight="bold">SPORT0 TX</text>
+<text x="435" y="202" font-size="16" font-weight="normal">Audio samples</text>
+<path d="M551 184h58" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="609" y="150" width="232" height="68" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="725" y="179" font-size="18" font-weight="bold">AD1836A</text>
+<text x="725" y="202" font-size="16" font-weight="normal">DAC</text>
+<path d="M841 184h58" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="899" y="150" width="232" height="68" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="1015" y="179" font-size="18" font-weight="bold">Analog output</text>
+<text x="1015" y="202" font-size="16" font-weight="normal">J4  ·  6 channels</text>
+<rect x="29" y="239" width="232" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="145" y="268" font-size="18" font-weight="bold">Analog video in</text>
+<text x="145" y="291" font-size="16" font-weight="normal">J8</text>
+<path d="M261 273h58" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="319" y="239" width="232" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="435" y="268" font-size="18" font-weight="bold">ADV7183B</text>
+<text x="435" y="291" font-size="16" font-weight="normal">Video decoder</text>
+<path d="M551 273h58" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="609" y="239" width="232" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="725" y="268" font-size="18" font-weight="bold">PPI input</text>
+<text x="725" y="291" font-size="16" font-weight="normal">8-bit pixel bus</text>
+<path d="M841 273h58" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="899" y="239" width="232" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="1015" y="268" font-size="18" font-weight="bold">DMA</text>
+<text x="1015" y="291" font-size="16" font-weight="normal">Frame buffer</text>
+<rect x="29" y="328" width="232" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="145" y="357" font-size="18" font-weight="bold">Frame buffer</text>
+<text x="145" y="380" font-size="16" font-weight="normal">DMA</text>
+<path d="M261 362h58" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="319" y="328" width="232" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="435" y="357" font-size="18" font-weight="bold">PPI output</text>
+<text x="435" y="380" font-size="16" font-weight="normal">8-bit pixel bus</text>
+<path d="M551 362h58" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="609" y="328" width="232" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="725" y="357" font-size="18" font-weight="bold">ADV7171</text>
+<text x="725" y="380" font-size="16" font-weight="normal">Video encoder</text>
+<path d="M841 362h58" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="899" y="328" width="232" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="1015" y="357" font-size="18" font-weight="bold">Analog video out</text>
+<text x="1015" y="380" font-size="16" font-weight="normal">J8</text>
+</g></svg>
