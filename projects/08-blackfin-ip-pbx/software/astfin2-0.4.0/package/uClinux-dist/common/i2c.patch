@@ -1,0 +1,124 @@
+--- uClinux-dist-2008R1-RC8/linux-2.6.x/drivers/i2c/chips/pca9539.c	2007-01-10 03:32:17.000000000 -0500
++++ uClinux-dist-2008R1-RC8/linux-2.6.x/drivers/i2c/chips/pca9539.c	2008-05-14 10:39:31.000000000 -0400
+@@ -2,6 +2,7 @@
+     pca9539.c - 16-bit I/O port with interrupt and reset
+ 
+     Copyright (C) 2005 Ben Gardner <bgardner@wabtec.com>
++    Modified for BR4-Appliance by <mark@astfin.org> & <dpn@uCpbx.com)
+ 
+     This program is free software; you can redistribute it and/or modify
+     it under the terms of the GNU General Public License as published by
+@@ -12,25 +13,17 @@
+ #include <linux/init.h>
+ #include <linux/slab.h>
+ #include <linux/i2c.h>
++#include <linux/i2c-pca9539.h>
+ #include <linux/hwmon-sysfs.h>
+ 
+ /* Addresses to scan */
+-static unsigned short normal_i2c[] = {0x74, 0x75, 0x76, 0x77, I2C_CLIENT_END};
++static unsigned short normal_i2c[] = {0x74, I2C_CLIENT_END};
++
++struct i2c_client *self_i2c_client;
+ 
+ /* Insmod parameters */
+ I2C_CLIENT_INSMOD_1(pca9539);
+ 
+-enum pca9539_cmd
+-{
+-	PCA9539_INPUT_0		= 0,
+-	PCA9539_INPUT_1		= 1,
+-	PCA9539_OUTPUT_0	= 2,
+-	PCA9539_OUTPUT_1	= 3,
+-	PCA9539_INVERT_0	= 4,
+-	PCA9539_INVERT_1	= 5,
+-	PCA9539_DIRECTION_0	= 6,
+-	PCA9539_DIRECTION_1	= 7,
+-};
+ 
+ static int pca9539_attach_adapter(struct i2c_adapter *adapter);
+ static int pca9539_detect(struct i2c_adapter *adapter, int address, int kind);
+@@ -137,9 +130,9 @@
+ 	if (kind < 0) {
+ 		/* Detection: the pca9539 only has 8 registers (0-7).
+ 		   A read of 7 should succeed, but a read of 8 should fail. */
+-		if ((i2c_smbus_read_byte_data(new_client, 7) < 0) ||
++	/*	if ((i2c_smbus_read_byte_data(new_client, 7) < 0) ||
+ 		    (i2c_smbus_read_byte_data(new_client, 8) >= 0))
+-			goto exit_kfree;
++			goto exit_kfree; */
+ 	}
+ 
+ 	strlcpy(new_client->name, "pca9539", I2C_NAME_SIZE);
+@@ -154,6 +147,10 @@
+ 	if (err)
+ 		goto exit_detach;
+ 
++	self_i2c_client =new_client;
++
++        printk(KERN_ERR "PCA9539 Initialized for %x\n",address);
++
+ 	return 0;
+ 
+ exit_detach:
+@@ -164,6 +161,8 @@
+ 	return err;
+ }
+ 
++
++
+ static int pca9539_detach_client(struct i2c_client *client)
+ {
+ 	int err;
+@@ -187,6 +186,51 @@
+ 	i2c_del_driver(&pca9539_driver);
+ }
+ 
++int  pca9539_set_byte(u8 val, int cmd)
++{
++  /* Validate the command buffer */
++  if ((cmd != PCA9539_OUTPUT_0) && (cmd != PCA9539_OUTPUT_1) && (cmd != PCA9539_DIRECTION_0) && (cmd != PCA9539_DIRECTION_1)){
++    printk(KERN_ERR "%s:Invalid Command %x\n,",__FUNCTION__,cmd);
++    return  -EINVAL;;
++  }
++
++  /* Check the client has been set */
++  if (self_i2c_client == NULL){
++    printk(KERN_ERR "%s:Device is not attached to smbus subsystem\n,",__FUNCTION__);
++    return -ENODEV;
++  }
++
++  i2c_smbus_write_byte_data(self_i2c_client, cmd, val);
++
++  return 0;
++}
++
++
++int  pca9539_get_byte(u8 *val, int cmd)
++{
++  /* Validate the command buffer */
++  if ((cmd != PCA9539_OUTPUT_0) && (cmd != PCA9539_OUTPUT_1) && (cmd != PCA9539_DIRECTION_0) && (cmd != PCA9539_DIRECTION_1)){
++    printk(KERN_ERR "%s:Invalid Command %x\n,",__FUNCTION__,cmd);
++    return  -EINVAL;;
++  }
++
++  /* Check the client has been set */
++  if (self_i2c_client == NULL){
++    printk(KERN_ERR "%s:Device is not attached to smbus subsystem\n,",__FUNCTION__);
++    return -ENODEV;
++  }
++
++  *val = i2c_smbus_read_byte_data(self_i2c_client, cmd);
++
++  return 0;
++}
++
++
++
++EXPORT_SYMBOL(pca9539_set_byte);
++EXPORT_SYMBOL(pca9539_get_byte);
++
++
+ MODULE_AUTHOR("Ben Gardner <bgardner@wabtec.com>");
+ MODULE_DESCRIPTION("PCA9539 driver");
+ MODULE_LICENSE("GPL");

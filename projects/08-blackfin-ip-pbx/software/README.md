@@ -2,6 +2,8 @@
 
 I used Astfin2 0.4.0 as the starting point for my Blackfin PBX firmware. The source references below describe the archived FX08 target. The custom board uses four dual-channel Si32260 modules. Its final patches, build configuration and binary have not been matched to this archive.
 
+[Browse Astfin2 source](astfin2-0.4.0/) · [Build FX08 firmware](BUILD.md) · [Example configuration](fx08.config) · [Archive changes](ARCHIVE.md)
+
 ## From configuration to firmware
 
 | Stage | Source in astfin2-0.4.0 | What it controls |

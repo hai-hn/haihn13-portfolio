@@ -1,0 +1,77 @@
+#########################################################################
+# This program is free software; you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# The Free Software Foundation; version 3 of the License.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+# Copyright @ 2008 Astfin <mark@astfin.org>
+# Primary Authors: mark@astfin.org, pawel@astfin.org
+#########################################################################
+
+config ASTFIN_PACKAGE_ASTERISK
+	bool "Asterisk"
+	default y
+	help
+		Open source PBX
+
+config ASTFIN_PACKAGE_ASTERISK_VERBOSE
+	bool "Asterisk custom setting"
+	default n
+	depends ASTFIN_PACKAGE_ASTERISK
+	help
+		Custom setting for Asterisk menuconfig
+
+config ASTFIN_SPANDSP_CALLERID
+        bool "SpanDSP based CallerID"
+        default y
+        depends ASTFIN_PACKAGE_ASTERISK
+        help    
+                SpanDSP based CallerID decoding, experimental
+
+config ASTFIN_PACKAGE_ASTERISK-H323
+        bool "h.323 support for Asterisk"
+        default n
+        depends ASTFIN_PACKAGE_ASTERISK
+        help
+                h.323 support for Asterisk, experimental
+
+choice
+        prompt "Asterisk GUI"
+        depends on (ASTFIN_PACKAGE_ASTERISK)
+        default ASTFIN_PACKAGE_ASTERISKGUI if (ASTFIN_IP04 || ASTFIN_STAMP537 || ASTFIN_TL_2XS || ASTFIN_PR1_APPLIANCE || ASTFIN_BR4_APPLIANCE || ASTFIN_FX08)
+
+config ASTFIN_PACKAGE_ASTERISKGUI
+        bool "Asterisk GUI ver. 2"
+        depends on (ASTFIN_PACKAGE_ASTERISK)
+        help
+          Digium's Asterisk GUI ver. 2.
+
+
+config ASTFIN_PACKAGE_NOGUI
+        bool "Asterisk without GUI"
+        depends on (ASTFIN_PACKAGE_ASTERISK)
+        help
+          Asterisk without web based GUI.
+endchoice
+
+config ASTFIN_PACKAGE_ASTERISK_G729
+        bool "g.729 codec EVALUATION ONLY, READ HELP!!!!"
+        default n
+        depends ASTFIN_PACKAGE_ASTERISK && !ASTFIN_IP01
+        help    
+                g.729 codec for testing/evaluation purposes only.
+                You need to pay royalties to patent holders if
+                you want to use it for commercial purposes.
+                Please contact SIPRO (www.sipro.com) to obtain applicable
+                licenses.
+
+                Astfin is not responsible nor shall it be held liable
+                for licensing and/or patent infringement,
+                including but not limited to indirect infingment,
+                contributory infringement and induced infringement.
+
+		Please note that in addition you will need to compile g729 library (libgfdots).
+	

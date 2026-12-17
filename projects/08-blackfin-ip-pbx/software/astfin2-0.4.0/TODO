@@ -1,0 +1,7 @@
+Fix oslec to use the latest spandsp already available in the system
+Merge bfsi with bfsi_tlg
+Fix support for STAMP 
+Add support for switching between ulaw and alaw to echo cancellation code.
+Add GPIO support to the e/c module.
+Fix tftpd
+

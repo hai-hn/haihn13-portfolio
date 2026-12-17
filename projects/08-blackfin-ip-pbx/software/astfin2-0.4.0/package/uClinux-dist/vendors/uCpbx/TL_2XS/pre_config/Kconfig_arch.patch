@@ -1,0 +1,97 @@
+--- uClinux-dist-2008R1-RC8/linux-2.6.x/arch/blackfin/mach-bf537/boards/Kconfig	2007-11-09 20:01:29.000000000 -0500
++++ uClinux-dist-2008R1-RC8/linux-2.6.x/arch/blackfin/mach-bf537/boards/Kconfig	2007-11-09 20:23:26.000000000 -0500
+@@ -1,6 +1,6 @@
+ choice
+ 	prompt "System type"
+-	default BFIN537_STAMP
++	default TL_2XS
+ 	help
+ 	  Select your board!
+ 
+@@ -32,4 +32,10 @@
+ 	help
+ 	  Generic or Custom board support.
+ 
++config TL_2XS
++       bool "TL_2XS"
++       depends on (BF536)
++       help
++         TL_2XS board Support
++
+ endchoice
+--- uClinux-dist-2008R1-RC8/linux-2.6.x/arch/blackfin/Kconfig	2007-11-09 20:01:29.000000000 -0500
++++ uClinux-dist-2008R1-RC8/linux-2.6.x/arch/blackfin/Kconfig	2007-11-09 20:23:26.000000000 -0500
+@@ -74,7 +74,7 @@
+ 
+ choice
+ 	prompt "CPU"
+-	default BF533
++	default BF536
+ 
+ config BF522
+ 	bool "BF522"
+@@ -242,6 +242,12 @@
+ 	depends on (BFIN533_STAMP)
+ 	default y
+ 
++config MEM_MT48LC32M8A2_75
++       bool
++       depends on (TL_2XS)
++       default y
++
++
+ config MEM_MT48LC16M16A2TG_75
+ 	bool
+ 	depends on (BFIN533_EZKIT || BFIN561_EZKIT \
+@@ -278,7 +284,7 @@
+ config CMDLINE
+ 	string "Initial kernel command string"
+ 	depends on CMDLINE_BOOL
+-	default "console=ttyBF0,57600"
++	default "console=ttyBF0,115200"
+ 	help
+ 	  If you don't have a boot loader capable of passing a command line string
+ 	  to the kernel, you may specify one here. As a minimum, you should specify
+@@ -290,7 +296,7 @@
+ 	int "Crystal Frequency in Hz"
+ 	default "11059200" if BFIN533_STAMP
+ 	default "27000000" if BFIN533_EZKIT
+-	default "25000000" if (BFIN537_STAMP || BFIN527_EZKIT || H8606_HVSISTEMAS)
++	default "25000000" if (BFIN537_STAMP || BFIN527_EZKIT || H8606_HVSISTEMAS || TL_2XS)
+ 	default "30000000" if BFIN561_EZKIT
+ 	default "24576000" if PNAV10
+ 	help
+@@ -325,6 +331,7 @@
+ 	default "45" if BFIN533_STAMP
+ 	default "20" if (BFIN537_STAMP || BFIN527_EZKIT || BFIN548_EZKIT)
+ 	default "22" if BFIN533_BLUETECHNIX_CM
++	default "20" if TL_2XS
+ 	default "20" if BFIN537_BLUETECHNIX_CM
+ 	default "20" if BFIN561_BLUETECHNIX_CM
+ 	default "20" if BFIN561_EZKIT
+@@ -362,6 +369,7 @@
+ 	default 5 if BFIN533_STAMP
+ 	default 4 if (BFIN537_STAMP || BFIN527_EZKIT || BFIN548_EZKIT)
+ 	default 5 if BFIN533_BLUETECHNIX_CM
++	default 4 if TL_2XS
+ 	default 4 if BFIN537_BLUETECHNIX_CM
+ 	default 4 if BFIN561_BLUETECHNIX_CM
+ 	default 5 if BFIN561_EZKIT
+@@ -422,7 +430,7 @@
+ 	default  64 if BFIN537_STAMP
+ 	default  64 if BFIN548_EZKIT
+ 	default  64 if BFIN561_EZKIT
+-	default 128 if BFIN533_STAMP
++	default 64 if (TL_2XS)
+ 	default  64 if PNAV10
+ 	default  32 if H8606_HVSISTEMAS
+ 
+@@ -434,7 +442,7 @@
+ 	default  9 if H8606_HVSISTEMAS
+ 	default 10 if BFIN527_EZKIT
+ 	default 10 if BFIN537_STAMP
+-	default 11 if BFIN533_STAMP
++	default 10 if (TL_2XS)
+ 	default 10 if PNAV10
+ 
+ 

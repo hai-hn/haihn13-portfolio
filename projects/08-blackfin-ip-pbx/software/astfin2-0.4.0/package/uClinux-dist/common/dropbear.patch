@@ -1,0 +1,157 @@
+--- uClinux-dist-2008R1-RC8/user/dropbear/config.h.in_orig	2007-10-27 22:03:24.000000000 +0800
++++ uClinux-dist-2008R1-RC8/user/dropbear/config.h.in	2007-10-27 22:04:00.000000000 +0800
+@@ -22,7 +22,7 @@
+ #undef CONF_WTMP_FILE
+ 
+ /* Disable use of lastlog() */
+-#undef DISABLE_LASTLOG
++#define DISABLE_LASTLOG=y
+ 
+ /* Use PAM */
+ #undef DISABLE_PAM
+--- uClinux-dist-2008R1-RC8/user/dropbear/Makefile.in_orig	2007-10-27 22:07:14.000000000 +0800
++++ uClinux-dist-2008R1-RC8/user/dropbear/Makefile.in	2007-10-27 22:07:47.000000000 +0800
+@@ -10,7 +10,7 @@
+ # Hopefully that seems intuitive.
+ 
+ ifndef PROGRAMS
+-	PROGRAMS=dropbear dbclient dropbearkey dropbearconvert
++	PROGRAMS=dropbear dbclient dropbearkey dropbearconvert ssh scp
+ endif
+ 
+ LTC=libtomcrypt/libtomcrypt.a
+--- uClinux-dist-2008R1-RC8/user/dropbear/svr-main.c_orig	2007-10-28 19:57:51.000000000 +0800
++++ uClinux-dist-2008R1-RC8/user/dropbear/svr-main.c	2007-10-28 19:55:04.000000000 +0800
+@@ -264,7 +264,11 @@
+ 				goto out;
+ 			}
+ 
++#ifdef __uClinux__
++			fork_ret = vfork();
++#else
+ 			fork_ret = fork();
++#endif
+ 			if (fork_ret < 0) {
+ 				dropbear_log(LOG_WARNING, "error forking: %s", strerror(errno));
+ 				goto out;
+--- uClinux-dist-2008R1-RC8/user/dropbear/compat.c_orig	2007-10-28 19:59:39.000000000 +0800
++++ uClinux-dist-2008R1-RC8/user/dropbear/compat.c	2007-10-28 20:00:13.000000000 +0800
+@@ -162,7 +162,11 @@
+ 
+ 	int fd;
+ 
++#ifdef __uClinux__
++	switch (vfork()) {
++#else
+ 	switch (fork()) {
++#endif
+ 		case -1:
+ 			return (-1);
+ 		case 0:
+--- uClinux-dist-2008R1-RC8/user/dropbear/cli-authpasswd.c_orig	2007-10-28 19:59:17.000000000 +0800
++++ uClinux-dist-2008R1-RC8/user/dropbear/cli-authpasswd.c	2007-10-28 19:57:00.000000000 +0800
+@@ -64,7 +64,11 @@
+ 		return NULL;
+ 	}
+ 
++#ifdef __uClinux__
++	pid = vfork();
++#else
+ 	pid = fork();
++#endif
+ 
+ 	if (pid < 0) {
+ 		TRACE(("fork error"))
+--- uClinux-dist-2008R1-RC8/user/dropbear/options.h_orig   2007-11-21 22:14:07.000000000 +0800
++++ uClinux-dist-2008R1-RC8/user/dropbear/options.h      2007-11-21 22:14:04.000000000 +0800
+@@ -111,7 +111,7 @@
+
+ /* Whether to print the message of the day (MOTD). This doesn't add much code
+  * size */
+-#define DO_MOTD
++/*#define DO_MOTD*/
+
+ /* The MOTD file path */
+ #ifndef MOTD_FILENAME
+--- uClinux-dist-2008R1-RC8/user/login/passwd.c	2008-02-10 15:05:44.000000000 -0500
++++ uClinux-dist-2008R1-RC8/user/login/passwd.c	2008-02-10 14:59:51.000000000 -0500
+@@ -33,7 +33,7 @@
+ char *version = "v1.0.3";
+ 
+ #if defined(CONFIG_USER_FLATFSD_FLATFSD)
+-#define WORK_DIR	"/etc/config/"
++#define WORK_DIR	"/etc/"
+ #else
+ #define WORK_DIR	"/var/"
+ #endif
+@@ -81,8 +81,8 @@
+ 	int foundit = 0;
+ 	int isroot;
+ 
+-	unlink("/etc/config/npasswd");
+-	fto = fopen("/etc/config/npasswd", "w");
++	unlink("/persistent/etc/npasswd");
++	fto = fopen("/persistent/etc/npasswd", "w");
+ 	if (fto) {
+ 		for(setpwent(); (pwp = getpwent()) != NULL;) {
+ 			if (strcmp(pwp->pw_name, user) == 0) {
+@@ -103,7 +103,7 @@
+ 			putpwent(&pws, fto);
+ 		}
+ 		fclose(fto);
+-		rename("/etc/config/npasswd", "/etc/config/passwd");
++		rename("/persistent/etc/npasswd", "/persistent/etc/passwd");
+ 	}
+ }
+ 
+--- uClinux-dist-2008R1-RC8/user/dropbear/Makefile.orig	2008-03-26 12:31:20.000000000 -0400
++++ uClinux-dist-2008R1-RC8/user/dropbear/Makefile	2008-03-26 12:39:34.000000000 -0400
+@@ -1,5 +1,5 @@
+ all: build/Makefile build-host/Makefile
+-	$(MAKE) -C build MULTI=1 PROGRAMS="dropbear dbclient dropbearkey dropbearconvert scp"
++	$(MAKE) -C build MULTI=1 SCPPROGRESS=1 PROGRAMS="dropbear dropbearkey dropbearconvert dbclient ssh scp"
+ 	$(MAKE) -C build-host dropbearkey
+ 
+ build/Makefile:
+@@ -38,6 +38,8 @@
+ 	$(ROMFSINST) build/dropbearmulti /bin/dropbear
+ 	$(ROMFSINST) -s dropbear /bin/dropbearkey
+ 	$(ROMFSINST) -s dropbear /bin/dbclient
++	$(ROMFSINST) -s dropbear /bin/ssh
++	$(ROMFSINST) -s dropbear /bin/scp
+ 	$(ROMFSINST) -s dropbear /bin/dropbearconvert
+ 	$(ROMFSINST) -s dropbear /bin/scp
+ 	$(ROMFSINST) -a "ssh     stream tcp nowait root /bin/dropbear -i 2 > /dev/null" /etc/inetd.conf
+--- uClinux-dist-2008R1-RC8/user/dropbear/scp.c	2008-03-27 12:20:27.000000000 -0400
++++ uClinux-dist-2008R1-RC8/user/dropbear/scp.c	2008-03-27 12:46:14.000000000 -0400
+@@ -195,7 +195,7 @@
+ 
+     /* uClinux needs to build the args here before vforking,
+        otherwise we do it later on. */
+-#ifdef __uClinux__
++#ifndef __uClinux__
+ 		replacearg(&args, 0, "%s", ssh_program);
+ 		if (remuser != NULL)
+ 			addargs(&args, "-l%s", remuser);
+@@ -219,7 +219,7 @@
+ 		close(pin[0]);
+ 		close(pout[1]);
+ 
+-#ifndef __uClinux__
++#ifdef __uClinux__
+ 		replacearg(&args, 0, "%s", ssh_program);
+ 		if (remuser != NULL)
+ 			addargs(&args, "-l%s", remuser);
+@@ -312,10 +312,12 @@
+ 	memset(&args, '\0', sizeof(args));
+ 	args.list = NULL;
+ 	addargs(&args, "%s", ssh_program);
++#ifndef __uClinux__
+ 	addargs(&args, "-x");
+ 	addargs(&args, "-oForwardAgent no");
+ 	addargs(&args, "-oPermitLocalCommand no");
+ 	addargs(&args, "-oClearAllForwardings yes");
++#endif
+ 
+ 	fflag = tflag = 0;
+ 	while ((ch = getopt(argc, argv, "dfl:prtvBCc:i:P:q1246S:o:F:")) != -1)

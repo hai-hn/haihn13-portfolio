@@ -1,0 +1,22 @@
+#!/bin/sh
+# Start up file for lec
+
+case $1 in
+	start)	modprobe ec_module encoding=2 doubletail=2;;
+	stop) 	modprobe -r ec_module;;
+	restart) modprobe -r ec_module;
+		 modprobe ec_module encoding=2 doubletail=2;;
+	enable) rm -f /persistent/etc/rc.d/S39lec; 
+	        ln -s /persistent/etc/init.d/lec /persistent/etc/rc.d/S39lec;;
+	disable) rm -f /persistent/etc/rc.d/S39lec;;
+        *) cat <<EOF;;
+Syntax: /etc/init.d/lec [command]
+
+Available commands:
+        start   Start the service
+        stop    Stop the service
+        restart Restart the service
+        enable  Enable service autostart
+        disable Disable service autostart
+EOF
+esac

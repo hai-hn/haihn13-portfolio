@@ -1,0 +1,25 @@
+--- uClinux-dist.R1.1-RC3/linux-2.6.x/include/asm-blackfin/mach-bf537/mem_init.h.orig	2007-10-22 18:55:48.000000000 -0400
++++ uClinux-dist.R1.1-RC3/linux-2.6.x/include/asm-blackfin/mach-bf537/mem_init.h	2007-10-22 18:57:21.000000000 -0400
+@@ -29,7 +29,7 @@
+  * 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA.
+  */
+ 
+-#if (CONFIG_MEM_MT48LC16M16A2TG_75 || CONFIG_MEM_MT48LC64M4A2FB_7E || CONFIG_MEM_MT48LC16M8A2TG_75 || CONFIG_MEM_GENERIC_BOARD || CONFIG_MEM_MT48LC32M8A2_75)
++#if (CONFIG_MEM_MT48LC16M16A2TG_75 || CONFIG_MEM_MT48LC64M4A2FB_7E || CONFIG_MEM_MT48LC16M8A2TG_75 || CONFIG_MEM_GENERIC_BOARD || CONFIG_MEM_MT48LC32M8A2_75 || CONFIG_MEM_MT48LC64M8A2_75)
+ #if (CONFIG_SCLK_HZ > 119402985)
+ #define SDRAM_tRP       TRP_2
+ #define SDRAM_tRP_num   2
+@@ -125,6 +125,13 @@
+ #define SDRAM_CL    CL_3
+ #endif
+ 
++#if (CONFIG_MEM_MT48LC64M8A2_75)
++  /*SDRAM INFORMATION: */
++#define SDRAM_Tref  64          /* Refresh period in milliseconds   */
++#define SDRAM_NRA   8192        /* Number of row addresses in SDRAM */
++#define SDRAM_CL    CL_3
++#endif
++
+ #if (CONFIG_MEM_MT48LC64M4A2FB_7E)
+   /*SDRAM INFORMATION: */
+ #define SDRAM_Tref  64		/* Refresh period in milliseconds   */

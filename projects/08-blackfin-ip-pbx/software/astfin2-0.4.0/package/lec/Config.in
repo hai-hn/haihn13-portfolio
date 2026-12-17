@@ -1,0 +1,21 @@
+#
+# Zarlink Hardware Based Echo Cancellation Module
+#
+
+#menu "LEC Support"
+config ASTFIN_PACKAGE_LEC	 
+         bool "Support for Zarlink Hardware Based Echo Canceller"	 
+         depends on ASTFIN_PACKAGE_UCLINUX_DIST && (ASTFIN_BR4_APPLIANCE || ASTFIN_PR1_APPLIANCE)	 
+         default "n"	 
+         ---help---	 
+           Say Y here if you have a hardware based echo cancellation	 
+           installed in your appliance.
+
+config ASTFIN_LEC_128
+            bool "Support for 128ms tail length (Zarlink chip)"
+            depends on  ASTFIN_PACKAGE_LEC && ASTFIN_BR4_APPLIANCE
+            help
+              Use this option if you have at least 16 channels chip.
+
+
+#endmenu

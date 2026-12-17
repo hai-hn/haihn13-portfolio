@@ -1,0 +1,61 @@
+#!/bin/sh
+#
+#/etc/rc
+#
+## The astfin main rc file - TL_2XS version
+
+mount -a
+mount -t ramfs ramfs /var/log
+mount -t ramfs ramfs /var/tmp
+
+
+if [ -f /persistent/.unpacked ]; then
+echo "We already have unpacked default configuration..."
+else
+echo "Can not find persistent configuration files"
+echo "We are going to unpack default configuration!!!"
+gzip -dc defaults.tgz | ( tar xvf - )
+touch /persistent/.unpacked
+fi
+rm /defaults.tgz
+
+#We will link all files/folders fro /etc/persistnet back to /etc
+for filename in `ls /persistent/etc/`; do
+        ln -sf /persistent/etc/$filename /etc/
+done
+
+# Mount Asterisk agi-bin as persistent
+ln -sf /persistent/var/lib/asterisk/agi-bin /var/lib/asterisk/
+
+if [ -d /etc/scripts ]; then
+ln -sf /etc/scripts /etc/asterisk/
+fi
+
+#Bring up lo interface
+ifconfig lo 127.0.0.1
+
+# setup persistent for tftpd
+if [ -f /bin/in.tftpd ]; then
+echo "tftp    dgram  udp wait   root /bin/in.tftpd -s /persistent/tftpboot" >> /etc/inetd.conf
+fi
+
+# start up services linked to rc.d
+for i in /persistent/etc/rc.d/S*; do
+        $i start
+done
+
+inetd &
+if [ -d /persistent/sounds/digits ];then
+rm -rf /var/lib/asterisk/sounds
+ln -sf /persistent/sounds /var/lib/asterisk/
+else
+sleep 3
+if test `ping -c 1 downloads.digium.com |grep "ttl" |wc -l` -gt 0
+then
+/bin/create_sounds
+fi
+fi
+ln -sf /persistent/sounds/moh /var/lib/asterisk/
+ln -sf /persistent/sounds/meetme /var/spool/asterisk/
+ln -sf /persistent/sounds/voicemail /var/spool/asterisk/
+cat /etc/motd
