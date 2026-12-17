@@ -1,41 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" font-family="Arial, sans-serif" text-anchor="middle" fill="#153450"><title>IP08 CPLD signal groups</title><rect width="1080" height="560" fill="white"/><text x="540" y="39" font-size="24" font-weight="700">IP08 v1.1  /  CPLD signal map</text>
 <rect x="347" y="70" width="386" height="458" fill="#e4f1ff" stroke="#235b91" stroke-width="2"/><text x="540" y="105" font-size="22" font-weight="700">U20 · Xilinx XC9572XL</text>
-<rect x="361" y="125" width="358" height="83" rx="8" fill="white" stroke="#54748f" stroke-width="1.6"/><text x="540" y="161.5" font-size="18" font-weight="700">Bank selects and strobes</text>
+<rect x="361" y="125" width="358" height="83" fill="white" stroke="#54748f" stroke-width="1.6"/><text x="540" y="161.5" font-size="18" font-weight="700">Bank selects and strobes</text>
 <text x="540" y="185.5" font-size="16" font-weight="400">AMS0–3 · ARE · AOE · AWE</text>
-<rect x="361" y="224" width="358" height="83" rx="8" fill="#dbf5f1" stroke="#54748f" stroke-width="1.6"/><text x="540" y="260.5" font-size="18" font-weight="700">Peripheral selects</text>
+<rect x="361" y="224" width="358" height="83" fill="#dbf5f1" stroke="#54748f" stroke-width="1.6"/><text x="540" y="260.5" font-size="18" font-weight="700">Peripheral selects</text>
 <text x="540" y="284.5" font-size="16" font-weight="400">CSETH0 · CSETH1 · NANDCE · CSUSB</text>
-<rect x="361" y="323" width="358" height="83" rx="8" fill="white" stroke="#54748f" stroke-width="1.6"/><text x="540" y="359.5" font-size="18" font-weight="700">Module control</text>
+<rect x="361" y="323" width="358" height="83" fill="white" stroke="#54748f" stroke-width="1.6"/><text x="540" y="359.5" font-size="18" font-weight="700">Module control</text>
 <text x="540" y="383.5" font-size="16" font-weight="400">nCS1–8 · BBSCLK · BBSDI · BBSDO</text>
-<rect x="361" y="422" width="358" height="83" rx="8" fill="white" stroke="#54748f" stroke-width="1.6"/><text x="540" y="458.5" font-size="18" font-weight="700">Status lines</text>
+<rect x="361" y="422" width="358" height="83" fill="white" stroke="#54748f" stroke-width="1.6"/><text x="540" y="458.5" font-size="18" font-weight="700">Status lines</text>
 <text x="540" y="482.5" font-size="16" font-weight="400">LED1A / B through LED8A / B</text>
-<rect x="20" y="70" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="133.5" y="106" font-size="18" font-weight="700">Blackfin bus</text>
+<rect x="20" y="70" width="227" height="82" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="133.5" y="106" font-size="18" font-weight="700">Blackfin bus</text>
 <text x="133.5" y="130" font-size="16" font-weight="400">Bank selects</text>
 <path d="M247 111h100" stroke="#54748f" stroke-width="2"/><text x="297" y="104" font-size="14" font-weight="400">AMS0–3</text>
-<rect x="20" y="164" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="133.5" y="200" font-size="18" font-weight="700">Bus control</text>
+<rect x="20" y="164" width="227" height="82" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="133.5" y="200" font-size="18" font-weight="700">Bus control</text>
 <text x="133.5" y="224" font-size="16" font-weight="400">Read and write strobes</text>
 <path d="M247 205h100" stroke="#54748f" stroke-width="2"/><text x="297" y="198" font-size="14" font-weight="400">Bus strobes</text>
-<rect x="20" y="258" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="133.5" y="294" font-size="18" font-weight="700">Serial control</text>
+<rect x="20" y="258" width="227" height="82" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="133.5" y="294" font-size="18" font-weight="700">Serial control</text>
 <text x="133.5" y="318" font-size="16" font-weight="400">SCLK · SDI · SDO</text>
 <path d="M247 299h100" stroke="#54748f" stroke-width="2"/><text x="297" y="292" font-size="14" font-weight="400">SPI</text>
-<rect x="20" y="352" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="133.5" y="388" font-size="18" font-weight="700">Blackfin SPORT1</text>
+<rect x="20" y="352" width="227" height="82" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="133.5" y="388" font-size="18" font-weight="700">Blackfin SPORT1</text>
 <text x="133.5" y="412" font-size="16" font-weight="400">CLK1 · FS1 · DR1 · DT1</text>
 <path d="M247 393h100" stroke="#54748f" stroke-width="2"/><text x="297" y="386" font-size="14" font-weight="400">SPORT1</text>
-<rect x="20" y="446" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="133.5" y="482" font-size="18" font-weight="700">Flash selection</text>
+<rect x="20" y="446" width="227" height="82" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="133.5" y="482" font-size="18" font-weight="700">Flash selection</text>
 <text x="133.5" y="506" font-size="16" font-weight="400">Boot device select</text>
 <path d="M247 487h100" stroke="#54748f" stroke-width="2"/><text x="297" y="480" font-size="14" font-weight="400">SPIFLASH</text>
-<rect x="833" y="70" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="946.5" y="106" font-size="18" font-weight="700">Dual Ethernet</text>
+<rect x="833" y="70" width="227" height="82" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="946.5" y="106" font-size="18" font-weight="700">Dual Ethernet</text>
 <text x="946.5" y="130" font-size="16" font-weight="400">U5 and U9 · DM9000A</text>
 <path d="M733 111h100" stroke="#54748f" stroke-width="2"/><text x="783" y="104" font-size="14" font-weight="400">CSETH0/1</text>
-<rect x="833" y="164" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="946.5" y="200" font-size="18" font-weight="700">NAND flash</text>
+<rect x="833" y="164" width="227" height="82" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="946.5" y="200" font-size="18" font-weight="700">NAND flash</text>
 <text x="946.5" y="224" font-size="16" font-weight="400">MT29F2G08AABWP</text>
 <path d="M733 205h100" stroke="#54748f" stroke-width="2"/><text x="783" y="198" font-size="14" font-weight="400">NANDCE</text>
-<rect x="833" y="258" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="946.5" y="294" font-size="18" font-weight="700">USB controller</text>
+<rect x="833" y="258" width="227" height="82" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="946.5" y="294" font-size="18" font-weight="700">USB controller</text>
 <text x="946.5" y="318" font-size="16" font-weight="400">U19 · ISP1362</text>
 <path d="M733 299h100" stroke="#54748f" stroke-width="2"/><text x="783" y="292" font-size="14" font-weight="400">CS/RD/WR</text>
-<rect x="833" y="352" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="946.5" y="388" font-size="18" font-weight="700">Module headers</text>
+<rect x="833" y="352" width="227" height="82" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="946.5" y="388" font-size="18" font-weight="700">Module headers</text>
 <text x="946.5" y="412" font-size="16" font-weight="400">J100 · J200 · J300 · J400</text>
 <path d="M733 393h100" stroke="#54748f" stroke-width="2"/><text x="783" y="386" font-size="14" font-weight="400">nCS1–8</text>
-<rect x="833" y="446" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="946.5" y="482" font-size="18" font-weight="700">Status LEDs</text>
+<rect x="833" y="446" width="227" height="82" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="946.5" y="482" font-size="18" font-weight="700">Status LEDs</text>
 <text x="946.5" y="506" font-size="16" font-weight="400">Eight signal pairs</text>
 <path d="M733 487h100" stroke="#54748f" stroke-width="2"/><text x="783" y="480" font-size="14" font-weight="400">LED A/B</text>
 </svg>
