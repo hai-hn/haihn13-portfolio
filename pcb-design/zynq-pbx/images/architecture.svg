@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="900" height="310" font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#173654">
+<title>Zynq PBX board architecture</title>
+<rect width="900" height="310" fill="white"/>
+<rect x="16" y="16" width="480" height="278" fill="#eff6fc" stroke="#26649a" stroke-width="2"/>
+<text x="256" y="55" font-size="23" font-weight="bold">Zynq core board</text>
+<rect x="42" y="78" width="428" height="190" fill="white" stroke="#26649a" stroke-width="2"/>
+<text x="256" y="116" font-size="21" font-weight="bold">Zynq SoC</text>
+<path d="M62 136H450V186H62Z M62 198H450V248H62Z" fill="#deedfa"/>
+<g font-size="18"><text x="256" y="167">Processing system (PS)</text><text x="256" y="229">Programmable logic (PL)</text></g>
+<path d="M496 155H640" stroke="#365673" stroke-width="3"/>
+<text x="568" y="140" font-size="16">Interconnect</text>
+<rect x="640" y="16" width="244" height="278" fill="#e3f6f1" stroke="#087867" stroke-width="2"/>
+<text x="762" y="162" fill="#066b5f" font-size="22" font-weight="bold">PBX backplane</text>
+</svg>
