@@ -14,9 +14,9 @@ EZ-ZYNQ7 combines the EBAZ4205 Zynq-7010 main board with an expansion daughter b
 
 ## Hardware interfaces
 
-![EZ-ZYNQ7 hardware map showing the 18-pin I/O header, two buttons, LEDs D2 and D3, UART bridge, Micro-USB, HDMI, Ethernet, UART header, S2, microSD and JTAG](images/ez-zynq7-interfaces.jpg)
+![EZ-ZYNQ7 hardware map showing the 18-pin I/O header, two buttons, LEDs D2 and D3, UART bridge, Micro-USB, HDMI, Ethernet, UART header, S2, S3, microSD, PWM I/O and JTAG](images/ez-zynq7-interfaces.jpg)
 
-This AI-edited illustration shows the expansion board on the left and the EBAZ4205 on the right. S2 is the upper black button next to the UART header. The 18-pin header includes power and ground.
+This AI-edited illustration shows the expansion board on the left and the EBAZ4205 on the right. The two MIO buttons beside the UART header are S2 (upper) and S3 (lower). The PWM I/O callout covers both white connectors below the microSD slot. On the photographed board, the upper connector reads J5 and the lower reads J3. Both list GND, VCC, SPEED and PWM. The 18-pin header includes power and ground.
 
 ## Main board — EBAZ4205
 
@@ -32,7 +32,7 @@ This AI-edited illustration shows the expansion board on the left and the EBAZ42
 | Ethernet | IC Plus IP101GA (U24), 10/100 Mbps, MII through PL I/O |
 | Boot | NAND by default; microSD footprint and boot-mode resistor option |
 | Debug | UART (J7), JTAG (J8); headers may be unpopulated |
-| Expansion | DATA1 / DATA2 / DATA3, fan connectors, user LEDs |
+| Expansion | DATA1 / DATA2 / DATA3, PWM I/O connectors, user LEDs |
 | Clock | 33.333 MHz PS reference; PHY uses 25 MHz reference (population varies) |
 | Power | On-board switching regulators, DDR termination and reset supervisor |
 
