@@ -47,7 +47,16 @@ The following table follows the fitted links **as drawn**. Numbers in parenthese
 - Pin 2 is nRST (PF4, U1 pin 47). Pin 4 is nINT (PF1, U1 pin 50 via R47).
 - Pin 15 is the local 3.3 V supply. Pin 19 is VUNREG. Pins 18 and 20 are ground. Pins 9, 11, 13, 16 and 17 are marked unconnected.
 
-## Si32260 package pin numbers
+## Si32260 and Si32261 — pinout and ringing supply
+
+For the same package, both dual FXS devices share the PCM and SPI pin assignments below. The key difference for ringing is the maximum battery supply voltage (Skyworks, Table 19).
+
+| Device | Maximum VBAT |
+|---|---:|
+| Si32260 | −110 V |
+| Si32261 | −140 V |
+
+The Si32261 allows more voltage headroom for ringing. These ratings describe the DC supply limit. The actual AC ringing voltage at TIP and RING depends on the configured waveform, load and power circuit.
 
 These are IC pin numbers from the [Skyworks Si32260/61 datasheet](https://www.skyworksinc.com/-/media/skyworks/sl/documents/public/data-sheets/si32260-61.pdf), sections 7.1 and 7.2. Check the module package before probing. The header-to-IC routing still requires the module schematic or a continuity check on an unpowered board.
 
@@ -64,7 +73,7 @@ These are IC pin numbers from the [Skyworks Si32260/61 datasheet](https://www.sk
 | SDO | 29 | 32 |
 | SDI | 30 | 33 |
 
-One Si32260 has a single CSB input for both channels. Verify which header select reaches CSB before assigning a module address. The two select nets on a header do not identify the two PCM channels.
+Each device has a single CSB input for both channels. Verify which header select reaches CSB before assigning a module address. The two select nets on a header do not identify the two PCM channels.
 
 ## Si32261 module — separate schematic reference
 
