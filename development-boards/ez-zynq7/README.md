@@ -101,6 +101,8 @@ The diagram shows the functional interfaces of the training setup. Connector pin
 
 ## Teaching & hands-on labs
 
+[EZ-ZYNQ7 research labs](../../projects/03-ez-zynq7-labs/) — Explore the planned RTL, ILA, HDMI and Vitis experiments and their acceptance criteria.
+
 The EZ-ZYNQ7 is used as a platform for FPGA and SoC teaching. The following are suitable lab topics for this platform:
 
 | Lab topic | Technical focus |
