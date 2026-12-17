@@ -27,6 +27,30 @@ The IP08 v1.0 and v1.1 schematics document the following subsystems. The diagram
 
 The IP08 processor sheet labels U1 as BF532 and also lists a BF533 ordering code. The fitted part on my board remains unconfirmed. See the [hardware reference comparison](../../projects/08-blackfin-ip-pbx/docs/Hardware_Reference_Review.md).
 
+## CPLD and external bus
+
+![IP08 v1.1 CPLD signal groups and peripheral selects](images/ip08-cpld.svg)
+
+Sheet 5 of the ATCOM IP08 v1.1 schematic connects the Blackfin bank selects and bus strobes to U20, a Xilinx XC9572XL in a 100-pin TQFP. The same device connects to the peripheral select lines. The schematic identifies the nets. Confirming address ranges, decode equations and wait states requires additional logic and firmware information.
+
+| Interface | Signals to trace | Schematic sheets |
+|---|---|---|
+| SDRAM | SMS, SDRAM_CLK, SDRAM_CKE, SRAS, SCAS and SWE | 1, 2 |
+| Ethernet | CSETH0 to U5 and CSETH1 to U9, with separate 25 MHz crystals | 2, 5 |
+| NAND | NANDCE to the MT29F2G08AABWP | 2, 5 |
+| USB | CSUSB, RDUSB and WRUSB to the ISP1362 | 4, 5 |
+| Telephony | nCS1 through nCS8 across four module headers | 3, 5 |
+
+For an Ethernet bring-up check, capture both chip selects while reading one controller at a time. If the same select responds to both addresses, compare the firmware address map with the CPLD decode before investigating the network stack.
+
+## Power, clocks and reset
+
+![Two DC regulators and reference clocks for the processor, Ethernet and USB](images/ip08-power.svg)
+
+Sheet 6 shows two regulators fed by the same DC input. Sheet 3 adds four LM1117-3.3 regulators (U13–U16) for the module supplies. Sheet 1 shows the 1.2 V and 3.3 V rails alongside the reset supervisors. During bring-up, check the rails and reset release before probing the external bus.
+
+The separate **2.048 MHz oscillator Y2** on sheet 3 supplies the PCM clock network. Follow PCLK1–PCLK4 to the four module headers and compare each clock with FSYNC. At an assumed 8 kHz frame rate, 2.048 MHz gives 256 bit periods per frame. The actual slot assignments depend on the firmware.
+
 ## Four-layer layout considerations
 
 The SDRAM and Ethernet buses share routing space with the voice interfaces. A layout review should check reference-plane continuity under the clocks, the length of branches to the Ethernet controllers and the return path at signal-layer transitions. These are review criteria for a reconstruction.
