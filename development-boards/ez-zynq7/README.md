@@ -2,13 +2,13 @@
 
 ## Overview
 
-<a href="https://github.com/xjtuecho/EBAZ4205"><img align="left" src="https://raw.githubusercontent.com/xjtuecho/EBAZ4205/master/image/01-PCB-TL.jpg" alt="EBAZ4205 board top view" width="300" hspace="16"></a>
+<a href="images/ez-zynq7.jpg"><img align="left" src="images/ez-zynq7.jpg" alt="EZ-ZYNQ7 with the expansion board on the left and EBAZ4205 on the right" width="420" hspace="16"></a>
 
 **EZ-ZYNQ7 — EBAZ4205 Main Board + Expansion Daughter Board**
 
 EZ-ZYNQ7 combines the EBAZ4205 Zynq-7010 main board with an expansion daughter board providing 18-pin I/O for IoT devices, HDMI and UART. The platform is used for FPGA and SoC teaching, ARM/FPGA development, embedded Linux and hands-on hardware/software integration.
 
-Main board photo: [xjtuecho/EBAZ4205](https://github.com/xjtuecho/EBAZ4205).
+*AI-edited illustration of the assembled platform. For original markings, see the [EBAZ4205 board photo](https://raw.githubusercontent.com/xjtuecho/EBAZ4205/master/image/01-PCB-TL.jpg).*
 
 <br clear="all">
 
