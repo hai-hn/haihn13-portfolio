@@ -22,7 +22,17 @@ I designed the four-layer Blackfin mainboard in Cadence OrCAD / Allegro using th
 
 [47-pin and 60-pin comparison](images/module-pin-reference.svg) · [Pin mapping and clock timing](pin-map.md)
 
-The final PCB layout files are unavailable. The diagrams reconstruct the hardware interfaces without assigning copper layers, trace geometry or a final bill of materials.
+### Earlier PCB revision
+
+These two views document an earlier revision of the mainboard. The final layout files are unavailable.
+
+**3D component placement** — The four pairs of module headers sit above the power circuits on the right.
+
+[![3D view of the Blackfin IP PBX mainboard with the LED row and four pairs of module headers](images/bf533-pbx-3d.webp)](images/bf533-pbx-3d.webp)
+
+**PCB routing** — The same board orientation makes it easy to trace the connections from the headers on the left to the module connectors on the right.
+
+[![PCB layout showing copper traces, vias and connector footprints on the earlier board revision](images/bf533-pbx-routing.webp)](images/bf533-pbx-routing.webp)
 
 ## CPLD functions on the eight-port board
 
