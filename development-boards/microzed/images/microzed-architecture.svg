@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="661" viewBox="0 0 1160 661" role="img"><title>MicroZed 7010 — Core Board Architecture</title>
+<defs><marker id="a" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#445e79"/></marker></defs><rect width="100%" height="100%" fill="white"/><g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" fill="#152f4c"><text x="580" y="33" font-size="25" font-weight="bold">MicroZed 7010 — Core Board Architecture</text>
+<rect x="378" y="55" width="404" height="579" rx="6" fill="#eaf2ff" stroke="#275993" stroke-width="1.6"/>
+<text x="580" y="87" font-size="23" font-weight="bold">Zynq-7000  ·  XC7Z010</text>
+<rect x="396" y="104" width="368" height="317" rx="6" fill="white" stroke="#8199b4" stroke-width="1.6"/>
+<text x="580" y="136" font-size="20" font-weight="bold">Processing System (PS)</text>
+<text x="580" y="174" font-size="17" font-weight="normal">Dual Arm Cortex-A9</text>
+<text x="580" y="209" font-size="17" font-weight="normal">L1 / L2 caches  ·  OCM  ·  BootROM</text>
+<text x="580" y="244" font-size="17" font-weight="normal">DDR controller and PHY</text>
+<text x="580" y="279" font-size="17" font-weight="normal">QSPI  ·  SD0  ·  USB0  ·  UART1</text>
+<text x="580" y="314" font-size="17" font-weight="normal">Gigabit Ethernet  ·  GPIO</text>
+<text x="580" y="349" font-size="17" font-weight="normal">MIO banks 500 and 501</text>
+<text x="580" y="384" font-size="17" font-weight="normal">PS clock and reset control</text>
+<rect x="396" y="480" width="368" height="136" rx="6" fill="#f4f4ff" stroke="#8199b4" stroke-width="1.6"/>
+<text x="580" y="510" font-size="20" font-weight="bold">Programmable Logic (PL)</text>
+<text x="580" y="543" font-size="16" font-weight="normal">Custom RTL  ·  BRAM  ·  DSP</text>
+<text x="580" y="572" font-size="16" font-weight="normal">I/O banks 34 and 35</text>
+<text x="580" y="597" font-size="16" font-weight="normal">50 signals per bank</text>
+<path d="M487 421V480" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="453" y="454" font-size="15" font-weight="bold">AXI</text>
+<path d="M667 421V480" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" />
+<text x="610" y="454" font-size="15" font-weight="bold">FCLK[0:3]</text>
+<rect x="16" y="69" width="264" height="70" rx="6" fill="#f3f7fc" stroke="#8199b4" stroke-width="1.6"/>
+<text x="148" y="99" font-size="18" font-weight="bold">PS oscillator</text>
+<text x="148" y="123" font-size="16" font-weight="normal">33.333 MHz</text>
+<path d="M280 119H396" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" />
+<text x="330" y="95" font-size="14" font-weight="bold">PS_CLK</text>
+<rect x="16" y="163" width="264" height="70" rx="6" fill="#f3f7fc" stroke="#8199b4" stroke-width="1.6"/>
+<text x="148" y="193" font-size="18" font-weight="bold">Boot flash  ·  128 Mb</text>
+<text x="148" y="217" font-size="16" font-weight="normal">Spansion S25FL128S</text>
+<path d="M280 198H396" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="330" y="189" font-size="14" font-weight="bold">QSPI</text>
+<rect x="16" y="257" width="264" height="70" rx="6" fill="#f3f7fc" stroke="#8199b4" stroke-width="1.6"/>
+<text x="148" y="287" font-size="18" font-weight="bold">microSD</text>
+<text x="148" y="311" font-size="16" font-weight="normal">Voltage translation</text>
+<path d="M280 292H396" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="330" y="283" font-size="14" font-weight="bold">SD0</text>
+<rect x="16" y="351" width="264" height="70" rx="6" fill="#f3f7fc" stroke="#8199b4" stroke-width="1.6"/>
+<text x="148" y="381" font-size="18" font-weight="bold">USB serial console</text>
+<text x="148" y="405" font-size="16" font-weight="normal">Silicon Labs CP2104</text>
+<path d="M280 386H396" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="330" y="377" font-size="14" font-weight="bold">UART1</text>
+<rect x="16" y="440" width="264" height="70" rx="6" fill="#f3f7fc" stroke="#8199b4" stroke-width="1.6"/>
+<text x="148" y="470" font-size="18" font-weight="bold">Power and reset</text>
+<text x="148" y="494" font-size="16" font-weight="normal">PG_MODULE</text>
+<path d="M280 475H365V405H396" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" />
+<text x="330" y="466" font-size="14" font-weight="bold">PS_POR_B</text>
+<rect x="16" y="535" width="264" height="70" rx="6" fill="#effaf8" stroke="#8199b4" stroke-width="1.6"/>
+<text x="148" y="565" font-size="18" font-weight="bold">JTAG  ·  J3</text>
+<text x="148" y="589" font-size="16" font-weight="normal">External debug probe</text>
+<path d="M280 570H378" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="330" y="561" font-size="14" font-weight="bold">JTAG</text>
+<rect x="880" y="69" width="264" height="70" rx="6" fill="#d6f5ee" stroke="#8199b4" stroke-width="1.6"/>
+<text x="1012" y="99" font-size="18" font-weight="bold">1 GB DDR3  ·  32-bit</text>
+<text x="1012" y="123" font-size="16" font-weight="normal">2 × Micron MT41K256M16</text>
+<path d="M764 119H880" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="841" y="95" font-size="14" font-weight="bold">DDR x32</text>
+<rect x="880" y="163" width="264" height="70" rx="6" fill="#f3f7fc" stroke="#8199b4" stroke-width="1.6"/>
+<text x="1012" y="193" font-size="18" font-weight="bold">Gigabit Ethernet  ·  J1</text>
+<text x="1012" y="217" font-size="16" font-weight="normal">Marvell 88E1512  ·  RJ45</text>
+<path d="M764 198H807V198H880" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="841" y="189" font-size="14" font-weight="bold">RGMII</text>
+<rect x="880" y="257" width="264" height="70" rx="6" fill="#f3f7fc" stroke="#8199b4" stroke-width="1.6"/>
+<text x="1012" y="287" font-size="18" font-weight="bold">USB 2.0 host  ·  J1</text>
+<text x="1012" y="311" font-size="16" font-weight="normal">SMSC USB3320 PHY</text>
+<path d="M764 292H807V292H880" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="841" y="283" font-size="14" font-weight="bold">ULPI</text>
+<rect x="880" y="351" width="264" height="70" rx="6" fill="#f3f7fc" stroke="#8199b4" stroke-width="1.6"/>
+<text x="1012" y="381" font-size="18" font-weight="bold">Pmod  ·  J5</text>
+<text x="1012" y="405" font-size="16" font-weight="normal">8 shared PS signals</text>
+<path d="M764 386H807V386H880" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="841" y="377" font-size="14" font-weight="bold">MIO</text>
+<rect x="880" y="440" width="264" height="70" rx="6" fill="#f3f7fc" stroke="#8199b4" stroke-width="1.6"/>
+<text x="1012" y="470" font-size="18" font-weight="bold">User controls</text>
+<text x="1012" y="494" font-size="16" font-weight="normal">PB1 input  ·  D3 output</text>
+<path d="M764 405H799V475H880" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="841" y="466" font-size="14" font-weight="bold">PS GPIO</text>
+<rect x="880" y="535" width="264" height="70" rx="6" fill="#effaf8" stroke="#8199b4" stroke-width="1.6"/>
+<text x="1012" y="565" font-size="18" font-weight="bold">JX1 / JX2  ·  PL signals</text>
+<text x="1012" y="589" font-size="16" font-weight="normal">100 I/O  ·  External VCCO</text>
+<path d="M764 570H880" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="841" y="561" font-size="14" font-weight="bold">PL I/O</text>
+</g></svg>

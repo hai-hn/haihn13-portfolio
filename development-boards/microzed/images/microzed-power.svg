@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="306" viewBox="0 0 1160 306" role="img"><title>MicroZed 7010 — Standalone Power and Reset</title>
+<defs><marker id="a" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#445e79"/></marker></defs><rect width="100%" height="100%" fill="white"/><g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" fill="#152f4c"><text x="580" y="33" font-size="25" font-weight="bold">MicroZed 7010 — Standalone Power and Reset</text>
+<rect x="31" y="64" width="240" height="70" rx="6" fill="#eaf2ff" stroke="#8199b4" stroke-width="1.6"/>
+<text x="151" y="94" font-size="18" font-weight="bold">1.0 V</text>
+<text x="151" y="118" font-size="16" font-weight="normal">Core  ·  VCCINT</text>
+<path d="M271 99h46" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" />
+<rect x="317" y="64" width="240" height="70" rx="6" fill="#eaf2ff" stroke="#8199b4" stroke-width="1.6"/>
+<text x="437" y="94" font-size="18" font-weight="bold">1.8 V</text>
+<text x="437" y="118" font-size="16" font-weight="normal">Auxiliary  ·  VCCAUX</text>
+<path d="M557 99h46" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" />
+<rect x="603" y="64" width="240" height="70" rx="6" fill="#eaf2ff" stroke="#8199b4" stroke-width="1.6"/>
+<text x="723" y="94" font-size="18" font-weight="bold">1.5 V</text>
+<text x="723" y="118" font-size="16" font-weight="normal">DDR3 supply</text>
+<path d="M843 99h46" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" />
+<rect x="889" y="64" width="240" height="70" rx="6" fill="#eaf2ff" stroke="#8199b4" stroke-width="1.6"/>
+<text x="1009" y="94" font-size="18" font-weight="bold">3.3 V</text>
+<text x="1009" y="118" font-size="16" font-weight="normal">MIO bank 500 / Pmod</text>
+<path d="M1009 134V197" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" />
+<rect x="889" y="197" width="240" height="70" rx="6" fill="#effaf8" stroke="#8199b4" stroke-width="1.6"/>
+<text x="1009" y="227" font-size="18" font-weight="bold">PG_MODULE</text>
+<text x="1009" y="251" font-size="16" font-weight="normal">D5  ·  Power good</text>
+<path d="M889 232H779" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" />
+<rect x="509" y="197" width="270" height="70" rx="6" fill="#effaf8" stroke="#8199b4" stroke-width="1.6"/>
+<text x="644" y="227" font-size="18" font-weight="bold">PS_POR_B</text>
+<text x="644" y="251" font-size="16" font-weight="normal">Release power-on reset</text>
+<path d="M509 232H399" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#a)" />
+<rect x="31" y="197" width="368" height="70" rx="6" fill="#effaf8" stroke="#8199b4" stroke-width="1.6"/>
+<text x="215" y="227" font-size="18" font-weight="bold">BootROM</text>
+<text x="215" y="251" font-size="16" font-weight="normal">Sample boot mode and start boot</text>
+</g></svg>
