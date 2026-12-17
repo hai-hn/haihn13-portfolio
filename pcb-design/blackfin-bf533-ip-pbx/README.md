@@ -4,17 +4,23 @@
 
 [Why I moved the PBX from Blackfin to AM335x](../powerpbx-am335x-coreboard/#why-i-moved-from-blackfin-to-am335x)
 
-## Design background
+## FX08 reference schematic
 
-I designed the **four-layer Blackfin mainboard** in **Cadence OrCAD / Allegro** using the IP08 schematic as a reference. The mainboard carries **four plug-in modules**. Each module has one Si32260 dual-channel ProSLIC, giving **eight FXS ports** in total.
+[FX08 IP PBX schematic, Rev. 1.0.1 (PDF, 6 pages)](schematic/FX08.pdf)
 
-[![Four dual FXS modules, IP08 header pins, Blackfin SPORT and CPLD pin assignments](images/modular-ports.svg)](images/modular-ports.svg)
+The FX08 has eight module headers. The diagram below shows eight single-channel FXS modules, each with a Si3210 and a Si3201. To trace the FX08 connections, follow the BF533 on page 2 and the CPLD on page 3 to the module headers on page 5 and the telephone jacks on page 6.
 
-[Full-size system diagram](images/modular-ports.svg) · [47-pin and 60-pin comparison](images/module-pin-reference.svg) · [Pin mapping and clock timing](pin-map.md)
+[![FX08 with eight single-channel FXS modules, BF533 SPORT connections, CPLD slot selection and memory map](images/fx08-astfin2.svg)](images/fx08-astfin2.svg)
 
-The overview uses the IP08 v1.1 mainboard and the 60-pin Si32260 package as references. Verify the select straps on pins 6 and 14 before connecting a module.
+[Full-size diagram (SVG)](images/fx08-astfin2.svg) · [High-resolution PNG](images/fx08-astfin2.png)
 
-Blue traces show the shared PCM/TDM voice path. Green traces show the reconstructed SPORT1 control path through the CPLD. The diagram numbers the two ports on each module consecutively for clarity.
+The diagram shows how the Astfin2 0.4.0 driver selects each FX08 module through the CPLD over SPORT1 while SPORT0 carries PCM audio. The schematic specifies 256 MiB of NAND, while the kernel configuration declares 512 MiB. Check the installed device before using the partition offsets.
+
+## My four-layer design based on IP08
+
+I designed the four-layer Blackfin mainboard in Cadence OrCAD / Allegro using the IP08 schematic as a reference. This design uses four dual-channel Si32260 modules for eight FXS ports.
+
+[47-pin and 60-pin comparison](images/module-pin-reference.svg) · [Pin mapping and clock timing](pin-map.md)
 
 The final PCB layout files are unavailable. The diagrams reconstruct the hardware interfaces without assigning copper layers, trace geometry or a final bill of materials.
 
@@ -69,18 +75,6 @@ For an Ethernet bring-up check, capture both chip selects while reading one cont
 Sheet 6 shows two regulators fed by the same DC input. Sheet 3 adds four LM1117-3.3 regulators (U13–U16) for the module supplies. Sheet 1 shows the 1.2 V and 3.3 V rails alongside the reset supervisors. During bring-up, check the rails and reset release before probing the external bus.
 
 The separate **2.048 MHz oscillator Y2** on sheet 3 supplies the PCM clock network. Follow PCLK1–PCLK4 to the four module headers and compare each clock with FSYNC. At the Si32260 target frame rate of 8 kHz, 2.048 MHz gives 256 bit periods per frame. The actual slot assignments depend on the firmware.
-
-## FX08 reference schematic
-
-[FX08 IP PBX schematic, Rev. 1.0.1 (PDF, 6 pages)](schematic/FX08.pdf)
-
-The FX08 has eight module headers. The diagram below shows eight single-channel FXS modules, each with a Si3210 and a Si3201. To trace the FX08 connections, follow the BF533 on page 2 and the CPLD on page 3 to the module headers on page 5 and the telephone jacks on page 6.
-
-[![FX08 with eight single-channel FXS modules, BF533 SPORT connections, CPLD slot selection and memory map](images/fx08-astfin2.svg)](images/fx08-astfin2.svg)
-
-[Full-size diagram (SVG)](images/fx08-astfin2.svg) · [High-resolution PNG](images/fx08-astfin2.png)
-
-The diagram shows how the Astfin2 0.4.0 driver selects each FX08 module through the CPLD over SPORT1 while SPORT0 carries PCM audio. The schematic specifies 256 MiB of NAND, while the kernel configuration declares 512 MiB. Check the installed device before using the partition offsets.
 
 ## Four-layer layout considerations
 
