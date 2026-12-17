@@ -34,12 +34,38 @@ Use FCLK_CLK0 at 100 MHz for both interconnects, PS AXI ports, DMA including SG,
 
 ## Custom RTL inside pcm_tdm_bridge
 
+[![Full-duplex PCM bridge, clock boundaries and 16-slot frame map](pcm-tdm-bridge.svg)](pcm-tdm-bridge.svg)
+
+The diagram shows the two interfaces of one AXI DMA and the two directions of the same eight SLICs. The proposed bridge uses a complete frame as the unit of clock crossing.
+
 1. **pcm_timing** counts 256 PCLK cycles per 125 µs frame and generates 8 kHz FSYNC. Align the first bit with the programmed SLIC offsets.
 2. **tx_async_fifo** crosses from AXI to PCLK. **pcm_tx** shifts each pair of samples onto DRX, channel A first. On underrun transmit linear silence and latch a fault.
 3. **pcm_rx** collects DTX samples into pairs. **rx_async_fifo** crosses back to AXI. Latch overflow and preserve frame alignment if the reader falls behind.
 4. **axis_framer** uses 32-bit beats with A in bits 15–0 and B in bits 31–16. Hold data and TLAST stable while stalled. Assert capture TLAST every 64 accepted words and check playback TLAST at the same boundary. Expose faults to an ILA during bring-up.
 
 For module index *i* from 0 through 7, assign slots *2i* and *2i + 1* in both directions. Module 1 uses slots 0 and 1. Module 8 uses slots 14 and 15. Each direction carries 8 words per frame and 256 bytes per millisecond. All 256 bit periods are allocated.
+
+### Frame buffers and state machines
+
+Each asynchronous FIFO stores 16 complete 256-bit frames, equivalent to 2 ms of capacity per direction. This initial depth needs validation against worst-case DMA service gaps. Use independent-clock XPM FIFOs with first-word fall-through. Gate reads on valid data and writes on available space. Wait for reset-busy outputs to clear in their respective domains.
+
+| Block | State or condition | Action |
+|---|---|---|
+| TX packer | Accepted beat i within a frame | Write bits 32i through 32i+31. Commit on beat 7 including the current word. Apply backpressure before losing data. |
+| TX scheduler | PREFILL / RUN / SILENCE | Prefetch into a shadow buffer. At bit 0 load the next frame or substitute 256 zero bits. Latch underflow after playback starts. |
+| TX shift register | First bit of each slot | Drive sample bit 15 immediately, then bits 14 through 0. The load consumes no extra bit period. |
+| RX scheduler | ALIGN / COLLECT | Begin at frame start. Shift in DTX every bit and save each completed sample in its assigned half-word. |
+| RX scheduler | COMMIT / DROP | At bit 255 include the current DTX bit in the FIFO write. If full, discard the entire frame and latch overflow. Start the next frame without a dead cycle. |
+| RX unpacker | Output stalled | Keep the current word, TVALID and TLAST unchanged until accepted. |
+
+Use independent modulo-64 AXI beat counters for playback and capture. Count only successful handshakes. Flag early or missing playback TLAST. The PCM counter runs continuously regardless of AXI readiness. Synchronize persistent single-bit fault flags into the AXI domain before probing with an AXI-clocked ILA.
+
+### Simulation checks before synthesis
+
+- Drive an incrementing frame number and a unique slot ID in each sample. Verify the first and last bits of every slot and loop DRX back to DTX with a known delay.
+- Vary the relative phase of the two clocks. Check 256 PCLK cycles between frame starts and eight words per frame.
+- Stall capture at beat 63 and verify stable TLAST. Force FIFO overflow and playback underflow independently. Verify channel order after recovery.
+- Reset during a packet, flush both paths and check restart at slot 0. Verify actual SLIC clock edges and frame offset against the selected hardware before pin assignment.
 
 ## Bring-up order
 

@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1220" viewBox="0 0 1800 1220" font-family="DejaVu Sans, sans-serif"><title>Zynq PBX | PCM bridge RTL architecture</title>
+<rect x="0" y="0" width="1800" height="1220" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="40" y="55" font-size="38" font-weight="700" fill="#102f4b" text-anchor="start">Zynq PBX   /   pcm_tdm_bridge</text>
+<text x="40" y="98" font-size="23" font-weight="400" fill="#102f4b" text-anchor="start">Proposed RTL   •   8 dual-channel Si32260 modules   •   16-bit linear PCM   •   Full duplex</text>
+<rect x="36" y="134" width="550" height="648" fill="#eef5fc" stroke="none" stroke-width="2"/>
+<text x="311.0" y="179" font-size="23" font-weight="700" fill="#185ea0" text-anchor="middle">AXI4-STREAM   /   100 MHz</text>
+<rect x="604" y="134" width="350" height="648" fill="#f6f2fb" stroke="none" stroke-width="2"/>
+<text x="779.0" y="179" font-size="23" font-weight="700" fill="#714199" text-anchor="middle">CDC   /   DUAL CLOCK</text>
+<rect x="972" y="134" width="792" height="648" fill="#edf8f6" stroke="none" stroke-width="2"/>
+<text x="1368.0" y="179" font-size="23" font-weight="700" fill="#007669" text-anchor="middle">PCM / TDM   /   2.048 MHz</text>
+<rect x="55" y="221" width="175" height="162" fill="#ffffff" stroke="#185ea0" stroke-width="2"/>
+<rect x="55" y="221" width="175" height="41" fill="#185ea0" stroke="none" stroke-width="2"/>
+<text x="142.5" y="249" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">AXI DMA</text>
+<text x="142.5" y="290.81666666666666" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">MM2S</text>
+<text x="142.5" y="330.48333333333335" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">32-bit beats</text>
+<text x="142.5" y="370.15" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">64 per packet</text>
+<rect x="294" y="221" width="270" height="162" fill="#ffffff" stroke="#185ea0" stroke-width="2"/>
+<rect x="294" y="221" width="270" height="41" fill="#185ea0" stroke="none" stroke-width="2"/>
+<text x="429.0" y="249" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">axis_framer</text>
+<text x="429.0" y="290.81666666666666" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Check TLAST</text>
+<text x="429.0" y="330.48333333333335" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Pack 8 words</text>
+<text x="429.0" y="370.15" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Commit full frame</text>
+<rect x="628" y="221" width="302" height="162" fill="#ffffff" stroke="#714199" stroke-width="2"/>
+<rect x="628" y="221" width="302" height="41" fill="#714199" stroke="none" stroke-width="2"/>
+<text x="779.0" y="249" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">tx_async_fifo</text>
+<text x="779.0" y="290.81666666666666" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">256 bits × 16 frames</text>
+<text x="779.0" y="330.48333333333335" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">AXI write • PCM read</text>
+<text x="779.0" y="370.15" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Empty → silence</text>
+<rect x="995" y="221" width="253" height="162" fill="#ffffff" stroke="#007669" stroke-width="2"/>
+<rect x="995" y="221" width="253" height="41" fill="#007669" stroke="none" stroke-width="2"/>
+<text x="1121.5" y="249" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">TX frame buffer</text>
+<text x="1121.5" y="290.81666666666666" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Prefetch next frame</text>
+<text x="1121.5" y="330.48333333333335" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Swap at frame start</text>
+<text x="1121.5" y="370.15" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Select pair 0–7</text>
+<rect x="1312" y="221" width="250" height="162" fill="#ffffff" stroke="#007669" stroke-width="2"/>
+<rect x="1312" y="221" width="250" height="41" fill="#007669" stroke="none" stroke-width="2"/>
+<text x="1437.0" y="249" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">pcm_tx</text>
+<text x="1437.0" y="290.81666666666666" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">LOAD → SHIFT</text>
+<text x="1437.0" y="330.48333333333335" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">16-bit shift register</text>
+<text x="1437.0" y="370.15" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">A then B • MSB first</text>
+<rect x="1632" y="221" width="113" height="162" fill="#ffffff" stroke="#aa520b" stroke-width="2"/>
+<rect x="1632" y="221" width="113" height="41" fill="#aa520b" stroke="none" stroke-width="2"/>
+<text x="1688.5" y="249" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">SLICs</text>
+<text x="1688.5" y="290.81666666666666" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">DRX</text>
+<text x="1688.5" y="330.48333333333335" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Serial</text>
+<text x="1688.5" y="370.15" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">input</text>
+<path d="M230 302H294" stroke="#185ea0" stroke-width="4"/>
+<path d="M294 302l-13 -7v14Z" fill="#185ea0"/>
+<path d="M564 302H628" stroke="#185ea0" stroke-width="4"/>
+<path d="M628 302l-13 -7v14Z" fill="#185ea0"/>
+<path d="M930 302H995" stroke="#007669" stroke-width="4"/>
+<path d="M995 302l-13 -7v14Z" fill="#007669"/>
+<path d="M1248 302H1312" stroke="#007669" stroke-width="4"/>
+<path d="M1312 302l-13 -7v14Z" fill="#007669"/>
+<path d="M1562 302H1632" stroke="#aa520b" stroke-width="4"/>
+<path d="M1632 302l-13 -7v14Z" fill="#aa520b"/>
+<rect x="55" y="574" width="175" height="162" fill="#ffffff" stroke="#185ea0" stroke-width="2"/>
+<rect x="55" y="574" width="175" height="41" fill="#185ea0" stroke="none" stroke-width="2"/>
+<text x="142.5" y="602" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">AXI DMA</text>
+<text x="142.5" y="643.8166666666667" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">S2MM</text>
+<text x="142.5" y="683.4833333333333" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">32-bit beats</text>
+<text x="142.5" y="723.15" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">64 per packet</text>
+<rect x="294" y="574" width="270" height="162" fill="#ffffff" stroke="#185ea0" stroke-width="2"/>
+<rect x="294" y="574" width="270" height="41" fill="#185ea0" stroke="none" stroke-width="2"/>
+<text x="429.0" y="602" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">axis_framer</text>
+<text x="429.0" y="643.8166666666667" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Generate TLAST</text>
+<text x="429.0" y="683.4833333333333" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Unpack 8 words</text>
+<text x="429.0" y="723.15" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Hold during stalls</text>
+<rect x="628" y="574" width="302" height="162" fill="#ffffff" stroke="#714199" stroke-width="2"/>
+<rect x="628" y="574" width="302" height="41" fill="#714199" stroke="none" stroke-width="2"/>
+<text x="779.0" y="602" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">rx_async_fifo</text>
+<text x="779.0" y="643.8166666666667" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">256 bits × 16 frames</text>
+<text x="779.0" y="683.4833333333333" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">PCM write • AXI read</text>
+<text x="779.0" y="723.15" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Full → drop frame</text>
+<rect x="995" y="574" width="253" height="162" fill="#ffffff" stroke="#007669" stroke-width="2"/>
+<rect x="995" y="574" width="253" height="41" fill="#007669" stroke="none" stroke-width="2"/>
+<text x="1121.5" y="602" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">RX frame buffer</text>
+<text x="1121.5" y="643.8166666666667" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Store pair 0–7</text>
+<text x="1121.5" y="683.4833333333333" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Include final bit</text>
+<text x="1121.5" y="723.15" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Commit at bit 255</text>
+<rect x="1312" y="574" width="250" height="162" fill="#ffffff" stroke="#007669" stroke-width="2"/>
+<rect x="1312" y="574" width="250" height="41" fill="#007669" stroke="none" stroke-width="2"/>
+<text x="1437.0" y="602" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">pcm_rx</text>
+<text x="1437.0" y="643.8166666666667" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">SHIFT → STORE</text>
+<text x="1437.0" y="683.4833333333333" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">16-bit shift register</text>
+<text x="1437.0" y="723.15" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">A then B • MSB first</text>
+<rect x="1632" y="574" width="113" height="162" fill="#ffffff" stroke="#aa520b" stroke-width="2"/>
+<rect x="1632" y="574" width="113" height="41" fill="#aa520b" stroke="none" stroke-width="2"/>
+<text x="1688.5" y="602" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">SLICs</text>
+<text x="1688.5" y="643.8166666666667" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">DTX</text>
+<text x="1688.5" y="683.4833333333333" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Serial</text>
+<text x="1688.5" y="723.15" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">output</text>
+<path d="M294 655H230" stroke="#185ea0" stroke-width="4"/>
+<path d="M230 655l13 -7v14Z" fill="#185ea0"/>
+<path d="M628 655H564" stroke="#185ea0" stroke-width="4"/>
+<path d="M564 655l13 -7v14Z" fill="#185ea0"/>
+<path d="M995 655H930" stroke="#007669" stroke-width="4"/>
+<path d="M930 655l13 -7v14Z" fill="#007669"/>
+<path d="M1312 655H1248" stroke="#007669" stroke-width="4"/>
+<path d="M1248 655l13 -7v14Z" fill="#007669"/>
+<path d="M1632 655H1562" stroke="#aa520b" stroke-width="4"/>
+<path d="M1562 655l13 -7v14Z" fill="#aa520b"/>
+<rect x="55" y="425" width="509" height="107" fill="#ffffff" stroke="#185ea0" stroke-width="2"/>
+<rect x="55" y="425" width="509" height="41" fill="#185ea0" stroke="none" stroke-width="2"/>
+<text x="309.5" y="453" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Independent TX and RX beat counters</text>
+<text x="309.5" y="490.6" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Advance only on TVALID and TREADY</text>
+<text x="309.5" y="522.6" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Beat 63 closes each 1 ms packet</text>
+<rect x="628" y="425" width="302" height="107" fill="#ffffff" stroke="#714199" stroke-width="2"/>
+<rect x="628" y="425" width="302" height="41" fill="#714199" stroke="none" stroke-width="2"/>
+<text x="779.0" y="453" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">FIFO reset control</text>
+<text x="779.0" y="490.6" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Wait for both sides ready</text>
+<text x="779.0" y="522.6" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Sticky fault flags</text>
+<rect x="995" y="425" width="567" height="107" fill="#ffffff" stroke="#007669" stroke-width="2"/>
+<rect x="995" y="425" width="567" height="41" fill="#007669" stroke="none" stroke-width="2"/>
+<text x="1278.5" y="453" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">pcm_timing   /   bit_count[7:0]</text>
+<text x="1278.5" y="490.6" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">[7:5] pair     •     [4] A/B     •     [3:0] bit index</text>
+<text x="1278.5" y="522.6" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">0 … 255   /   125 µs per frame</text>
+<path d="M1120 425v-42" stroke="#007669" stroke-width="4"/><path d="M1120 383l-7 12h14Z" fill="#007669"/>
+<path d="M1120 532v42" stroke="#007669" stroke-width="4"/><path d="M1120 574l-7 -12h14Z" fill="#007669"/>
+<path d="M1437 425v-42" stroke="#007669" stroke-width="4"/><path d="M1437 383l-7 12h14Z" fill="#007669"/>
+<path d="M1437 532v42" stroke="#007669" stroke-width="4"/><path d="M1437 574l-7 -12h14Z" fill="#007669"/>
+<path d="M430 425v-42" stroke="#185ea0" stroke-width="4"/><path d="M430 383l-7 12h14Z" fill="#185ea0"/>
+<path d="M430 532v42" stroke="#185ea0" stroke-width="4"/><path d="M430 574l-7 -12h14Z" fill="#185ea0"/>
+<path d="M1562 486H1745" stroke="#aa520b" stroke-width="4"/>
+<path d="M1745 486l-13 -7v14Z" fill="#aa520b"/>
+<text x="1653.5" y="474" font-size="17" font-weight="700" fill="#aa520b" text-anchor="middle">FSYNC  8 kHz</text>
+<text x="40" y="842" font-size="25" font-weight="700" fill="#102f4b" text-anchor="start">ONE PCM FRAME   /   256 clock periods</text>
+<text x="1758" y="842" font-size="21" font-weight="700" fill="#185ea0" text-anchor="end">One AXI word per module   •   A [15:0]   /   B [31:16]</text>
+<rect x="44" y="871" width="208" height="46" fill="#102f4b" stroke="none" stroke-width="2"/>
+<text x="148" y="902" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 1</text>
+<rect x="44" y="917" width="104" height="75" fill="#c7ece5" stroke="#ffffff" stroke-width="2"/>
+<text x="96" y="946" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">A · TS0</text>
+<text x="96" y="975" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">0–15</text>
+<rect x="148" y="917" width="104" height="75" fill="#e5f6f2" stroke="#ffffff" stroke-width="2"/>
+<text x="200" y="946" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">B · TS1</text>
+<text x="200" y="975" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">16–31</text>
+<rect x="258" y="871" width="208" height="46" fill="#102f4b" stroke="none" stroke-width="2"/>
+<text x="362" y="902" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 2</text>
+<rect x="258" y="917" width="104" height="75" fill="#c7ece5" stroke="#ffffff" stroke-width="2"/>
+<text x="310" y="946" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">A · TS2</text>
+<text x="310" y="975" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">32–47</text>
+<rect x="362" y="917" width="104" height="75" fill="#e5f6f2" stroke="#ffffff" stroke-width="2"/>
+<text x="414" y="946" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">B · TS3</text>
+<text x="414" y="975" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">48–63</text>
+<rect x="472" y="871" width="208" height="46" fill="#102f4b" stroke="none" stroke-width="2"/>
+<text x="576" y="902" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 3</text>
+<rect x="472" y="917" width="104" height="75" fill="#c7ece5" stroke="#ffffff" stroke-width="2"/>
+<text x="524" y="946" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">A · TS4</text>
+<text x="524" y="975" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">64–79</text>
+<rect x="576" y="917" width="104" height="75" fill="#e5f6f2" stroke="#ffffff" stroke-width="2"/>
+<text x="628" y="946" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">B · TS5</text>
+<text x="628" y="975" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">80–95</text>
+<rect x="686" y="871" width="208" height="46" fill="#102f4b" stroke="none" stroke-width="2"/>
+<text x="790" y="902" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 4</text>
+<rect x="686" y="917" width="104" height="75" fill="#c7ece5" stroke="#ffffff" stroke-width="2"/>
+<text x="738" y="946" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">A · TS6</text>
+<text x="738" y="975" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">96–111</text>
+<rect x="790" y="917" width="104" height="75" fill="#e5f6f2" stroke="#ffffff" stroke-width="2"/>
+<text x="842" y="946" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">B · TS7</text>
+<text x="842" y="975" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">112–127</text>
+<rect x="900" y="871" width="208" height="46" fill="#102f4b" stroke="none" stroke-width="2"/>
+<text x="1004" y="902" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 5</text>
+<rect x="900" y="917" width="104" height="75" fill="#c7ece5" stroke="#ffffff" stroke-width="2"/>
+<text x="952" y="946" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">A · TS8</text>
+<text x="952" y="975" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">128–143</text>
+<rect x="1004" y="917" width="104" height="75" fill="#e5f6f2" stroke="#ffffff" stroke-width="2"/>
+<text x="1056" y="946" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">B · TS9</text>
+<text x="1056" y="975" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">144–159</text>
+<rect x="1114" y="871" width="208" height="46" fill="#102f4b" stroke="none" stroke-width="2"/>
+<text x="1218" y="902" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 6</text>
+<rect x="1114" y="917" width="104" height="75" fill="#c7ece5" stroke="#ffffff" stroke-width="2"/>
+<text x="1166" y="946" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">A · TS10</text>
+<text x="1166" y="975" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">160–175</text>
+<rect x="1218" y="917" width="104" height="75" fill="#e5f6f2" stroke="#ffffff" stroke-width="2"/>
+<text x="1270" y="946" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">B · TS11</text>
+<text x="1270" y="975" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">176–191</text>
+<rect x="1328" y="871" width="208" height="46" fill="#102f4b" stroke="none" stroke-width="2"/>
+<text x="1432" y="902" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 7</text>
+<rect x="1328" y="917" width="104" height="75" fill="#c7ece5" stroke="#ffffff" stroke-width="2"/>
+<text x="1380" y="946" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">A · TS12</text>
+<text x="1380" y="975" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">192–207</text>
+<rect x="1432" y="917" width="104" height="75" fill="#e5f6f2" stroke="#ffffff" stroke-width="2"/>
+<text x="1484" y="946" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">B · TS13</text>
+<text x="1484" y="975" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">208–223</text>
+<rect x="1542" y="871" width="208" height="46" fill="#102f4b" stroke="none" stroke-width="2"/>
+<text x="1646" y="902" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 8</text>
+<rect x="1542" y="917" width="104" height="75" fill="#c7ece5" stroke="#ffffff" stroke-width="2"/>
+<text x="1594" y="946" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">A · TS14</text>
+<text x="1594" y="975" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">224–239</text>
+<rect x="1646" y="917" width="104" height="75" fill="#e5f6f2" stroke="#ffffff" stroke-width="2"/>
+<text x="1698" y="946" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">B · TS15</text>
+<text x="1698" y="975" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">240–255</text>
+<text x="44" y="1034" font-size="20" font-weight="400" fill="#102f4b" text-anchor="start">Slot labels show channel and time slot. Numbers below each slot are serial bit positions within the frame.</text>
+<rect x="44" y="1064" width="540" height="119" fill="#ffffff" stroke="#185ea0" stroke-width="2"/>
+<rect x="44" y="1064" width="540" height="41" fill="#185ea0" stroke="none" stroke-width="2"/>
+<text x="314.0" y="1092" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">TX   /   Playback</text>
+<text x="314.0" y="1132.9" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">PREFILL → RUN → SILENCE on empty</text>
+<text x="314.0" y="1170.9" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Resume at a complete frame boundary</text>
+<rect x="630" y="1064" width="540" height="119" fill="#ffffff" stroke="#714199" stroke-width="2"/>
+<rect x="630" y="1064" width="540" height="41" fill="#714199" stroke="none" stroke-width="2"/>
+<text x="900.0" y="1092" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Reset and clock crossing</text>
+<text x="900.0" y="1132.9" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Synchronize reset release in each domain</text>
+<text x="900.0" y="1170.9" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Transfer complete frames through async FIFOs</text>
+<rect x="1216" y="1064" width="536" height="119" fill="#ffffff" stroke="#007669" stroke-width="2"/>
+<rect x="1216" y="1064" width="536" height="41" fill="#007669" stroke="none" stroke-width="2"/>
+<text x="1484.0" y="1092" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">RX   /   Capture</text>
+<text x="1484.0" y="1132.9" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">ALIGN → COLLECT → COMMIT or DROP</text>
+<text x="1484.0" y="1170.9" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Keep counting even when DMA stalls</text></svg>
