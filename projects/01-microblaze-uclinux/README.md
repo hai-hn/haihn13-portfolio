@@ -8,6 +8,10 @@ The FPGA implements the processor and its peripheral controllers. The starter ki
 
 [Board architecture and specifications](../../development-boards/spartan3e/#board-level-architecture) · [Xilinx Starter Kit User Guide (UG230)](https://docs.amd.com/v/u/en-US/ug230)
 
-## System configuration
+## Reference documents
 
-The board diagram documents the hardware available on the kit. The exact MicroBlaze clock, peripheral bus and kernel configuration remain unverified.
+These guides cover MicroBlaze development and debugging. Their example configurations are independent of the thesis hardware.
+
+- [Creating a Simple uClinux Ready MicroBlaze Design](references/uClinux_ready_Microblaze_design.pdf) — Jason Wu, Irfan Syed and John Williams, v1.05a, 2006.
+- [Debugging User Applications in MicroBlaze uClinux](references/mb-uclinux-gdb-userguide.pdf) — John Williams, PetaLogix, 2005.
+- [Debugging Multithreaded Applications in MicroBlaze uClinux](references/mb-uclinux-threaded-debugging.pdf) — John Williams, PetaLogix, 2006.
