@@ -1,4 +1,4 @@
-# Blackfin IP PBX — Eight analog lines and Asterisk
+# FX08 IP PBX
 
 I designed a four-layer Blackfin mainboard in Cadence OrCAD / Allegro, ported uClinux and integrated Asterisk. Four plug-in Si32260 modules provide two FXS ports each. The integration challenge was to keep audio moving in both directions while the software handled line events and call setup.
 

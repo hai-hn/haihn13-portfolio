@@ -7,7 +7,7 @@ Selected engineering case studies and educational labs covering RTL design, FPGA
 ## Project index
 
 - [MicroBlaze Embedded Linux](projects/01-microblaze-uclinux/README.md) — Master’s thesis on porting uClinux to MicroBlaze on the Spartan-3E XC3S500E Starter Kit.
-- [Blackfin Embedded IP PBX](projects/08-blackfin-ip-pbx/README.md) — ADSP-BF533, Si32260 ProSLIC, SPORT/TDM, DMA, uClinux and Asterisk integration case study.
+- [FX08 IP PBX](projects/08-blackfin-ip-pbx/README.md) — ADSP-BF533, Si32260 ProSLIC, SPORT/TDM, DMA, uClinux and Asterisk integration case study.
 
 ## Repository sections
 

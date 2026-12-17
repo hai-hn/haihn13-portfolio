@@ -1,6 +1,6 @@
 # Blackfin IP PBX — Four-Layer PCB Design
 
-[PCB Design](../) · [System project](../../projects/08-blackfin-ip-pbx/) · [BF533 EZ-KIT Lite reference](../../development-boards/adsp-bf533-ezkit/)
+[PCB Design](../) · [FX08 IP PBX](../../projects/08-blackfin-ip-pbx/) · [BF533 EZ-KIT Lite reference](../../development-boards/adsp-bf533-ezkit/)
 
 [Why I moved the PBX from Blackfin to AM335x](../powerpbx-am335x-coreboard/#why-i-moved-from-blackfin-to-am335x)
 
