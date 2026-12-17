@@ -4,6 +4,10 @@
 
 ## Overview
 
+<p align="center"><img src="images/mb1364e.jpg" width="620" alt="MB1364E Nucleo-144 board, top and bottom views"></p>
+
+*MB1364E board layout, top and bottom. The [Zephyr reference photo](https://github.com/zephyrproject-rtos/zephyr/blob/main/boards/st/nucleo_h723zg/doc/img/nucleo_h723zg.jpg) shows the shared PCB layout used by the H723ZG and H743ZI2 variants. The target MCU for this study is the STM32H743ZIT6.*
+
 The NUCLEO-H743ZI2 (MB1364) pairs an STM32H743ZIT6 with an onboard STLINK-V3E debugger. The Cortex-M7 can process one block of samples while DMA transfers the next block into SRAM.
 
 ## Board-level architecture
