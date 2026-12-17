@@ -8,6 +8,15 @@ The FPGA implements the processor and its peripheral controllers. The starter ki
 
 [Board architecture and specifications](../../development-boards/spartan3e/#board-level-architecture) · [Xilinx Starter Kit User Guide (UG230)](https://docs.amd.com/v/u/en-US/ug230)
 
+## Companion labs on the XC3S500E
+
+The March 2006 Avnet MicroBlaze Development Workshop targets the same FPGA as my thesis. The workshop runs standalone applications. Its OPB configuration documents the lab hardware only. The original thesis bus configuration remains unconfirmed.
+
+1. [Build a MicroBlaze system and drive the LCD](labs/01-microblaze-system-design/)
+2. [Integrate an OPB memory controller and test readback](labs/02-custom-ip-integration/)
+
+[Hardware diagram and address map](hardware/) · [Workshop sources and slide guide](slides/)
+
 ## MicroBlaze slides
 
 [MicroBlaze architecture and development flow (20 slides, PDF)](slides/MicroBlaze-Selected-Slides.pdf)
