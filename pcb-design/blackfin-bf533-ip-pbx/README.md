@@ -10,9 +10,9 @@ I designed the **four-layer Blackfin mainboard** in **Cadence OrCAD / Allegro** 
 
 [![Four dual FXS modules, IP08 header pins, Blackfin SPORT and CPLD pin assignments](images/modular-ports.svg)](images/modular-ports.svg)
 
-[Blackfin and CPLD pins, J100–J400, clock timing and Si32260 packages](pin-map.md)
+[Full-size system diagram](images/modular-ports.svg) · [47-pin and 60-pin comparison](images/module-pin-reference.svg) · [Pin mapping and clock timing](pin-map.md)
 
-The pin numbers follow the IP08 v1.1 reference. The Si32261 module drawing uses the 60-pin column. Verify the select straps on pins 6 and 14 before connecting a module.
+The overview uses the IP08 v1.1 mainboard and the 60-pin Si32260 package as references. Verify the select straps on pins 6 and 14 before connecting a module.
 
 Blue traces show the shared PCM/TDM voice path. Green traces show the reconstructed SPORT1 control path through the CPLD. The diagram numbers the two ports on each module consecutively for clarity.
 
