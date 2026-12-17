@@ -14,7 +14,7 @@ The key integration problem is moving real-time voice samples between an analog 
 
 ## Platform migration
 
-Recurring faults on the uClinux build led me to select an MMU-enabled Linux platform for the next design. I retained the modular Si32260 voice interface in [SunOcean PowerPBX](../../pcb-design/powerpbx-am335x-coreboard/#why-i-moved-from-blackfin-to-am335x) and expanded from eight to sixteen FXS ports.
+Recurring software faults and the loss of support for my Blackfin uClinux release led me to select an MMU-enabled Linux platform for the next design. I retained the modular Si32260 voice interface in [SunOcean PowerPBX](../../pcb-design/powerpbx-am335x-coreboard/#why-i-moved-from-blackfin-to-am335x) and expanded from eight to sixteen FXS ports.
 
 ## Modular hardware
 

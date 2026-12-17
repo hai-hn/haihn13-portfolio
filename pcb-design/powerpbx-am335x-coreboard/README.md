@@ -12,6 +12,8 @@ I designed a custom processor board around the Texas Instruments AM335x for SunO
 
 I encountered recurring software faults while running the [eight-port Blackfin PBX](../blackfin-bf533-ip-pbx/) on uClinux. Blackfin provided memory protection but lacked the virtual-to-physical address translation needed for conventional Linux process isolation. I chose the AM335x because its Arm Cortex-A8 MMU lets Linux give each process a separate virtual address space.
 
+Long-term support also influenced the decision. Support for the Blackfin uClinux release I was using was no longer available to me. That made it harder to investigate faults and maintain the software over the commercial product’s lifetime.
+
 I kept the modular telephony architecture and doubled the line capacity. Both designs use one dual-channel Si32260 per module.
 
 | Design | Linux memory model | Voice modules | FXS ports |
