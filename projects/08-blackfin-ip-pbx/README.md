@@ -18,6 +18,8 @@ I designed the four-layer mainboard in Cadence OrCAD / Allegro. Plug-in FXO and 
 
 ![Blackfin mainboard and plug-in line interfaces](../../pcb-design/blackfin-bf533-ip-pbx/images/modular-ports.svg)
 
+The [CPLD](../../pcb-design/blackfin-bf533-ip-pbx/#cpld-functions-on-the-eight-port-board) decodes peripheral addresses on the Blackfin bus and multiplexes access to eight plug-in FXO/FXS modules.
+
 ## FXS signal path (conceptual)
 
 ```text

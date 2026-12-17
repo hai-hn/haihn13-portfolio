@@ -12,6 +12,19 @@ An FXS module connects to an analog telephone. An FXO module connects to an exte
 
 The original layout files are no longer available. The diagrams reconstruct the hardware interfaces without assigning copper layers, trace geometry or a final bill of materials.
 
+## CPLD functions on the eight-port board
+
+![Address decoder and eight-way module multiplexer](images/cpld-functions.svg)
+
+The CPLD handles two separate selection tasks.
+
+| Logic block | Function | Verification check |
+|---|---|---|
+| Address decoder | Decode Blackfin bus accesses and assert the select for the addressed peripheral. | Access each mapped peripheral in turn and check that unrelated selects remain inactive. |
+| Eight-way module multiplexer | Select one of eight plug-in FXO/FXS modules for access. | Step through all eight selections and verify that only the intended module responds. |
+
+The [Si32260 dual ProSLIC](https://www.skyworksinc.com/-/media/skyworks/sl/documents/public/data-sheets/si32260-61.pdf) provides FXS functionality. The eight selections identify module positions. They do not specify the number of ProSLIC chips or the PCM time-slot assignments.
+
 ## IP08 reference architecture
 
 ![IP08 reference design with external memory, dual Ethernet and voice module interfaces](images/ip08-reference.svg)
@@ -27,7 +40,7 @@ The IP08 v1.0 and v1.1 schematics document the following subsystems. The diagram
 
 The IP08 processor sheet labels U1 as BF532 and also lists a BF533 ordering code. The fitted part on my board remains unconfirmed. See the [hardware reference comparison](../../projects/08-blackfin-ip-pbx/docs/Hardware_Reference_Review.md).
 
-## CPLD and external bus
+## IP08 reference schematic — CPLD and external bus
 
 ![IP08 v1.1 CPLD signal groups and peripheral selects](images/ip08-cpld.svg)
 
