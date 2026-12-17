@@ -30,18 +30,9 @@ Photo: Digilent XC3S1600E variant (UG257); specifications below refer to the XC3
 
 ## Board-level architecture
 
-```mermaid
-flowchart LR
-    CLOCK["50 MHz oscillator"] --> FPGA["Spartan-3E FPGA<br/>XC3S500E"]
-    JTAG["USB JTAG"] --> FPGA
-    CFG["Configuration PROM / CPLD"] --- FPGA
-    FPGA <--> DDR["64 MiB DDR SDRAM"]
-    FPGA <--> NOR["16 MiB NOR flash"]
-    FPGA <--> SPI["2 MiB SPI flash"]
-    FPGA <--> ETH["10/100 Ethernet PHY"]
-    FPGA <--> UART["RS-232"]
-    FPGA <--> IO["LCD / VGA / GPIO / Expansion"]
-```
+![Spartan-3E FPGA Starter Kit board architecture](spartan3e-board-architecture.svg)
+
+*Original functional block diagram based on [UG230](https://docs.amd.com/v/u/en-US/ug230), Chapters 3–8 and 11–14. The memory part descriptions follow the documented XC3S500E Starter Kit capacity; this is not a pin-level schematic.*
 
 The Ethernet MAC must be implemented in the FPGA to communicate with the on-board PHY. The MicroBlaze processor and its memory and peripheral controllers are configurable soft IP, not hard CPU blocks on the device.
 
