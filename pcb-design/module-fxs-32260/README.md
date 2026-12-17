@@ -2,7 +2,7 @@
 
 [PCB Design](../) · [Blackfin IP PBX mainboard](../blackfin-bf533-ip-pbx/#my-four-layer-design-based-on-ip08)
 
-Each plug-in module serves two analog telephones. The four-layer Blackfin mainboard uses four modules for eight FXS ports.
+Each plug-in module uses a **2-layer PCB** and serves two analog telephones. The four-layer Blackfin mainboard uses four modules for eight FXS ports.
 
 ## PCB layout and assembly
 

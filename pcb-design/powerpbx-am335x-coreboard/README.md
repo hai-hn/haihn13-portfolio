@@ -1,6 +1,6 @@
 # SunOcean PowerPBX — AM335x Core Board
 
-**Commercial IP PBX · SunOcean Technology · Rev. 1.0 · 2015**
+**Commercial IP PBX · 6-layer PCB · SunOcean Technology · Rev. 1.0 · 2015**
 
 I designed a custom processor board around the Texas Instruments AM335x for SunOcean’s commercial PowerPBX system. The board replaced the BeagleBone Black used during development.
 
