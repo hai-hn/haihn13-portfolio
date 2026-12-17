@@ -2,7 +2,7 @@
 
 [PCB Design](../) · [System project](../../projects/08-blackfin-ip-pbx/) · [BF533 EZ-KIT Lite reference](../../development-boards/adsp-bf533-ezkit/)
 
-[Related design — BeagleBone Black 16-port carrier](../beaglebone-ip-pbx/)
+[Related design — SunOcean PowerPBX AM335x core board](../powerpbx-am335x-coreboard/)
 
 ## Design background
 

@@ -2,11 +2,11 @@
 
 ## Experience
 
-BeagleBone Black with the TI AM3358 Sitara processor.
+I designed the AM335x core board for SunOcean’s commercial PowerPBX system after development with the BeagleBone Black.
 
 ## Related work
 
-[BeagleBone Black](../../../../development-boards/beaglebone-black/)
+[PowerPBX core board](../../../../pcb-design/powerpbx-am335x-coreboard/) · [BeagleBone Black](../../../../development-boards/beaglebone-black/)
 
 ## Architecture and manufacturer references
 

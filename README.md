@@ -20,7 +20,7 @@ Selected engineering case studies and educational labs covering RTL design, FPGA
 - [Projects](projects/)
 - [Technical notes](technical-notes/) — [Processor and SoC architecture](technical-notes/01-processor-and-soc-architecture/)
 - [Development boards](development-boards/) — [MicroZed 7010 · 1 GB DDR3](development-boards/microzed/) · [Blackfin BF533 EZ-KIT Lite](development-boards/adsp-bf533-ezkit/) · [Blackfin BF548 EZ-KIT Lite](development-boards/adsp-bf548-ezkit/) · [BeagleBone Black](development-boards/beaglebone-black/) · [Hi3520D DVR](development-boards/hi3520d/) · [STM32 NUCLEO-H743ZI2 (reference)](development-boards/stm32/)
-- [PCB design](pcb-design/) — [Blackfin IP PBX voice interface](pcb-design/blackfin-bf533-ip-pbx/) · [BeagleBone Black 16-port carrier](pcb-design/beaglebone-ip-pbx/)
+- [PCB design](pcb-design/) — [Blackfin IP PBX voice interface](pcb-design/blackfin-bf533-ip-pbx/) · [SunOcean PowerPBX AM335x core board](pcb-design/powerpbx-am335x-coreboard/)
 - [IoT modules](iot-modules/)
 - [Labs](labs/)
 - [Teaching](teaching/)

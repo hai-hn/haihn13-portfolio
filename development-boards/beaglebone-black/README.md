@@ -61,4 +61,4 @@ Choose the schematic matching the board revision. The reference photographs show
 
 Board photographs and schematics courtesy of BeagleBoard.org. See the [System Reference Manual](https://docs.beagleboard.org/boards/beaglebone/black/index.html), [Rev C3 design files and images](https://github.com/beagleboard/beaglebone-black/tree/d1703713e525d1c02d74cccfd6f5a040ea8f48f9) and [Rev D1 schematic source](https://github.com/beagleboard/beaglebone-black/blob/master/BBB-SCH.pdf).
 
-[16-port IP PBX carrier board](../../pcb-design/beaglebone-ip-pbx/) · [TI AM335x architecture notes](../../technical-notes/01-processor-and-soc-architecture/texas-instruments/am335x/) · [Development boards](../)
+[TI AM335x architecture notes](../../technical-notes/01-processor-and-soc-architecture/texas-instruments/am335x/) · [Development boards](../)
