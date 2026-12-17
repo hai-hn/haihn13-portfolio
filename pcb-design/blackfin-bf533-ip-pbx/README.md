@@ -8,9 +8,11 @@
 
 I designed the **four-layer Blackfin mainboard** in **Cadence OrCAD / Allegro** using the IP08 schematic as a reference. The mainboard carries **four plug-in modules**. Each module has one Si32260 dual-channel ProSLIC, giving **eight FXS ports** in total.
 
-![Blackfin connected to four dual-channel Si32260 modules](images/modular-ports.svg)
+[![Four dual FXS modules, IP08 header pins, Blackfin SPORT and CPLD pin assignments](images/modular-ports.svg)](images/modular-ports.svg)
 
 [Blackfin and CPLD pins, J100–J400, clock timing and Si32260 packages](pin-map.md)
+
+The pin numbers follow the IP08 v1.1 reference. The Si32261 module drawing uses the 60-pin column. Verify the select straps on pins 6 and 14 before connecting a module.
 
 Blue traces show the shared PCM/TDM voice path. Green traces show the reconstructed SPORT1 control path through the CPLD. The diagram numbers the two ports on each module consecutively for clarity.
 
