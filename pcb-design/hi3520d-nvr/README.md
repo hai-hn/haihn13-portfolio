@@ -2,6 +2,8 @@
 
 [PCB Design](../) · [Hi3520D DVR reference architecture](../../development-boards/hi3520d/)
 
+The Hi3520D NVR uses a **4-layer PCB**.
+
 ## Component placement
 
 The Hi3520D sits between the DDR memory and the CX26828 video decoder. Both SATA connectors are on the lower edge, opposite the network and display connectors.

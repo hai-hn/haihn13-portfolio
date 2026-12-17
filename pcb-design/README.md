@@ -6,6 +6,6 @@
 | [Si32260 FXS module](module-fxs-32260/) | 2 | Two analog telephone ports per module · PCB layout and 3D view | [Reference schematic (PDF)](module-fxs-32260/schematic/fxs-module-schematic.pdf) |
 | [SunOcean PowerPBX](powerpbx-am335x-coreboard/) | 6 | Custom AM335x core board · Commercial IP PBX · 2015 | [TI AM335x architecture](../technical-notes/01-processor-and-soc-architecture/texas-instruments/am335x/) |
 | [EZ-ZYNQ7 · EBAZ4205 + EXP](ebaz4205-exp/) | 2 (EXP) | Expansion PCB · 18-pin I/O, HDMI, UART, two buttons and two LEDs | [Training platform](../development-boards/ez-zynq7/) |
-| [Hi3520D NVR](hi3520d-nvr/) | — | High-speed PCB placement · DDR, dual SATA, HDMI and Ethernet | [Hi3520D DVR reference](../development-boards/hi3520d/) |
+| [Hi3520D NVR](hi3520d-nvr/) | 4 | High-speed PCB placement · DDR, dual SATA, HDMI and Ethernet | [Hi3520D DVR reference](../development-boards/hi3520d/) |
 
 [Portfolio](../) · [Development boards](../development-boards/)
