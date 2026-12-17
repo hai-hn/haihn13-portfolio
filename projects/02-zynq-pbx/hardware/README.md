@@ -45,6 +45,18 @@ The diagram shows the two interfaces of one AXI DMA and the two directions of th
 
 For module index *i* from 0 through 7, assign slots *2i* and *2i + 1* in both directions. Module 1 uses slots 0 and 1. Module 8 uses slots 14 and 15. Each direction carries 8 words per frame and 256 bytes per millisecond. All 256 bit periods are allocated.
 
+### PCM timing and frame alignment
+
+[![PCM timing showing all 16 slots and the TS15 to TS0 transition](pcm-timing.svg)](pcm-timing.svg)
+
+Read the signal names from the SLIC perspective. DRX carries playback from the FPGA. DTX carries capture to the FPGA. The bit labels identify positions, not identical audio values.
+
+- **Clock 255** completes channel B of module 8 with bit 0. On the next rising edge the FPGA asserts FSYNC for one clock and launches bit 15 of module 1 channel A. This proposal assumes zero offset between sync and the first MSB. Confirm both SLIC start counts and the selected PCM mode before fixing RTL offsets.
+- **Falling PCLK** samples FSYNC and DRX at the SLIC. The proposed FPGA input register captures DTX on that same edge. Constrain its path into rising-edge logic as a half-cycle transfer.
+- **Timing budget** at 50% duty gives 244.14 ns between opposite edges before delays. Include clock skew, duty-cycle variation, I/O delays and board loading. Check DTX release and enable at each module handoff, especially at the frame boundary.
+
+Timing reference — [Si32260/1 Rev. 1.4, Table 9 and Figure 3](https://www.mouser.com/datasheet/2/368/si3226x-pcm-datasheet-1800071.pdf#page=12). The waveform illustrates the planned configuration. No simulation or board capture has been performed.
+
 ### Frame buffers and state machines
 
 Each asynchronous FIFO stores 16 complete 256-bit frames, equivalent to 2 ms of capacity per direction. This initial depth needs validation against worst-case DMA service gaps. Use independent-clock XPM FIFOs with first-word fall-through. Gate reads on valid data and writes on available space. Wait for reset-busy outputs to clear in their respective domains.

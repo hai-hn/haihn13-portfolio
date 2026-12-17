@@ -1,0 +1,276 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1220" viewBox="0 0 1800 1220" font-family="DejaVu Sans, sans-serif"><title>Zynq PBX | PCM timing proposal</title>
+<rect x="0" y="0" width="1800" height="1220" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="46" y="57" font-size="39" font-weight="700" fill="#102f4b" text-anchor="start">Zynq PBX   /   PCM timing</text>
+<text x="1750" y="53" font-size="23" font-weight="700" fill="#007669" text-anchor="end">Si32260 × 8     /     16 FXS     /     Linear PCM</text>
+<text x="46" y="101" font-size="21" font-weight="700" fill="#185ea0" text-anchor="start">Proposed alignment   •   Short FSYNC coincides with the first MSB   •   Confirm TX and RX start counts on hardware</text>
+<rect x="34" y="136" width="1732" height="268" fill="#eff5fa" stroke="none" stroke-width="2"/>
+<text x="46" y="178" font-size="22" font-weight="700" fill="#102f4b" text-anchor="start">01    One frame    /    125 µs    /    256 PCLK cycles</text>
+<text x="1735" y="178" font-size="21" font-weight="400" fill="#102f4b" text-anchor="end">16 clocks per slot   •   7.8125 µs</text>
+<rect x="60" y="207" width="208" height="45" fill="#102f4b" stroke="none" stroke-width="2"/>
+<text x="164" y="237" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 1</text>
+<rect x="60" y="254" width="103" height="78" fill="#c8ece6" stroke="none" stroke-width="2"/>
+<text x="111" y="285" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">TS0 · A</text>
+<text x="111" y="315" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">0–15</text>
+<rect x="165" y="254" width="103" height="78" fill="#e0f5f0" stroke="none" stroke-width="2"/>
+<text x="216" y="285" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">TS1 · B</text>
+<text x="216" y="315" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">16–31</text>
+<rect x="270" y="207" width="208" height="45" fill="#102f4b" stroke="none" stroke-width="2"/>
+<text x="374" y="237" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 2</text>
+<rect x="270" y="254" width="103" height="78" fill="#c8ece6" stroke="none" stroke-width="2"/>
+<text x="321" y="285" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">TS2 · A</text>
+<text x="321" y="315" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">32–47</text>
+<rect x="375" y="254" width="103" height="78" fill="#e0f5f0" stroke="none" stroke-width="2"/>
+<text x="426" y="285" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">TS3 · B</text>
+<text x="426" y="315" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">48–63</text>
+<rect x="480" y="207" width="208" height="45" fill="#102f4b" stroke="none" stroke-width="2"/>
+<text x="584" y="237" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 3</text>
+<rect x="480" y="254" width="103" height="78" fill="#c8ece6" stroke="none" stroke-width="2"/>
+<text x="531" y="285" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">TS4 · A</text>
+<text x="531" y="315" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">64–79</text>
+<rect x="585" y="254" width="103" height="78" fill="#e0f5f0" stroke="none" stroke-width="2"/>
+<text x="636" y="285" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">TS5 · B</text>
+<text x="636" y="315" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">80–95</text>
+<rect x="690" y="207" width="208" height="45" fill="#102f4b" stroke="none" stroke-width="2"/>
+<text x="794" y="237" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 4</text>
+<rect x="690" y="254" width="103" height="78" fill="#c8ece6" stroke="none" stroke-width="2"/>
+<text x="741" y="285" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">TS6 · A</text>
+<text x="741" y="315" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">96–111</text>
+<rect x="795" y="254" width="103" height="78" fill="#e0f5f0" stroke="none" stroke-width="2"/>
+<text x="846" y="285" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">TS7 · B</text>
+<text x="846" y="315" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">112–127</text>
+<rect x="900" y="207" width="208" height="45" fill="#102f4b" stroke="none" stroke-width="2"/>
+<text x="1004" y="237" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 5</text>
+<rect x="900" y="254" width="103" height="78" fill="#c8ece6" stroke="none" stroke-width="2"/>
+<text x="951" y="285" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">TS8 · A</text>
+<text x="951" y="315" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">128–143</text>
+<rect x="1005" y="254" width="103" height="78" fill="#e0f5f0" stroke="none" stroke-width="2"/>
+<text x="1056" y="285" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">TS9 · B</text>
+<text x="1056" y="315" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">144–159</text>
+<rect x="1110" y="207" width="208" height="45" fill="#102f4b" stroke="none" stroke-width="2"/>
+<text x="1214" y="237" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 6</text>
+<rect x="1110" y="254" width="103" height="78" fill="#c8ece6" stroke="none" stroke-width="2"/>
+<text x="1161" y="285" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">TS10 · A</text>
+<text x="1161" y="315" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">160–175</text>
+<rect x="1215" y="254" width="103" height="78" fill="#e0f5f0" stroke="none" stroke-width="2"/>
+<text x="1266" y="285" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">TS11 · B</text>
+<text x="1266" y="315" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">176–191</text>
+<rect x="1320" y="207" width="208" height="45" fill="#102f4b" stroke="none" stroke-width="2"/>
+<text x="1424" y="237" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 7</text>
+<rect x="1320" y="254" width="103" height="78" fill="#c8ece6" stroke="none" stroke-width="2"/>
+<text x="1371" y="285" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">TS12 · A</text>
+<text x="1371" y="315" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">192–207</text>
+<rect x="1425" y="254" width="103" height="78" fill="#e0f5f0" stroke="none" stroke-width="2"/>
+<text x="1476" y="285" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">TS13 · B</text>
+<text x="1476" y="315" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">208–223</text>
+<rect x="1530" y="207" width="208" height="45" fill="#102f4b" stroke="none" stroke-width="2"/>
+<text x="1634" y="237" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Module 8</text>
+<rect x="1530" y="254" width="103" height="78" fill="#c8ece6" stroke="none" stroke-width="2"/>
+<text x="1581" y="285" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">TS14 · A</text>
+<text x="1581" y="315" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">224–239</text>
+<rect x="1635" y="254" width="103" height="78" fill="#e0f5f0" stroke="none" stroke-width="2"/>
+<text x="1686" y="285" font-size="18" font-weight="700" fill="#007669" text-anchor="middle">TS15 · B</text>
+<text x="1686" y="315" font-size="17" font-weight="400" fill="#102f4b" text-anchor="middle">240–255</text>
+<text x="60" y="374" font-size="19" font-weight="700" fill="#102f4b" text-anchor="start">Bit 0</text>
+<text x="900" y="374" font-size="21" font-weight="400" fill="#102f4b" text-anchor="middle">DRX and DTX use the same slot map in opposite directions</text>
+<text x="1740" y="374" font-size="19" font-weight="700" fill="#102f4b" text-anchor="end">Bit 255</text>
+<text x="46" y="460" font-size="22" font-weight="700" fill="#102f4b" text-anchor="start">02    Frame boundary    /    Last 3 bits of TS15 and first 7 bits of TS0</text>
+<text x="1740" y="459" font-size="21" font-weight="700" fill="#185ea0" text-anchor="end">PCLK   2.048 MHz   /   488.28 ns</text>
+<rect x="230" y="493" width="450" height="458" fill="#f2f4f7" stroke="none" stroke-width="2"/>
+<rect x="680" y="493" width="1050" height="458" fill="#eef8f6" stroke="none" stroke-width="2"/>
+<text x="455" y="525" font-size="20" font-weight="700" fill="#102f4b" text-anchor="middle">Module 8 · B    /    Previous frame</text>
+<text x="1205" y="525" font-size="20" font-weight="700" fill="#007669" text-anchor="middle">Module 1 · A    /    New frame</text>
+<text x="46" y="571" font-size="22" font-weight="700" fill="#102f4b" text-anchor="start">Bit count</text>
+<text x="46" y="644" font-size="22" font-weight="700" fill="#185ea0" text-anchor="start">PCLK</text>
+<text x="46" y="733" font-size="22" font-weight="700" fill="#007669" text-anchor="start">FSYNC</text>
+<text x="46" y="825" font-size="22" font-weight="700" fill="#007669" text-anchor="start">DRX</text>
+<text x="46" y="922" font-size="22" font-weight="700" fill="#aa520b" text-anchor="start">DTX</text>
+<text x="46" y="852" font-size="17" font-weight="700" fill="#102f4b" text-anchor="start">FPGA → SLIC</text>
+<text x="46" y="949" font-size="17" font-weight="700" fill="#102f4b" text-anchor="start">SLIC → FPGA</text>
+<text x="305" y="571" font-size="20" font-weight="700" fill="#102f4b" text-anchor="middle">253</text>
+<path d="M230 585L230 950" fill="none" stroke="#bfcdd7" stroke-width="1" stroke-dasharray="none"/>
+<path d="M305 592L305 950" fill="none" stroke="#714199" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M230 660L230 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M230 614L305 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M305 614L305 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M305 660L380 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M230 749L230 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M230 749L380 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M380 749L380 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M380 749L380 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M230 818l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#007669" stroke-width="2.5"/>
+<text x="305" y="825" font-size="21" font-weight="700" fill="#007669" text-anchor="middle">b2</text>
+<circle cx="305" cy="792" r="5" fill="#714199"/>
+<path d="M236 915l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#aa520b" stroke-width="2.5"/>
+<text x="311" y="922" font-size="21" font-weight="700" fill="#aa520b" text-anchor="middle">b2</text>
+<circle cx="305" cy="889" r="5" fill="#714199"/>
+<text x="455" y="571" font-size="20" font-weight="700" fill="#102f4b" text-anchor="middle">254</text>
+<path d="M380 585L380 950" fill="none" stroke="#bfcdd7" stroke-width="1" stroke-dasharray="none"/>
+<path d="M455 592L455 950" fill="none" stroke="#714199" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M380 660L380 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M380 614L455 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M455 614L455 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M455 660L530 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M380 749L380 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M380 749L530 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M530 749L530 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M530 749L530 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M380 818l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#007669" stroke-width="2.5"/>
+<text x="455" y="825" font-size="21" font-weight="700" fill="#007669" text-anchor="middle">b1</text>
+<circle cx="455" cy="792" r="5" fill="#714199"/>
+<path d="M386 915l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#aa520b" stroke-width="2.5"/>
+<text x="461" y="922" font-size="21" font-weight="700" fill="#aa520b" text-anchor="middle">b1</text>
+<circle cx="455" cy="889" r="5" fill="#714199"/>
+<text x="605" y="571" font-size="20" font-weight="700" fill="#102f4b" text-anchor="middle">255</text>
+<path d="M530 585L530 950" fill="none" stroke="#bfcdd7" stroke-width="1" stroke-dasharray="none"/>
+<path d="M605 592L605 950" fill="none" stroke="#714199" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M530 660L530 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M530 614L605 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M605 614L605 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M605 660L680 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M530 749L530 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M530 749L680 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M680 749L680 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M680 749L680 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M530 818l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#007669" stroke-width="2.5"/>
+<text x="605" y="825" font-size="21" font-weight="700" fill="#007669" text-anchor="middle">b0</text>
+<circle cx="605" cy="792" r="5" fill="#714199"/>
+<path d="M536 915l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#aa520b" stroke-width="2.5"/>
+<text x="611" y="922" font-size="21" font-weight="700" fill="#aa520b" text-anchor="middle">b0</text>
+<circle cx="605" cy="889" r="5" fill="#714199"/>
+<text x="755" y="571" font-size="20" font-weight="700" fill="#102f4b" text-anchor="middle">0</text>
+<path d="M680 585L680 950" fill="none" stroke="#bfcdd7" stroke-width="1" stroke-dasharray="none"/>
+<path d="M755 592L755 950" fill="none" stroke="#714199" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M680 660L680 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M680 614L755 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M755 614L755 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M755 660L830 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M680 749L680 703" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M680 703L830 703" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M830 703L830 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M830 749L830 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M680 818l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#007669" stroke-width="2.5"/>
+<text x="755" y="825" font-size="21" font-weight="700" fill="#007669" text-anchor="middle">b15</text>
+<circle cx="755" cy="792" r="5" fill="#714199"/>
+<path d="M686 915l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#aa520b" stroke-width="2.5"/>
+<text x="761" y="922" font-size="21" font-weight="700" fill="#aa520b" text-anchor="middle">b15</text>
+<circle cx="755" cy="889" r="5" fill="#714199"/>
+<text x="905" y="571" font-size="20" font-weight="700" fill="#102f4b" text-anchor="middle">1</text>
+<path d="M830 585L830 950" fill="none" stroke="#bfcdd7" stroke-width="1" stroke-dasharray="none"/>
+<path d="M905 592L905 950" fill="none" stroke="#714199" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M830 660L830 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M830 614L905 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M905 614L905 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M905 660L980 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M830 749L830 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M830 749L980 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M980 749L980 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M980 749L980 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M830 818l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#007669" stroke-width="2.5"/>
+<text x="905" y="825" font-size="21" font-weight="700" fill="#007669" text-anchor="middle">b14</text>
+<circle cx="905" cy="792" r="5" fill="#714199"/>
+<path d="M836 915l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#aa520b" stroke-width="2.5"/>
+<text x="911" y="922" font-size="21" font-weight="700" fill="#aa520b" text-anchor="middle">b14</text>
+<circle cx="905" cy="889" r="5" fill="#714199"/>
+<text x="1055" y="571" font-size="20" font-weight="700" fill="#102f4b" text-anchor="middle">2</text>
+<path d="M980 585L980 950" fill="none" stroke="#bfcdd7" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1055 592L1055 950" fill="none" stroke="#714199" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M980 660L980 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M980 614L1055 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1055 614L1055 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1055 660L1130 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M980 749L980 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M980 749L1130 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1130 749L1130 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1130 749L1130 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M980 818l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#007669" stroke-width="2.5"/>
+<text x="1055" y="825" font-size="21" font-weight="700" fill="#007669" text-anchor="middle">b13</text>
+<circle cx="1055" cy="792" r="5" fill="#714199"/>
+<path d="M986 915l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#aa520b" stroke-width="2.5"/>
+<text x="1061" y="922" font-size="21" font-weight="700" fill="#aa520b" text-anchor="middle">b13</text>
+<circle cx="1055" cy="889" r="5" fill="#714199"/>
+<text x="1205" y="571" font-size="20" font-weight="700" fill="#102f4b" text-anchor="middle">3</text>
+<path d="M1130 585L1130 950" fill="none" stroke="#bfcdd7" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1205 592L1205 950" fill="none" stroke="#714199" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M1130 660L1130 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1130 614L1205 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1205 614L1205 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1205 660L1280 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1130 749L1130 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1130 749L1280 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1280 749L1280 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1280 749L1280 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1130 818l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#007669" stroke-width="2.5"/>
+<text x="1205" y="825" font-size="21" font-weight="700" fill="#007669" text-anchor="middle">b12</text>
+<circle cx="1205" cy="792" r="5" fill="#714199"/>
+<path d="M1136 915l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#aa520b" stroke-width="2.5"/>
+<text x="1211" y="922" font-size="21" font-weight="700" fill="#aa520b" text-anchor="middle">b12</text>
+<circle cx="1205" cy="889" r="5" fill="#714199"/>
+<text x="1355" y="571" font-size="20" font-weight="700" fill="#102f4b" text-anchor="middle">4</text>
+<path d="M1280 585L1280 950" fill="none" stroke="#bfcdd7" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1355 592L1355 950" fill="none" stroke="#714199" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M1280 660L1280 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1280 614L1355 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1355 614L1355 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1355 660L1430 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1280 749L1280 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1280 749L1430 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1430 749L1430 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1430 749L1430 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1280 818l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#007669" stroke-width="2.5"/>
+<text x="1355" y="825" font-size="21" font-weight="700" fill="#007669" text-anchor="middle">b11</text>
+<circle cx="1355" cy="792" r="5" fill="#714199"/>
+<path d="M1286 915l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#aa520b" stroke-width="2.5"/>
+<text x="1361" y="922" font-size="21" font-weight="700" fill="#aa520b" text-anchor="middle">b11</text>
+<circle cx="1355" cy="889" r="5" fill="#714199"/>
+<text x="1505" y="571" font-size="20" font-weight="700" fill="#102f4b" text-anchor="middle">5</text>
+<path d="M1430 585L1430 950" fill="none" stroke="#bfcdd7" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1505 592L1505 950" fill="none" stroke="#714199" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M1430 660L1430 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1430 614L1505 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1505 614L1505 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1505 660L1580 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1430 749L1430 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1430 749L1580 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1580 749L1580 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1580 749L1580 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1430 818l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#007669" stroke-width="2.5"/>
+<text x="1505" y="825" font-size="21" font-weight="700" fill="#007669" text-anchor="middle">b10</text>
+<circle cx="1505" cy="792" r="5" fill="#714199"/>
+<path d="M1436 915l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#aa520b" stroke-width="2.5"/>
+<text x="1511" y="922" font-size="21" font-weight="700" fill="#aa520b" text-anchor="middle">b10</text>
+<circle cx="1505" cy="889" r="5" fill="#714199"/>
+<text x="1655" y="571" font-size="20" font-weight="700" fill="#102f4b" text-anchor="middle">6</text>
+<path d="M1580 585L1580 950" fill="none" stroke="#bfcdd7" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1655 592L1655 950" fill="none" stroke="#714199" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M1580 660L1580 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1580 614L1655 614" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1655 614L1655 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1655 660L1730 660" fill="none" stroke="#185ea0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1580 749L1580 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1580 749L1730 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1730 749L1730 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1730 749L1730 749" fill="none" stroke="#007669" stroke-width="4" stroke-dasharray="none"/>
+<path d="M1580 818l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#007669" stroke-width="2.5"/>
+<text x="1655" y="825" font-size="21" font-weight="700" fill="#007669" text-anchor="middle">b9</text>
+<circle cx="1655" cy="792" r="5" fill="#714199"/>
+<path d="M1586 915l10 -26h130l10 26 -10 26h-130Z" fill="white" stroke="#aa520b" stroke-width="2.5"/>
+<text x="1661" y="922" font-size="21" font-weight="700" fill="#aa520b" text-anchor="middle">b9</text>
+<circle cx="1655" cy="889" r="5" fill="#714199"/>
+<path d="M680 536L680 951" fill="none" stroke="#102f4b" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="900" y="990" font-size="21" font-weight="700" fill="#714199" text-anchor="middle">Purple guides mark falling edges    •    SLIC samples FSYNC and DRX    •    FPGA captures DTX    •    b15 = MSB</text>
+<rect x="42" y="1025" width="550" height="141" fill="#ffffff" stroke="#007669" stroke-width="2"/>
+<rect x="42" y="1025" width="550" height="41" fill="#007669" stroke="none" stroke-width="2"/>
+<text x="317.0" y="1053" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">FPGA outputs   /   FSYNC and DRX</text>
+<text x="317.0" y="1099.95" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Launch on rising PCLK • sample on falling</text>
+<text x="317.0" y="1148.95" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">SLIC setup ≥ 25 ns   /   hold ≥ 20 ns</text>
+<rect x="625" y="1025" width="550" height="141" fill="#ffffff" stroke="#aa520b" stroke-width="2"/>
+<rect x="625" y="1025" width="550" height="41" fill="#aa520b" stroke="none" stroke-width="2"/>
+<text x="900.0" y="1053" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">SLIC output   /   DTX</text>
+<text x="900.0" y="1099.95" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Rising PCLK to DTX transition ≤ 20 ns</text>
+<text x="900.0" y="1148.95" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">20 pF test load • verify shared bus turnaround</text>
+<rect x="1208" y="1025" width="550" height="141" fill="#ffffff" stroke="#185ea0" stroke-width="2"/>
+<rect x="1208" y="1025" width="550" height="41" fill="#185ea0" stroke="none" stroke-width="2"/>
+<text x="1483.0" y="1053" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Frame timing   /   8 kHz</text>
+<text x="1483.0" y="1099.95" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">FSYNC high for one PCLK period</text>
+<text x="1483.0" y="1148.95" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Nominal half-cycle = 244.14 ns at 50% duty</text>
+<text x="900" y="1201" font-size="18" font-weight="400" fill="#102f4b" text-anchor="middle">Si3226x Rev. 1.4   /   Table 9 and Figure 3     •     Illustrative timing, not a measured waveform</text></svg>
