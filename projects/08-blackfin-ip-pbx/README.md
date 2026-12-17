@@ -1,6 +1,14 @@
 # FX08 IP PBX
 
-I designed a four-layer Blackfin mainboard in Cadence OrCAD / Allegro, ported uClinux and integrated Asterisk. Four plug-in Si32260 modules provide two FXS ports each. The integration challenge was to keep audio moving in both directions while the software handled line events and call setup.
+## Overview
+
+The FX08 reference design shown below uses eight single-channel Si3210/Si3201 modules. The BF533 carries PCM audio over SPORT0 and selects modules through the CPLD over SPORT1.
+
+[![FX08 reference architecture with eight FXS modules, BF533 interfaces, CPLD slot selection and memory map](../../pcb-design/blackfin-bf533-ip-pbx/images/fx08-astfin2.svg)](../../pcb-design/blackfin-bf533-ip-pbx/images/fx08-astfin2.svg)
+
+[Full-size diagram (SVG)](../../pcb-design/blackfin-bf533-ip-pbx/images/fx08-astfin2.svg) · [FX08 schematic (PDF)](../../pcb-design/blackfin-bf533-ip-pbx/schematic/FX08.pdf)
+
+**My eight-port design.** I designed a four-layer Blackfin mainboard in Cadence OrCAD / Allegro, ported uClinux and integrated Asterisk. Four plug-in Si32260 modules provide two FXS ports each. The integration challenge was to keep audio moving in both directions while the software handled line events and call setup.
 
 [Mainboard layout and 3D view](../../pcb-design/blackfin-bf533-ip-pbx/#earlier-pcb-revision) · [Dual FXS module](../../pcb-design/module-fxs-32260/) · [Hardware references](docs/Hardware_Reference_Review.md)
 
