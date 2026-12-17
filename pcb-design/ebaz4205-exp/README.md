@@ -2,7 +2,7 @@
 
 [PCB Design](../) · [Platform specifications and labs](../../development-boards/ez-zynq7/)
 
-The EXP daughter board connects the EBAZ4205 to displays, serial devices and external modules for FPGA labs. The assembled EZ-ZYNQ7 platform uses either a Zynq-7010 or a Zynq-7020.
+The EXP daughter board uses a **2-layer PCB** and connects the EBAZ4205 to displays, serial devices and external modules for FPGA labs. The assembled EZ-ZYNQ7 platform uses either a Zynq-7010 or a Zynq-7020.
 
 [![EXP daughter board on the left and EBAZ4205 main board on the right](../../development-boards/ez-zynq7/images/ez-zynq7.jpg)](../../development-boards/ez-zynq7/images/ez-zynq7-interfaces.jpg)
 
