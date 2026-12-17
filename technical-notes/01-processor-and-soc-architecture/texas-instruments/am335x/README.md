@@ -2,16 +2,16 @@
 
 ## Experience
 
-Embedded SoC platform experience; exact board, project scope and evidence are pending review.
+BeagleBone Black with the TI AM3358 Sitara processor.
 
 ## Related work
 
-[TI AM335x development boards](../../../../development-boards/ti-am335x/)
+[BeagleBone Black](../../../../development-boards/beaglebone-black/)
 
 ## Architecture and manufacturer references
 
 - [TI AM335x / AMIC110 Technical Reference Manual — SPRUH73Q](https://www.ti.com/lit/ug/spruh73q/spruh73q.pdf)
-- [TI AM3358 product information](https://training-dev.ti.com/product/AM3358) (family example; exact device not confirmed).
+- [TI AM3358 product information](https://www.ti.com/product/AM3358).
 
 ## Technical focus
 

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="324" viewBox="0 0 1080 324" font-family="Arial, sans-serif" text-anchor="middle" fill="#153450"><title>BeagleBone Black  /  Linux boot sequence</title><rect width="1080" height="324" fill="white"/><text x="540" y="39" font-size="24" font-weight="700">BeagleBone Black  /  Linux boot sequence</text>
+<rect x="27" y="68" width="475" height="76" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="264.5" y="101" font-size="18" font-weight="700">Default power-up</text>
+<text x="264.5" y="125" font-size="16" font-weight="400">ROM tries onboard eMMC before microSD</text>
+<rect x="578" y="68" width="475" height="76" rx="8" fill="#dbf5f1" stroke="#54748f" stroke-width="1.6"/><text x="815.5" y="101" font-size="18" font-weight="700">S2 held during power-up</text>
+<text x="815.5" y="125" font-size="16" font-weight="400">ROM skips eMMC and can boot from microSD</text>
+<path d="M265 144v32H123v35 M815 144v32H265 M123 247H960" stroke="#54748f" stroke-width="2" fill="none"/><path d="M116 202h14l-7 10Z" /><rect x="13" y="212" width="220" height="81" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="123" y="247.5" font-size="18" font-weight="700">SPL / MLO</text>
+<text x="123" y="271.5" font-size="16" font-weight="400">Initialize DDR</text>
+<rect x="291" y="212" width="220" height="81" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="401" y="247.5" font-size="18" font-weight="700">U-Boot</text>
+<text x="401" y="271.5" font-size="16" font-weight="400">Load kernel and DTB</text>
+<path d="M278 241v12l12 -6Z"/><rect x="569" y="212" width="220" height="81" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="679" y="247.5" font-size="18" font-weight="700">Linux kernel</text>
+<text x="679" y="271.5" font-size="16" font-weight="400">Probe devices</text>
+<path d="M556 241v12l12 -6Z"/><rect x="847" y="212" width="220" height="81" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="957" y="247.5" font-size="18" font-weight="700">Root filesystem</text>
+<text x="957" y="271.5" font-size="16" font-weight="400">Start init</text>
+<path d="M834 241v12l12 -6Z"/></svg>

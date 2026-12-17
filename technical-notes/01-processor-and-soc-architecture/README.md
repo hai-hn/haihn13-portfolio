@@ -12,7 +12,7 @@ Processor platforms encountered in engineering, academic research and teaching. 
 | HiSilicon | [HiSilicon Hi3520D](hisilicon/hi3520d/) | Prior video/camera system engineering experience; board revision, exact silicon suffix and personal implementation scope need confirmation. |
 | HiSilicon | [HiSilicon Hi3519E](hisilicon/hi3519e/) | Prior camera system engineering and redesign experience; exact silicon suffix and personal implementation scope need confirmation. |
 | STMicroelectronics | [STM32](stmicroelectronics/stm32/) | Embedded systems teaching and hands-on training. Specific MCU variants and lab artifacts are pending publication. |
-| Texas Instruments | [TI AM335x Sitara](texas-instruments/am335x/) | Embedded SoC platform experience; exact board, project scope and evidence are pending review. |
+| Texas Instruments | [TI AM335x Sitara](texas-instruments/am335x/) | BeagleBone Black with the TI AM3358 Sitara processor. |
 
 ## Publication scope
 
