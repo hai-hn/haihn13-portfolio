@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" font-family="Arial, sans-serif" text-anchor="middle" fill="#153450"><title>IP08 reference architecture</title><rect width="1080" height="560" fill="white"/><text x="540" y="39" font-size="24" font-weight="700">IP08  /  Blackfin IP PBX reference architecture</text>
+<rect x="347" y="70" width="386" height="458" fill="#e4f1ff" stroke="#235b91" stroke-width="2"/><text x="540" y="105" font-size="22" font-weight="700">Blackfin processor</text>
+<rect x="361" y="125" width="358" height="83" rx="8" fill="white" stroke="#54748f" stroke-width="1.6"/><text x="540" y="161.5" font-size="18" font-weight="700">External bus interface</text>
+<text x="540" y="185.5" font-size="16" font-weight="400">SDRAM · asynchronous peripheral bus</text>
+<rect x="361" y="224" width="358" height="83" rx="8" fill="#dbf5f1" stroke="#54748f" stroke-width="1.6"/><text x="540" y="260.5" font-size="18" font-weight="700">Serial ports</text>
+<text x="540" y="284.5" font-size="16" font-weight="400">SPORT · PCM data and frame sync</text>
+<rect x="361" y="323" width="358" height="83" rx="8" fill="white" stroke="#54748f" stroke-width="1.6"/><text x="540" y="359.5" font-size="18" font-weight="700">SPI controller</text>
+<text x="540" y="383.5" font-size="16" font-weight="400">Boot flash and module control</text>
+<rect x="361" y="422" width="358" height="83" rx="8" fill="white" stroke="#54748f" stroke-width="1.6"/><text x="540" y="458.5" font-size="18" font-weight="700">Debug interfaces</text>
+<text x="540" y="482.5" font-size="16" font-weight="400">UART · JTAG</text>
+<rect x="20" y="70" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="133.5" y="106" font-size="18" font-weight="700">SDRAM</text>
+<text x="133.5" y="130" font-size="16" font-weight="400">MT48LC32M16A2P</text>
+<path d="M247 111h100" stroke="#54748f" stroke-width="2"/><text x="297" y="104" font-size="14" font-weight="400">16-bit</text>
+<rect x="20" y="164" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="133.5" y="200" font-size="18" font-weight="700">Boot flash</text>
+<text x="133.5" y="224" font-size="16" font-weight="400">M25P20 · U-Boot</text>
+<path d="M247 205h100" stroke="#54748f" stroke-width="2"/><text x="297" y="198" font-size="14" font-weight="400">SPI</text>
+<rect x="20" y="258" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="133.5" y="294" font-size="18" font-weight="700">NAND flash</text>
+<text x="133.5" y="318" font-size="16" font-weight="400">uClinux image</text>
+<path d="M247 299h100" stroke="#54748f" stroke-width="2"/><text x="297" y="292" font-size="14" font-weight="400">Ext. bus</text>
+<rect x="20" y="352" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="133.5" y="388" font-size="18" font-weight="700">Ethernet A</text>
+<text x="133.5" y="412" font-size="16" font-weight="400">DM9000A · U5</text>
+<path d="M247 393h100" stroke="#54748f" stroke-width="2"/><text x="297" y="386" font-size="14" font-weight="400">16-bit</text>
+<rect x="20" y="446" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="133.5" y="482" font-size="18" font-weight="700">Ethernet B</text>
+<text x="133.5" y="506" font-size="16" font-weight="400">DM9000A · U9</text>
+<path d="M247 487h100" stroke="#54748f" stroke-width="2"/><text x="297" y="480" font-size="14" font-weight="400">16-bit</text>
+<rect x="833" y="70" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="946.5" y="106" font-size="18" font-weight="700">Voice modules</text>
+<text x="946.5" y="130" font-size="16" font-weight="400">FXS / FXO interfaces</text>
+<path d="M733 111h100" stroke="#54748f" stroke-width="2"/><text x="783" y="104" font-size="14" font-weight="400">PCM / TDM</text>
+<rect x="833" y="164" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="946.5" y="200" font-size="18" font-weight="700">Module control</text>
+<text x="946.5" y="224" font-size="16" font-weight="400">Registers · chip selects</text>
+<path d="M733 205h100" stroke="#54748f" stroke-width="2"/><text x="783" y="198" font-size="14" font-weight="400">SPI / GPIO</text>
+<rect x="833" y="258" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="946.5" y="294" font-size="18" font-weight="700">Serial console</text>
+<text x="946.5" y="318" font-size="16" font-weight="400">Boot diagnostics</text>
+<path d="M733 299h100" stroke="#54748f" stroke-width="2"/><text x="783" y="292" font-size="14" font-weight="400">UART</text>
+<rect x="833" y="352" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="946.5" y="388" font-size="18" font-weight="700">Hardware debug</text>
+<text x="946.5" y="412" font-size="16" font-weight="400">Processor access</text>
+<path d="M733 393h100" stroke="#54748f" stroke-width="2"/><text x="783" y="386" font-size="14" font-weight="400">JTAG</text>
+<rect x="833" y="446" width="227" height="82" rx="8" fill="#f3f7fb" stroke="#54748f" stroke-width="1.6"/><text x="946.5" y="482" font-size="18" font-weight="700">Reset circuit</text>
+<text x="946.5" y="506" font-size="16" font-weight="400">System reset</text>
+<path d="M733 487h100" stroke="#54748f" stroke-width="2"/><text x="783" y="480" font-size="14" font-weight="400">RESET</text>
+</svg>

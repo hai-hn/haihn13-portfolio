@@ -4,7 +4,7 @@
 
 > Documentation in progress. The architecture below combines confirmed project experience with engineering design considerations. Exact board configurations, measured results, and source-code details require verification against the original hardware and firmware.
 
-[PCB design and voice interface diagram](../../pcb-design/blackfin-bf533-ip-pbx/)
+[Four-layer PCB design, IP08 reference and voice interface diagram](../../pcb-design/blackfin-bf533-ip-pbx/)
 
 ## Project overview
 
@@ -88,7 +88,7 @@ The project archive contains **35 files** across Blackfin processor manuals, Pro
 - [SPORT/TDM](docs/SPORT_TDM_Interface.md) and [DMA](docs/DMA_Architecture.md) — BF533 multichannel/ DMA operation with illustrative calculations.
 - [Software integration](docs/uClinux_Asterisk_Integration.md) and [System validation](docs/System_Validation.md) — bring-up and test approach.
 
-**Evidence boundary:** The reference schematics have not yet been established as the final Blackfin–Si32260 assembly. BF533 remains the processor family reference, not a verified fitted part for every board. Only original documentation summaries are published; no confidential PDF, private Drive link, raw CAD or source firmware is copied here.
+**Evidence boundary:** The four-layer Blackfin PCB was based on the IP08 schematic. The reference does not establish the final component population. BF533 remains the processor family reference, not a verified fitted part for every board. Only original documentation summaries are published; no confidential PDF, private Drive link, raw CAD or source firmware is copied here.
 
 ## Project artifact folders
 

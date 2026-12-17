@@ -14,6 +14,8 @@ The objective is to reconstruct the architectural reasoning of a Blackfin embedd
 
 ## What the IP08 reference illustrates
 
+The [four-layer PCB](../../../pcb-design/blackfin-bf533-ip-pbx/) used IP08 as its schematic reference. The original layout and exact IP08 revision used for the design remain unavailable.
+
 - Sheet 1: CPU, system memory pins, SPORT pins, SPI, GPIO, boot-mode straps, reset, oscillator and JTAG. The bidirectional PCM data connectors use the processor's RX and TX directions.
 - Sheet 2: two parallel-interface Ethernet controllers and external memories. The serial-flash annotation describes an example bootloader that loads uClinux from NAND; it is not proof of the custom project's boot sequence.
 - Sheet 3: telephony modules, their power supplies, clock distribution and connector selection; v1.1 contains buffered clock branches and alternative strap/population positions, illustrating timing/load and module-compatibility concerns.
