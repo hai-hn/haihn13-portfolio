@@ -2,13 +2,7 @@
 
 [PCB Design](../) · [System project](../../projects/08-blackfin-ip-pbx/) · [BF533 EZ-KIT Lite reference](../../development-boards/adsp-bf533-ezkit/)
 
-## Earlier PCB revision
-
-| 2D routing layout | 3D board view |
-|:---:|:---:|
-| [![PCB layout showing routing and component placement](images/pcb-layout-early.webp)](images/pcb-layout-early.webp) | [![3D rendering showing module headers and status LEDs](images/pcb-illustration.webp)](images/pcb-illustration.webp) |
-
-*These views document an earlier stage of the design. Component placement and routing may differ from the final board.*
+[Related design — BeagleBone Black 16-port carrier](../beaglebone-ip-pbx/)
 
 ## Design background
 
