@@ -109,8 +109,6 @@ The EZ-ZYNQ7 is used as a platform for FPGA and SoC teaching. The following are 
 | Functional verification | SystemVerilog testbench and CDC |
 | FPGA debugging | Vivado ILA and timing analysis |
 
-Individual lab implementations and teaching materials will be documented separately in the examples directory.
-
 ## Board references
 
 - [EBAZ4205 hardware resources and photographs](https://github.com/xjtuecho/EBAZ4205)
