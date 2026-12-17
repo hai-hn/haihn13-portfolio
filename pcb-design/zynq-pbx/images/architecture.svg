@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="900" height="310" font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#173654">
-<title>Zynq PBX board architecture</title>
-<rect width="900" height="310" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#173654">
+<title>Zynq PBX with one representative dual FXS module</title>
+<rect width="1200" height="310" fill="white"/>
 <rect x="16" y="16" width="480" height="278" fill="#eff6fc" stroke="#26649a" stroke-width="2"/>
 <text x="256" y="55" font-size="23" font-weight="bold">Zynq core board · 8 layers</text>
 <rect x="42" y="78" width="428" height="190" fill="white" stroke="#26649a" stroke-width="2"/>
@@ -12,4 +12,9 @@
 <rect x="640" y="16" width="244" height="278" fill="#e3f6f1" stroke="#087867" stroke-width="2"/>
 <text x="762" y="146" fill="#066b5f" font-size="22" font-weight="bold">PBX backplane</text>
 <text x="762" y="180" font-size="19" fill="#066b5f">4 layers</text>
+<path d="M884 155H940 M1060 100V66H996V56 M1060 66H1124V56" stroke="#087867" stroke-width="3" fill="none"/>
+<g stroke="#087867" stroke-width="2" fill="#e3f6f1"><rect x="940" y="16" width="112" height="40"/><rect x="1068" y="16" width="112" height="40"/></g>
+<rect x="940" y="100" width="240" height="134" fill="#eef5fc" stroke="#26649a" stroke-width="2"/>
+<g font-size="19" font-weight="bold"><text x="996" y="43">FXS A</text><text x="1124" y="43">FXS B</text><text x="1060" y="140">Si32260</text></g>
+<g font-size="18"><text x="1060" y="176">Dual FXS module</text><text x="1060" y="208">2 layers</text><text x="1060" y="271">Two lines per module</text></g>
 </svg>
