@@ -9,7 +9,7 @@ Processor platforms encountered in engineering, academic research and teaching. 
 | AMD / Xilinx | [Zynq UltraScale+ MPSoC](amd-xilinx/zynq-ultrascale-mpsoc/) | SmartCamera / KV260 Edge AI development, including Yocto Linux and DPU integration. |
 | Analog Devices | [ADSP-2181](analog-devices/adsp-2181/) | Undergraduate thesis — digital signal processing with ADSP-2181 and AD73322. Original thesis and implementation evidence are not yet published. |
 | Analog Devices | [Blackfin ADSP-BF533](analog-devices/blackfin-bf533/) | Blackfin embedded IP PBX — uClinux port/build and Asterisk integration. BF533 is the processor reference; exact fitted device and board revision are pending verification. |
-| HiSilicon | [HiSilicon Hi3520D](hisilicon/hi3520d/) | Prior video/camera system engineering experience; board revision, exact silicon suffix and personal implementation scope need confirmation. |
+| HiSilicon | [HiSilicon Hi3520D](hisilicon/hi3520d/) | [DVR demo board](../../development-boards/hi3520d/) · Video capture, H.264 recording and display. |
 | HiSilicon | [HiSilicon Hi3519E](hisilicon/hi3519e/) | Prior camera system engineering and redesign experience; exact silicon suffix and personal implementation scope need confirmation. |
 | STMicroelectronics | [STM32](stmicroelectronics/stm32/) | Embedded systems teaching and hands-on training. STM32H7 study reference — NUCLEO-H743ZI2. |
 | Texas Instruments | [TI AM335x Sitara](texas-instruments/am335x/) | BeagleBone Black with the TI AM3358 Sitara processor. |

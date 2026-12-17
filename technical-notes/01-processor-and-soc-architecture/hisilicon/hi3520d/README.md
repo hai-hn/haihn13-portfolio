@@ -2,16 +2,14 @@
 
 ## Experience
 
-Prior video/camera system engineering experience; board revision, exact silicon suffix and personal implementation scope need confirmation.
+Video and camera system engineering. The board below is a vendor reference design.
 
-## Related work
+## Reference platform
 
-Original camera/video project archive (not yet published).
-
-## Architecture and manufacturer references
-
-- Exact-revision vendor documentation is pending. Only authorized public or publishable references will be added.
+[Hi3520DDMEB Rev. B](../../../../development-boards/hi3520d/) documents the vendor demo board for a multi-channel digital video recorder.
 
 ## Technical focus
 
-Video processing pipeline, external memory, peripheral integration and board bring-up. Chip-specific architecture and supported features are not asserted until documentation is confirmed.
+The Cortex-A9 configures the capture and encoding hardware. The two BT.656 inputs accept digital video from an external decoder. The [video path diagram](../../../../development-boards/hi3520d/images/video-path.svg) traces the separate display and recording paths.
+
+[Board interfaces and schematic guide](../../../../development-boards/hi3520d/#schematic-guide)
