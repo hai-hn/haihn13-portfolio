@@ -2,11 +2,13 @@
 
 ## Overview
 
-<a href="images/bf533-kit.jpg"><img src="images/bf533-kit.jpg" align="left" width="350" hspace="16" alt="ADSP-BF533 EZ-KIT Lite with startup switches marked by Analog Devices"></a>
+<p align="center">
+  <img src="images/bf533-overview.jpg" width="480" alt="ADSP-BF533 EZ-KIT Lite overview illustration">
+</p>
 
 The BF533 EZ-KIT Lite combines a Blackfin fixed-point processor, external SDRAM, a multichannel audio codec and analog video interfaces. Two separate paths connect the audio codec to the processor. SPORT0 carries the samples while SPI configures the codec. For video, the decoder and encoder share one parallel port.
 
-<br clear="all">
+*AI-restored overview. Refer to the original photographs and schematics for component markings.*
 
 [Kit photo](images/bf533-kit.jpg) · [Connector photo](images/bf533-connectors.jpg) · [Schematic PDF](hardware/bf533-schematics.pdf) · [Architecture PDF](hardware/bf533-system-architecture.pdf)
 
@@ -80,7 +82,7 @@ The original Analog Devices environment uses VisualDSP++ with the onboard USB de
 
 ## Original board photos and drawings (32 MiB reference)
 
-Source — Analog Devices, [ADSP-BF533 EZ-KIT Lite Evaluation System Manual, Rev. 1.3, April 2004](https://www.analog.com/media/en/dsp-documentation/legacy-evaluation-kit-manuals/402257434adsp_bf533_ez_kit_lite_manual_rev._1_3.pdf). The overview photo is from PDF page 28.
+Source — Analog Devices, [ADSP-BF533 EZ-KIT Lite Evaluation System Manual, Rev. 1.3, April 2004](https://www.analog.com/media/en/dsp-documentation/legacy-evaluation-kit-manuals/402257434adsp_bf533_ez_kit_lite_manual_rev._1_3.pdf). The original switch layout photo is from PDF page 28.
 
 ### Connector locations
 
