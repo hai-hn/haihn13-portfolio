@@ -19,7 +19,7 @@ Selected engineering case studies and educational labs covering RTL design, FPGA
 
 - [Projects](projects/)
 - [Technical notes](technical-notes/) — [Processor and SoC architecture](technical-notes/01-processor-and-soc-architecture/)
-- [Development boards](development-boards/)
+- [Development boards](development-boards/) — [MicroZed 7010 · 1 GB DDR3](development-boards/microzed/)
 - [PCB design](pcb-design/)
 - [IoT modules](iot-modules/)
 - [Labs](labs/)
