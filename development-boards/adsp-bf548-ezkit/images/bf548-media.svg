@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="420" viewBox="0 0 1160 420" role="img"><title>BF548 — Display, Touch and Audio Paths</title>
+<defs><marker id="a" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#415c76"/></marker></defs><rect width="1160" height="420" fill="white"/><g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" fill="#152f4c">
+<text x="580" y="34" font-size="25" font-weight="bold">BF548 — Display, Touch and Audio Paths</text>
+<rect x="23" y="61" width="244" height="68" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="145" y="90" font-size="18" font-weight="bold">DDR frame buffer</text>
+<text x="145" y="113" font-size="16" font-weight="normal">RGB pixels</text>
+<path d="M267 95h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="313" y="61" width="244" height="68" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="435" y="90" font-size="18" font-weight="bold">DMA</text>
+<text x="435" y="113" font-size="16" font-weight="normal">Frame reads</text>
+<path d="M557 95h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="603" y="61" width="244" height="68" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="725" y="90" font-size="18" font-weight="bold">EPPI0</text>
+<text x="725" y="113" font-size="16" font-weight="normal">Pixel data and sync</text>
+<path d="M847 95h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="893" y="61" width="244" height="68" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="1015" y="90" font-size="18" font-weight="bold">TFT LCD</text>
+<text x="1015" y="113" font-size="16" font-weight="normal">480 × 272</text>
+<rect x="23" y="151" width="244" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="145" y="180" font-size="18" font-weight="bold">Resistive panel</text>
+<text x="145" y="203" font-size="16" font-weight="normal">Touch position</text>
+<path d="M267 185h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="313" y="151" width="244" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="435" y="180" font-size="18" font-weight="bold">AD7877</text>
+<text x="435" y="203" font-size="16" font-weight="normal">Coordinate sampling</text>
+<path d="M557 185h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="603" y="151" width="244" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="725" y="180" font-size="18" font-weight="bold">SPI0  ·  SEL2</text>
+<text x="725" y="203" font-size="16" font-weight="normal">Sample readback</text>
+<path d="M847 185h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="893" y="151" width="244" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="1015" y="180" font-size="18" font-weight="bold">Blackfin core</text>
+<text x="1015" y="203" font-size="16" font-weight="normal">User input processing</text>
+<rect x="23" y="241" width="244" height="68" rx="6" fill="#f2f6fb" stroke="#8297af" stroke-width="1.6"/>
+<text x="145" y="270" font-size="18" font-weight="bold">J8  ·  Audio input</text>
+<text x="145" y="293" font-size="16" font-weight="normal">Mic or line</text>
+<path d="M267 275h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="313" y="241" width="244" height="68" rx="6" fill="#f2f6fb" stroke="#8297af" stroke-width="1.6"/>
+<text x="435" y="270" font-size="18" font-weight="bold">AD1980 ADC</text>
+<text x="435" y="293" font-size="16" font-weight="normal">AC’97 audio</text>
+<path d="M557 275h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="603" y="241" width="244" height="68" rx="6" fill="#f2f6fb" stroke="#8297af" stroke-width="1.6"/>
+<text x="725" y="270" font-size="18" font-weight="bold">SPORT0 RX</text>
+<text x="725" y="293" font-size="16" font-weight="normal">DMA capture</text>
+<path d="M847 275h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="893" y="241" width="244" height="68" rx="6" fill="#f2f6fb" stroke="#8297af" stroke-width="1.6"/>
+<text x="1015" y="270" font-size="18" font-weight="bold">Audio buffer</text>
+<text x="1015" y="293" font-size="16" font-weight="normal">DSP processing</text>
+<rect x="23" y="331" width="244" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="145" y="360" font-size="18" font-weight="bold">Audio buffer</text>
+<text x="145" y="383" font-size="16" font-weight="normal">Processed samples</text>
+<path d="M267 365h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="313" y="331" width="244" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="435" y="360" font-size="18" font-weight="bold">SPORT0 TX</text>
+<text x="435" y="383" font-size="16" font-weight="normal">DMA playback</text>
+<path d="M557 365h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="603" y="331" width="244" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="725" y="360" font-size="18" font-weight="bold">AD1980 DAC</text>
+<text x="725" y="383" font-size="16" font-weight="normal">AC’97 audio</text>
+<path d="M847 365h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="893" y="331" width="244" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="1015" y="360" font-size="18" font-weight="bold">J9 / J10</text>
+<text x="1015" y="383" font-size="16" font-weight="normal">Analog outputs</text>
+</g></svg>

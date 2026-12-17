@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="705" viewBox="0 0 1160 705" role="img"><title>ADSP-BF548 EZ-KIT Lite — Board-Level Architecture</title>
+<defs><marker id="a" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#415c76"/></marker></defs><rect width="1160" height="705" fill="white"/><g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" fill="#152f4c">
+<text x="580" y="34" font-size="25" font-weight="bold">ADSP-BF548 EZ-KIT Lite — Board-Level Architecture</text>
+<rect x="390" y="58" width="380" height="622" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="580" y="96" font-size="23" font-weight="bold">Blackfin ADSP-BF548</text>
+<rect x="406" y="117" width="348" height="68" rx="6" fill="white" stroke="#7295be" stroke-width="1.6"/>
+<text x="580" y="146" font-size="18" font-weight="bold">DSP core</text>
+<text x="580" y="169" font-size="16" font-weight="normal">Blackfin instruction execution</text>
+<path d="M580 185v28" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="406" y="213" width="348" height="68" rx="6" fill="white" stroke="#7295be" stroke-width="1.6"/>
+<text x="580" y="242" font-size="18" font-weight="bold">On-chip memory</text>
+<text x="580" y="265" font-size="16" font-weight="normal">L1 and L2 SRAM</text>
+<path d="M580 281v28" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="406" y="309" width="348" height="68" rx="6" fill="white" stroke="#7295be" stroke-width="1.6"/>
+<text x="580" y="338" font-size="18" font-weight="bold">System interconnect</text>
+<text x="580" y="361" font-size="16" font-weight="normal">DMA and peripheral buses</text>
+<rect x="406" y="405" width="348" height="68" rx="6" fill="white" stroke="#7295be" stroke-width="1.6"/>
+<text x="580" y="434" font-size="18" font-weight="bold">Memory and storage</text>
+<text x="580" y="457" font-size="16" font-weight="normal">DDR controller · EBIU · NFC · ATAPI</text>
+<rect x="406" y="501" width="348" height="68" rx="6" fill="white" stroke="#7295be" stroke-width="1.6"/>
+<text x="580" y="530" font-size="18" font-weight="bold">Multimedia</text>
+<text x="580" y="553" font-size="16" font-weight="normal">EPPI · SPORT · SPI</text>
+<rect x="406" y="597" width="348" height="68" rx="6" fill="white" stroke="#7295be" stroke-width="1.6"/>
+<text x="580" y="626" font-size="18" font-weight="bold">Communication and control</text>
+<text x="580" y="649" font-size="16" font-weight="normal">CAN · UART · USB OTG · SD</text>
+<rect x="20" y="64" width="260" height="68" rx="6" fill="#f2f6fb" stroke="#8297af" stroke-width="1.6"/>
+<text x="150" y="93" font-size="18" font-weight="bold">DDR SDRAM  ·  64 MiB</text>
+<text x="150" y="116" font-size="16" font-weight="normal">U1  ·  MT46V32M16</text>
+<text x="335" y="89" font-size="14" font-weight="bold">DDRCS0</text>
+<path d="M280 98h110" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="20" y="154" width="260" height="68" rx="6" fill="#f2f6fb" stroke="#8297af" stroke-width="1.6"/>
+<text x="150" y="183" font-size="18" font-weight="bold">Burst flash  ·  16 MiB</text>
+<text x="150" y="206" font-size="16" font-weight="normal">U5  ·  PC28F128P33</text>
+<text x="335" y="179" font-size="14" font-weight="bold">AMS0</text>
+<path d="M280 188h110" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="20" y="244" width="260" height="68" rx="6" fill="#f2f6fb" stroke="#8297af" stroke-width="1.6"/>
+<text x="150" y="273" font-size="18" font-weight="bold">NAND  ·  2 Gbit</text>
+<text x="150" y="296" font-size="16" font-weight="normal">U3  ·  NAND02</text>
+<text x="335" y="269" font-size="14" font-weight="bold">NFC</text>
+<path d="M280 278h110" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="20" y="334" width="260" height="68" rx="6" fill="#f2f6fb" stroke="#8297af" stroke-width="1.6"/>
+<text x="150" y="363" font-size="18" font-weight="bold">Serial flash  ·  16 Mbit</text>
+<text x="150" y="386" font-size="16" font-weight="normal">U6  ·  M25P16</text>
+<text x="335" y="359" font-size="14" font-weight="bold">SPI0 SEL1</text>
+<path d="M280 368h110" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="20" y="424" width="260" height="68" rx="6" fill="#f2f6fb" stroke="#8297af" stroke-width="1.6"/>
+<text x="150" y="453" font-size="18" font-weight="bold">Hard drive  ·  J14</text>
+<text x="150" y="476" font-size="16" font-weight="normal">2.5-inch parallel ATA</text>
+<text x="335" y="449" font-size="14" font-weight="bold">ATAPI</text>
+<path d="M280 458h110" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="20" y="514" width="260" height="68" rx="6" fill="#f2f6fb" stroke="#8297af" stroke-width="1.6"/>
+<text x="150" y="543" font-size="18" font-weight="bold">SD card  ·  J5</text>
+<text x="150" y="566" font-size="16" font-weight="normal">4-bit data bus</text>
+<text x="335" y="539" font-size="14" font-weight="bold">SD</text>
+<path d="M280 548h110" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="20" y="604" width="260" height="68" rx="6" fill="#f2f6fb" stroke="#8297af" stroke-width="1.6"/>
+<text x="150" y="633" font-size="18" font-weight="bold">Clock and boot</text>
+<text x="150" y="656" font-size="16" font-weight="normal">25 MHz  ·  SW1 boot select</text>
+<text x="335" y="629" font-size="14" font-weight="bold">CLK / BMODE</text>
+<path d="M280 638h110" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="880" y="64" width="260" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="1010" y="93" font-size="18" font-weight="bold">TFT LCD  ·  480 × 272</text>
+<text x="1010" y="116" font-size="16" font-weight="normal">Sharp LQ043T1DG01</text>
+<text x="825" y="89" font-size="14" font-weight="bold">EPPI0</text>
+<path d="M770 98h110" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="880" y="154" width="260" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="1010" y="183" font-size="18" font-weight="bold">Touch controller</text>
+<text x="1010" y="206" font-size="16" font-weight="normal">U9  ·  AD7877</text>
+<text x="825" y="179" font-size="14" font-weight="bold">SPI0 SEL2</text>
+<path d="M770 188h110" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="880" y="244" width="260" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="1010" y="273" font-size="18" font-weight="bold">Audio  ·  J8–J10</text>
+<text x="1010" y="296" font-size="16" font-weight="normal">U11  ·  AD1980 AC’97</text>
+<text x="825" y="269" font-size="14" font-weight="bold">SPORT0</text>
+<path d="M770 278h110" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="880" y="334" width="260" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="1010" y="363" font-size="18" font-weight="bold">Ethernet  ·  J4</text>
+<text x="1010" y="386" font-size="16" font-weight="normal">U14  ·  LAN9218 MAC + PHY</text>
+<text x="825" y="359" font-size="14" font-weight="bold">AMS1</text>
+<path d="M770 368h110" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="880" y="424" width="260" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="1010" y="453" font-size="18" font-weight="bold">CAN  ·  J11 / J12</text>
+<text x="1010" y="476" font-size="16" font-weight="normal">U21 / U33  ·  TJA1041</text>
+<text x="825" y="449" font-size="14" font-weight="bold">CAN0 / 1</text>
+<path d="M770 458h110" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="880" y="514" width="260" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="1010" y="543" font-size="18" font-weight="bold">RS-232  ·  J6</text>
+<text x="1010" y="566" font-size="16" font-weight="normal">U32  ·  ADM3202</text>
+<text x="825" y="539" font-size="14" font-weight="bold">UART1</text>
+<path d="M770 548h110" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="880" y="604" width="260" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="1010" y="633" font-size="18" font-weight="bold">USB host / device  ·  P4</text>
+<text x="1010" y="656" font-size="16" font-weight="normal">Mini-AB connector</text>
+<text x="825" y="629" font-size="14" font-weight="bold">USB OTG</text>
+<path d="M770 638h110" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+</g></svg>

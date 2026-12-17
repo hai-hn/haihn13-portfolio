@@ -19,7 +19,7 @@ Selected engineering case studies and educational labs covering RTL design, FPGA
 
 - [Projects](projects/)
 - [Technical notes](technical-notes/) — [Processor and SoC architecture](technical-notes/01-processor-and-soc-architecture/)
-- [Development boards](development-boards/) — [MicroZed 7010 · 1 GB DDR3](development-boards/microzed/) · [Blackfin BF533 EZ-KIT Lite](development-boards/adsp-bf533-ezkit/)
+- [Development boards](development-boards/) — [MicroZed 7010 · 1 GB DDR3](development-boards/microzed/) · [Blackfin BF533 EZ-KIT Lite](development-boards/adsp-bf533-ezkit/) · [Blackfin BF548 EZ-KIT Lite](development-boards/adsp-bf548-ezkit/)
 - [PCB design](pcb-design/)
 - [IoT modules](iot-modules/)
 - [Labs](labs/)

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="330" viewBox="0 0 1160 330" role="img"><title>BF548 — Power, Clocks and Boot Selection</title>
+<defs><marker id="a" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#415c76"/></marker></defs><rect width="1160" height="330" fill="white"/><g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" fill="#152f4c">
+<text x="580" y="34" font-size="25" font-weight="bold">BF548 — Power, Clocks and Boot Selection</text>
+<rect x="23" y="61" width="244" height="68" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="145" y="90" font-size="18" font-weight="bold">J7  ·  DC input</text>
+<text x="145" y="113" font-size="16" font-weight="normal">7.5 V supply</text>
+<path d="M267 95h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="313" y="61" width="244" height="68" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="435" y="90" font-size="18" font-weight="bold">Board regulators</text>
+<text x="435" y="113" font-size="16" font-weight="normal">Power conversion</text>
+<path d="M557 95h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="603" y="61" width="244" height="68" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="725" y="90" font-size="18" font-weight="bold">JP4 / JP5 / JP6</text>
+<text x="725" y="113" font-size="16" font-weight="normal">Measurement points</text>
+<path d="M847 95h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="893" y="61" width="244" height="68" rx="6" fill="#e8f1ff" stroke="#36699c" stroke-width="1.6"/>
+<text x="1015" y="90" font-size="18" font-weight="bold">Processor rails</text>
+<text x="1015" y="113" font-size="16" font-weight="normal">Core, I/O and DDR</text>
+<rect x="23" y="151" width="244" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="145" y="180" font-size="18" font-weight="bold">25 MHz reference</text>
+<text x="145" y="203" font-size="16" font-weight="normal">CLKIN</text>
+<path d="M267 185h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="313" y="151" width="244" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="435" y="180" font-size="18" font-weight="bold">PLL</text>
+<text x="435" y="203" font-size="16" font-weight="normal">Clock multiplication</text>
+<path d="M557 185h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="603" y="151" width="244" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="725" y="180" font-size="18" font-weight="bold">Clock dividers</text>
+<text x="725" y="203" font-size="16" font-weight="normal">Programmable ratios</text>
+<path d="M847 185h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="893" y="151" width="244" height="68" rx="6" fill="#ebf9f6" stroke="#39867d" stroke-width="1.6"/>
+<text x="1015" y="180" font-size="18" font-weight="bold">CCLK / SCLK</text>
+<text x="1015" y="203" font-size="16" font-weight="normal">Core and system</text>
+<rect x="23" y="241" width="244" height="68" rx="6" fill="#f2f6fb" stroke="#8297af" stroke-width="1.6"/>
+<text x="145" y="270" font-size="18" font-weight="bold">SW1  ·  Position 1</text>
+<text x="145" y="293" font-size="16" font-weight="normal">Default boot mode</text>
+<path d="M267 275h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="313" y="241" width="244" height="68" rx="6" fill="#f2f6fb" stroke="#8297af" stroke-width="1.6"/>
+<text x="435" y="270" font-size="18" font-weight="bold">Reset</text>
+<text x="435" y="293" font-size="16" font-weight="normal">Sample boot straps</text>
+<path d="M557 275h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="603" y="241" width="244" height="68" rx="6" fill="#f2f6fb" stroke="#8297af" stroke-width="1.6"/>
+<text x="725" y="270" font-size="18" font-weight="bold">Boot ROM</text>
+<text x="725" y="293" font-size="16" font-weight="normal">Read 16-bit burst flash</text>
+<path d="M847 275h46" fill="none" stroke="#415c76" stroke-width="2" marker-end="url(#a)" />
+<rect x="893" y="241" width="244" height="68" rx="6" fill="#f2f6fb" stroke="#8297af" stroke-width="1.6"/>
+<text x="1015" y="270" font-size="18" font-weight="bold">Application</text>
+<text x="1015" y="293" font-size="16" font-weight="normal">Transfer control</text>
+</g></svg>
