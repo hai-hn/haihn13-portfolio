@@ -76,6 +76,12 @@ The separate **2.048 MHz oscillator Y2** on sheet 3 supplies the PCM clock netwo
 
 The FX08 reference board has eight module headers. My board uses four dual-channel Si32260 modules. To trace the FX08 connections, follow the BF533 on page 2 and the CPLD on page 3 to the module headers on page 5 and the telephone jacks on page 6.
 
+[![FX08 with eight single-channel FXS modules, BF533 SPORT connections, CPLD slot selection and memory map](images/fx08-astfin2.svg)](images/fx08-astfin2.svg)
+
+[Full-size diagram (SVG)](images/fx08-astfin2.svg) · [High-resolution PNG](images/fx08-astfin2.png)
+
+The diagram shows how the Astfin2 0.4.0 driver selects each FX08 module through the CPLD over SPORT1 while SPORT0 carries PCM audio. The schematic specifies 256 MiB of NAND, while the kernel configuration declares 512 MiB. Check the installed device before using the partition offsets.
+
 ## Four-layer layout considerations
 
 The SDRAM and Ethernet buses share routing space with the voice interfaces. A layout review should check reference-plane continuity under the clocks, the length of branches to the Ethernet controllers and the return path at signal-layer transitions. These are review criteria for a reconstruction.
