@@ -2,9 +2,13 @@
 
 [PCB Design](../) · [System project](../../projects/08-blackfin-ip-pbx/) · [BF533 EZ-KIT Lite reference](../../development-boards/adsp-bf533-ezkit/)
 
-<p align="center"><img src="images/pcb-illustration.webp" width="680" alt="Archived 3D PCB rendering with module headers and status LEDs"></p>
+## Earlier PCB revision
 
-<p align="center"><em>Illustrative PCB rendering from my design archive. The board revision and its correspondence to the Blackfin design below are unconfirmed.</em></p>
+| 2D routing layout | 3D board view |
+|:---:|:---:|
+| [![PCB layout showing routing and component placement](images/pcb-layout-early.webp)](images/pcb-layout-early.webp) | [![3D rendering showing module headers and status LEDs](images/pcb-illustration.webp)](images/pcb-illustration.webp) |
+
+*These views document an earlier stage of the design. Component placement and routing may differ from the final board.*
 
 ## Design background
 
@@ -16,7 +20,7 @@ I designed the **four-layer Blackfin mainboard** in **Cadence OrCAD / Allegro** 
 
 Blue traces show the shared PCM/TDM voice path. Green traces show the reconstructed SPORT1 control path through the CPLD. The diagram numbers the two ports on each module consecutively for clarity.
 
-The original layout files are no longer available. The diagrams reconstruct the hardware interfaces without assigning copper layers, trace geometry or a final bill of materials.
+The final PCB layout files are unavailable. The diagrams reconstruct the hardware interfaces without assigning copper layers, trace geometry or a final bill of materials.
 
 ## CPLD functions on the eight-port board
 
