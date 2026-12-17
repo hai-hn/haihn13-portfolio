@@ -33,6 +33,14 @@ The kit pairs a K26 system-on-module (SOM) with a vision carrier card. The SOM c
 
 ## Board-level architecture
 
+### KV260 starter kit block diagram
+
+[![KV260 carrier card and K26 SOM showing power, video splitter, Ethernet PHY, USB hub, camera interfaces and Pmod](images/kv260-starter-kit-block-diagram.webp)](images/kv260-starter-kit-block-diagram.webp)
+
+*Source — AMD, [Kria KV260 Vision AI Starter Kit Data Sheet (DS986), Figure 1](https://docs.amd.com/r/en-US/ds986-kv260-starter-kit/Product-Details).*
+
+### K26 SOM and Smart Camera interfaces
+
 ![K26 SOM, carrier interfaces and Smart Camera accelerator](kv260-architecture.svg)
 
 The diagram shows the carrier connections at the SOM boundary. The DPU and video blocks represent a Smart Camera configuration loaded into the PL. Camera routing depends on the selected connector. For example, a capture failure on J7 calls for checking the AP1302 configuration. J8 and J9 bypass that device.
