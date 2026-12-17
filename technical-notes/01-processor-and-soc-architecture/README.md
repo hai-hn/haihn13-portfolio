@@ -11,7 +11,7 @@ Processor platforms encountered in engineering, academic research and teaching. 
 | Analog Devices | [Blackfin ADSP-BF533](analog-devices/blackfin-bf533/) | Blackfin embedded IP PBX — uClinux port/build and Asterisk integration. BF533 is the processor reference; exact fitted device and board revision are pending verification. |
 | HiSilicon | [HiSilicon Hi3520D](hisilicon/hi3520d/) | Prior video/camera system engineering experience; board revision, exact silicon suffix and personal implementation scope need confirmation. |
 | HiSilicon | [HiSilicon Hi3519E](hisilicon/hi3519e/) | Prior camera system engineering and redesign experience; exact silicon suffix and personal implementation scope need confirmation. |
-| STMicroelectronics | [STM32](stmicroelectronics/stm32/) | Embedded systems teaching and hands-on training. Specific MCU variants and lab artifacts are pending publication. |
+| STMicroelectronics | [STM32](stmicroelectronics/stm32/) | Embedded systems teaching and hands-on training. STM32H7 study reference — NUCLEO-H743ZI2. |
 | Texas Instruments | [TI AM335x Sitara](texas-instruments/am335x/) | BeagleBone Black with the TI AM3358 Sitara processor. |
 
 ## Publication scope
