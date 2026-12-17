@@ -65,3 +65,20 @@ These are IC pin numbers from the [Skyworks Si32260/61 datasheet](https://www.sk
 | SDI | 30 | 33 |
 
 One Si32260 has a single CSB input for both channels. Verify which header select reaches CSB before assigning a module address. The two select nets on a header do not identify the two PCM channels.
+
+## Si32261 module — separate schematic reference
+
+The archived Si32261 drawing shows two FXS line interfaces, each with its own TIP/RING pair and DC/DC circuit. The pin numbers printed beside the device match the 60-pin column above. This drawing alone does not establish which module revision was fitted to either PBX.
+
+| 2 × 10 header | Signal | Si32261 pin |
+|---|---|---|
+| 1 / 7 | PCLK / FSYNC | 17 / 15 |
+| 3 / 5 | DRX / DTX | 19 / 18 |
+| 2 / 4 | RESET / INT | 13 / 14 |
+| 8 | SCLK | 31 |
+| 10 / 12 | SDI / SDO | 33 / 32 |
+| 6 and 14 | Both appear labeled CS | CSB is pin 30 |
+
+**Chip-select compatibility.** The IP08 v1.1 reference routes separate selects to pins 6 and 14 with the links shown above. The module image appears to use the same CS label twice. Check the original netlist or measure continuity between pins 6 and 14 on the disconnected module. If they share a net, verify that the carrier cannot drive them to opposite levels before connecting the module.
+
+The module drawing names PCLK and FSYNC without specifying their frequency. The 2.048 MHz clock above comes from the IP08 reference schematic.
