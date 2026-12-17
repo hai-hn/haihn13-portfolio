@@ -2,11 +2,19 @@
 
 ## Overview
 
+<a href="images/bf533-kit.jpg"><img src="images/bf533-kit.jpg" align="left" width="350" hspace="16" alt="ADSP-BF533 EZ-KIT Lite with startup switches marked by Analog Devices"></a>
+
 The BF533 EZ-KIT Lite combines a Blackfin fixed-point processor, external SDRAM, a multichannel audio codec and analog video interfaces. Two separate paths connect the audio codec to the processor. SPORT0 carries the samples while SPI configures the codec. For video, the decoder and encoder share one parallel port.
+
+<br clear="all">
+
+[Kit photo](images/bf533-kit.jpg) · [Connector photo](images/bf533-connectors.jpg) · [Schematic PDF](hardware/bf533-schematics.pdf) · [Architecture PDF](hardware/bf533-system-architecture.pdf)
+
+**Revision guide.** The photographs and original drawings below come from the Analog Devices manual Rev. 1.3 (32 MiB SDRAM). The redrawn diagrams and interface tables use manual Rev. 3.1 (64 MiB SDRAM). Check the PCB revision before using the connector labels.
 
 [Analog Devices board photo and product page](https://www.analog.com/en/resources/evaluation-hardware-and-software/evaluation-boards-kits/bf533-ezlite.html) · [Connector layout, Figure 2-4](https://www.analog.com/media/en/dsp-documentation/evaluation-kit-manuals/288418312ADSP_BF533_EZ_KIT_Lite_Manual_Rev._3.1.pdf#page=57) · [Board schematics](https://www.analog.com/media/en/dsp-documentation/evaluation-kit-manuals/288418312ADSP_BF533_EZ_KIT_Lite_Manual_Rev._3.1.pdf#page=72)
 
-## Board-level architecture
+## Board-level architecture (64 MiB reference)
 
 [![Blackfin BF533 processor, memory buses, audio codec, video interfaces and debug ports](images/bf533-architecture.svg)](images/bf533-architecture.svg)
 
@@ -69,6 +77,36 @@ The two PSD4256G6V devices also provide memory-mapped I/O. For example, writing 
 ### Development and debug
 
 The original Analog Devices environment uses VisualDSP++ with the onboard USB debugger or an external JTAG emulator. For standalone boot, check SDRAM initialization independently of the debugger. VisualDSP++ can initialize the SDRAM registers automatically and mask missing startup code.
+
+## Original board photos and drawings (32 MiB reference)
+
+Source — Analog Devices, [ADSP-BF533 EZ-KIT Lite Evaluation System Manual, Rev. 1.3, April 2004](https://www.analog.com/media/en/dsp-documentation/legacy-evaluation-kit-manuals/402257434adsp_bf533_ez_kit_lite_manual_rev._1_3.pdf). The overview photo is from PDF page 28.
+
+### Connector locations
+
+[![Analog Devices BF533 EZ-KIT Lite connector locations, PDF page 76](images/bf533-connectors.jpg)](images/bf533-connectors.jpg)
+
+The Rev. 1.3 photo labels P3 as SPORT0 and the JTAG header as P4. Rev. 3.1 identifies P3 as SPORT1 and the JTAG header as ZP4.
+
+### System architecture
+
+[![Analog Devices Figure 3-1, BF533 with 32 MiB SDRAM](images/bf533-adi-architecture.png)](hardware/bf533-system-architecture.pdf)
+
+[Open Figure 3-1 in the original PDF page](hardware/bf533-system-architecture.pdf)
+
+### Board schematics
+
+[Open the 12-page schematic PDF](hardware/bf533-schematics.pdf) · Board A0167-2001, drawing revision 1.6, manual PDF pages 91–102.
+
+[![DSP schematic preview, page 2](images/bf533-dsp-schematic.png)](hardware/bf533-schematics.pdf)
+
+| PDF pages | Circuits |
+|---|---|
+| 1–3 | Title, DSP and memory |
+| 4–6 | Codec, audio output and audio input |
+| 7–8 | Video output and input |
+| 9–10 | I/O, reset, UART and expansion connectors |
+| 11–12 | Power and bypass capacitors |
 
 ## Components and datasheets
 
