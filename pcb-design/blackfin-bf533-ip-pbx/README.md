@@ -4,7 +4,13 @@
 
 ## Design background
 
-I designed a **four-layer PCB** for an embedded Blackfin IP PBX using the IP08 schematic as a reference. The original layout files are no longer available. The diagrams reconstruct the hardware interfaces without assigning copper layers, trace geometry or a final bill of materials.
+I designed the **four-layer Blackfin mainboard** in **Cadence OrCAD / Allegro** using the IP08 schematic as a reference. The board has **eight analog ports** served by FXO and FXS modules that plug into the mainboard.
+
+![Eight-port mainboard with plug-in FXS and FXO modules](images/modular-ports.svg)
+
+An FXS module connects to an analog telephone. An FXO module connects to an external analog line. The diagram shows the two module types. The original split between them is undocumented.
+
+The original layout files are no longer available. The diagrams reconstruct the hardware interfaces without assigning copper layers, trace geometry or a final bill of materials.
 
 ## IP08 reference architecture
 
@@ -25,13 +31,13 @@ The IP08 processor sheet labels U1 as BF532 and also lists a BF533 ordering code
 
 The SDRAM and Ethernet buses share routing space with the voice interfaces. A layout review should check reference-plane continuity under the clocks, the length of branches to the Ethernet controllers and the return path at signal-layer transitions. These are review criteria for a reconstruction.
 
-## Project voice interface
+## FXS voice interface
 
 The Blackfin processor exchanges voice samples with the Si32260 ProSLIC over a synchronous serial port (SPORT). A separate SPI connection lets the processor configure the line interface and read its status while voice samples continue to flow.
 
 ![Blackfin voice and control paths to an analog telephone](images/voice-interface.svg)
 
-This second diagram describes the Si32260 project interface. The IP08 schematics establish the module connections but do not identify the exact SLIC population on my PCB.
+This diagram covers the FXS path only. The IP08 schematics establish the module connections but do not identify the exact SLIC population on my PCB.
 
 ## Interface review
 

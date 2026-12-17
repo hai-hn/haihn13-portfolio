@@ -12,7 +12,13 @@ This embedded IP PBX project integrates an Analog Devices **Blackfin processor**
 
 The key integration problem is moving real-time voice samples between an analog line interface and software call-processing functions while maintaining control of the SLIC hardware.
 
-## System architecture (conceptual)
+## Modular hardware
+
+I designed the four-layer mainboard in Cadence OrCAD / Allegro. Plug-in FXO and FXS modules provide eight analog ports in total.
+
+![Blackfin mainboard and plug-in line interfaces](../../pcb-design/blackfin-bf533-ip-pbx/images/modular-ports.svg)
+
+## FXS signal path (conceptual)
 
 ```text
                  SIP / RTP / VoIP network
@@ -50,7 +56,7 @@ See [System Architecture](docs/System_Architecture.md), [SPORT/TDM](docs/SPORT_T
 | Processor | Blackfin family | BF533 reference reviewed; actual board revision/part number pending confirmation |
 | Voice data | SPORT and PCM/TDM | Integration focus; exact routing/time slots pending |
 | Control | ProSLIC register configuration | Interface implementation details pending |
-| Analog line | Si32260 | Identified SLIC; number of devices/FXS ports pending |
+| Analog ports | Plug-in FXO and FXS modules | Eight ports total. The exact mix is undocumented. |
 | Networking | Ethernet to SIP/RTP network | Hardware/driver evidence pending |
 
 ## Key engineering challenges
@@ -67,7 +73,7 @@ Although this is a **Blackfin embedded system rather than an FPGA emulation plat
 ## Documentation status / evidence needed
 
 - [ ] Confirm final processor part number and match it to the assembled board revision.
-- [ ] Confirm number of Si32260 devices and total FXS ports.
+- [ ] Confirm the FXO/FXS split and the number of Si32260 devices.
 - [ ] Confirm exact SPORT instance, PCM/TDM time slots, slot width, frame-sync and clock configuration.
 - [ ] Confirm ProSLIC control wiring (SPI and/or required additional signaling).
 - [ ] Confirm DMA channels, descriptors/buffer scheme, DMA interrupt handling, and buffer sizes.
