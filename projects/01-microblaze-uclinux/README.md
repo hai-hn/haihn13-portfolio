@@ -8,6 +8,19 @@ The FPGA implements the processor and its peripheral controllers. The starter ki
 
 [Board architecture and specifications](../../development-boards/spartan3e/#board-level-architecture) · [Xilinx Starter Kit User Guide (UG230)](https://docs.amd.com/v/u/en-US/ug230)
 
+## MicroBlaze slides
+
+[MicroBlaze architecture and development flow (20 slides, PDF)](slides/MicroBlaze-Selected-Slides.pdf)
+
+Selected from *Xilinx Solutions for Embedded MCU developers* by Chan Hung Dam, Avnet. The Spartan-6, AXI and PetaLinux examples illustrate other configurations. My thesis used the Spartan-3E XC3S500E and uClinux.
+
+| Slides | Topic | Original pages |
+|---|---|---|
+| 1–7 | Processor architecture, memory and interconnect | 14–18, 22–23 |
+| 8–9 | Spartan-6 networking example | 27–28 |
+| 10–13 | ISE tools and MicroBlaze IoT examples | 35–38 |
+| 14–20 | Hardware and software development with EDK and XPS | 40, 45–50 |
+
 ## Reference documents
 
 These guides cover MicroBlaze development and debugging. Their example configurations are independent of the thesis hardware.
