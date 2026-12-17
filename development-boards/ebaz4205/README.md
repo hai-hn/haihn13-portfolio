@@ -6,7 +6,7 @@
 
 **AMD Xilinx Zynq-7000 SoC Development Platform**
 
-A repurposed Ebit mining-controller board used as an affordable platform for ARM/FPGA system development, embedded Linux and hardware/software integration.
+A repurposed Ebit mining-controller board used as an FPGA and SoC training platform for ARM/FPGA development, embedded Linux and hands-on hardware/software integration.
 
 Photo: [xjtuecho/EBAZ4205](https://github.com/xjtuecho/EBAZ4205).
 
@@ -72,11 +72,25 @@ The community schematic labels test points TP1 (3V3), TP2 (VDD_1V5), TP3 (1V8), 
 - Vitis: bare-metal software and board bring-up.
 - Embedded Linux: FSBL, U-Boot, kernel, device tree and root filesystem; Buildroot or PetaLinux.
 
-## Related project
+## Extension boards
 
-- **AI-enabled IP PBX prototype (planned):** Zynq-7010 embedded Linux platform for Asterisk and a remote voice AI gateway.
+The DATA1, DATA2 and DATA3 connectors provide access to board expansion signals for external modules and training peripherals. Extension board details, component part numbers and pin assignments will be documented for the actual hardware used in the labs.
 
-Detailed implementation and completed project experience are documented separately when available.
+## Teaching & hands-on labs
+
+The EBAZ4205 is used as a platform for FPGA and SoC teaching. The following are suitable lab topics for this platform:
+
+| Lab topic | Technical focus |
+|---|---|
+| RTL design | Verilog, FSM, counters and PWM |
+| PS–PL integration | ARM Cortex-A9, AXI and GPIO |
+| AXI peripheral design | AXI4-Lite and custom IP |
+| Serial interfaces | UART, SPI and I²C |
+| Embedded Linux | Bootloader, kernel and device tree |
+| Functional verification | SystemVerilog testbench and CDC |
+| FPGA debugging | Vivado ILA and timing analysis |
+
+Individual lab implementations and teaching materials will be documented separately in the examples directory.
 
 ## Board references
 
