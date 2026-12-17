@@ -14,11 +14,11 @@ The key integration problem is moving real-time voice samples between an analog 
 
 ## Modular hardware
 
-I designed the four-layer mainboard in Cadence OrCAD / Allegro. Plug-in FXO and FXS modules provide eight analog ports in total.
+I designed the four-layer mainboard in Cadence OrCAD / Allegro. Four plug-in modules each carry one Si32260 dual ProSLIC, providing eight FXS ports in total.
 
 ![Blackfin mainboard and plug-in line interfaces](../../pcb-design/blackfin-bf533-ip-pbx/images/modular-ports.svg)
 
-The [CPLD](../../pcb-design/blackfin-bf533-ip-pbx/#cpld-functions-on-the-eight-port-board) decodes peripheral addresses on the Blackfin bus and multiplexes access to eight plug-in FXO/FXS modules.
+The [CPLD](../../pcb-design/blackfin-bf533-ip-pbx/#cpld-functions-on-the-eight-port-board) decodes peripheral addresses on the Blackfin bus and multiplexes access to four dual-channel Si32260 modules.
 
 ## FXS signal path (conceptual)
 
@@ -33,9 +33,9 @@ The [CPLD](../../pcb-design/blackfin-bf533-ip-pbx/#cpld-functions-on-the-eight-p
                    |       |       |
              PCM/TDM   SLIC control
                    \       /
-                  Si32260 ProSLIC
+                4 × Si32260 ProSLIC
                          |
-                  Analog FXS lines
+                   8 FXS lines
 ```
 
 * Ethernet controller/connection and driver implementation details must be confirmed from the original board. This block is shown as a system-level requirement, not as a verified wiring diagram.
@@ -58,7 +58,7 @@ See [System Architecture](docs/System_Architecture.md), [SPORT/TDM](docs/SPORT_T
 | Processor | Blackfin family | BF533 reference reviewed; actual board revision/part number pending confirmation |
 | Voice data | SPORT and PCM/TDM | Integration focus; exact routing/time slots pending |
 | Control | ProSLIC register configuration | Interface implementation details pending |
-| Analog ports | Plug-in FXO and FXS modules | Eight ports total. The exact mix is undocumented. |
+| Analog ports | Four Si32260 modules | Two FXS ports per module, eight in total. |
 | Networking | Ethernet to SIP/RTP network | Hardware/driver evidence pending |
 
 ## Key engineering challenges
@@ -75,7 +75,7 @@ Although this is a **Blackfin embedded system rather than an FPGA emulation plat
 ## Documentation status / evidence needed
 
 - [ ] Confirm final processor part number and match it to the assembled board revision.
-- [ ] Confirm the FXO/FXS split and the number of Si32260 devices.
+- [x] Confirm the module configuration — four Si32260 devices, eight FXS ports.
 - [ ] Confirm exact SPORT instance, PCM/TDM time slots, slot width, frame-sync and clock configuration.
 - [ ] Confirm ProSLIC control wiring (SPI and/or required additional signaling).
 - [ ] Confirm DMA channels, descriptors/buffer scheme, DMA interrupt handling, and buffer sizes.

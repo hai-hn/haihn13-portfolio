@@ -4,26 +4,26 @@
 
 ## Design background
 
-I designed the **four-layer Blackfin mainboard** in **Cadence OrCAD / Allegro** using the IP08 schematic as a reference. The board has **eight analog ports** served by FXO and FXS modules that plug into the mainboard.
+I designed the **four-layer Blackfin mainboard** in **Cadence OrCAD / Allegro** using the IP08 schematic as a reference. The mainboard carries **four plug-in modules**. Each module has one Si32260 dual-channel ProSLIC, giving **eight FXS ports** in total.
 
-![Eight-port mainboard with plug-in FXS and FXO modules](images/modular-ports.svg)
+![Blackfin connected to four dual-channel Si32260 modules](images/modular-ports.svg)
 
-An FXS module connects to an analog telephone. An FXO module connects to an external analog line. The diagram shows the two module types. The original split between them is undocumented.
+Blue traces show the shared PCM/TDM voice path. Green traces show the SPI control path through the CPLD. The diagram numbers the two ports on each module consecutively for clarity.
 
 The original layout files are no longer available. The diagrams reconstruct the hardware interfaces without assigning copper layers, trace geometry or a final bill of materials.
 
 ## CPLD functions on the eight-port board
 
-![Address decoder and eight-way module multiplexer](images/cpld-functions.svg)
+![Address decoder and module selection](images/cpld-functions.svg)
 
 The CPLD handles two separate selection tasks.
 
 | Logic block | Function | Verification check |
 |---|---|---|
 | Address decoder | Decode Blackfin bus accesses and assert the select for the addressed peripheral. | Access each mapped peripheral in turn and check that unrelated selects remain inactive. |
-| Eight-way module multiplexer | Select one of eight plug-in FXO/FXS modules for access. | Step through all eight selections and verify that only the intended module responds. |
+| Module selector | Route control transactions to the selected Si32260 module. | Address each of the four devices and verify both FXS channels independently. |
 
-The [Si32260 dual ProSLIC](https://www.skyworksinc.com/-/media/skyworks/sl/documents/public/data-sheets/si32260-61.pdf) provides FXS functionality. The eight selections identify module positions. They do not specify the number of ProSLIC chips or the PCM time-slot assignments.
+The [Si32260 dual ProSLIC](https://www.skyworksinc.com/-/media/skyworks/sl/documents/public/data-sheets/si32260-61.pdf) provides FXS functionality. Each module serves two analog phones. Module selection and PCM time-slot assignment are separate operations.
 
 ## IP08 reference architecture
 
@@ -74,7 +74,7 @@ The Blackfin processor exchanges voice samples with the Si32260 ProSLIC over a s
 
 ![Blackfin voice and control paths to an analog telephone](images/voice-interface.svg)
 
-This diagram covers the FXS path only. The IP08 schematics establish the module connections but do not identify the exact SLIC population on my PCB.
+This detail shows one FXS channel. Each Si32260 provides two such channels.
 
 ## Interface review
 
