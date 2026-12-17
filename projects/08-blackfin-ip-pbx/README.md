@@ -12,6 +12,10 @@ The FX08 reference design shown below uses eight single-channel Si3210/Si3201 mo
 
 [Mainboard layout and 3D view](../../pcb-design/blackfin-bf533-ip-pbx/#earlier-pcb-revision) · [Dual FXS module](../../pcb-design/module-fxs-32260/) · [Hardware references](docs/Hardware_Reference_Review.md)
 
+## Firmware build
+
+I built the PBX firmware from **Astfin2 0.4.0**. The [build and driver walkthrough](software/) traces the FX08 board configuration, Zaptel driver, SPORT0 DMA buffers and Asterisk startup.
+
 ## How a call moves through the system
 
 ```mermaid

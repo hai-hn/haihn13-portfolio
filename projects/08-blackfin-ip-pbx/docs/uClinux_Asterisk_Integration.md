@@ -3,6 +3,8 @@
 ## Background
 The project involved building/porting **uClinux** for the Blackfin platform and integrating **Asterisk** for IP PBX operation. This page documents the architectural boundaries without assuming unverified source details.
 
+[Astfin2 0.4.0 build and driver walkthrough](../software/) documents the FX08 source tree and the Zaptel calls in the reference driver.
+
 ## Expected integration layers
 ```text
 Asterisk / SIP and RTP
@@ -26,7 +28,7 @@ Asterisk / SIP and RTP
 7. Diagnostics for calls that connect but have one-way or distorted audio.
 
 ## Evidence pending
-- uClinux and Asterisk versions.
+- Kernel and Asterisk versions deployed on the custom board.
 - Exact Asterisk integration mechanism and driver API.
 - Bootloader, toolchain, kernel configuration, patches and logs.
 - Ethernet interface/controller and driver.
