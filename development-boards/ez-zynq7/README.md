@@ -6,9 +6,7 @@
 
 **EZ-ZYNQ7 — EBAZ4205 Main Board + Expansion Daughter Board**
 
-EZ-ZYNQ7 is available in two versions, **Zynq-7010** and **Zynq-7020**. Both pair the main board with an expansion daughter board providing 18-pin I/O for IoT devices, HDMI and UART. The platform is used for FPGA and SoC teaching, ARM/FPGA development, embedded Linux and hands-on hardware/software integration.
-
-*AI-edited illustration of the assembled platform. For original markings, see the [EBAZ4205 board photo](https://raw.githubusercontent.com/xjtuecho/EBAZ4205/master/image/01-PCB-TL.jpg).*
+EZ-ZYNQ7 is available in two versions, **Zynq-7010** and **Zynq-7020**. Both pair the main board with an expansion daughter board providing 18-pin I/O for IoT devices, HDMI, UART, two push buttons and two LEDs. The platform is used for FPGA and SoC teaching, ARM/FPGA development, embedded Linux and hands-on hardware/software integration.
 
 <br clear="all">
 
@@ -91,6 +89,8 @@ The EZ-ZYNQ7 expansion daughter board provides a convenient platform for connect
 | 18-pin I/O expansion header | Connect external IoT modules and digital peripherals |
 | HDMI | Digital video output to an external display |
 | UART | Serial communication with a host or external module |
+| 2 push buttons | User inputs for the FPGA design |
+| 2 LEDs (D2 and D3) | Visual indicators for FPGA output signals |
 
 The diagram shows the functional interfaces of the training setup. Connector pin assignments, I/O voltage levels, HDMI circuitry and UART electrical interface depend on the actual daughter board design and are not specified here.
 
