@@ -66,9 +66,34 @@ The regulator family is referenced in UG069 Appendix F; actual buck ordering cod
 | Supply monitor | Rail supervision | [UG069, Chapter 2 and Appendix F](https://digilent.com/reference/_media/reference/programmable-logic/virtex-ii-pro/xupv2p_user_guide.pdf) |
 | Clock, USB–JTAG, serial and GPIO | Board interfaces | [UG069, Chapters 1–2](https://digilent.com/reference/_media/reference/programmable-logic/virtex-ii-pro/xupv2p_user_guide.pdf) |
 
+## Video capture expansion — Digilent VDEC1
+
+I used the VDEC1 daughter board with the XUPV2P platform for FPGA-based video capture projects.
+
+![VDEC1 and XUPV2P video capture interface](vdec1-video-capture.svg)
+
+| Component / interface | Specification |
+|---|---|
+| Video decoder | Analog Devices ADV7183B |
+| Analog inputs | Composite (CVBS), S-Video, component (YPbPr) |
+| Video standards | NTSC, PAL, SECAM |
+| Analog front end | Three 10-bit ADCs at 54 MHz |
+| Digital video | 8-bit or 16-bit parallel YCbCr 4:2:2 |
+| Timing signals | HS, VS, FIELD, LLC1 / LLC2 |
+| Control | I²C-compatible register interface |
+| Expansion | 100-pin Hirose FX2 |
+| Clock and power | On-board 27 MHz reference, filtered supplies and 75-ohm input termination |
+
+**Integration considerations:** configure decoder registers, map the FX2 pinout and I/O directions, capture video using the decoder-provided clock, and handle synchronization and any clock-domain crossings to downstream logic. The diagram shows the available hardware interfaces, not a reconstructed project RTL design.
+
+**References**
+
+- [Digilent VDEC1 reference manual (including board photograph and connector pinout)](https://digilent.com/reference/_media/vdec1/vdec1_rm.pdf)
+- [Analog Devices ADV7183B datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/adv7183b.pdf)
+
 ## Project experience
 
-Board available in my hardware portfolio. Specific projects, processor configuration and personal implementation details are not yet documented.
+- FPGA-based video capture using XUPV2P and the VDEC1 daughter board.
 
 ## Development environment
 
