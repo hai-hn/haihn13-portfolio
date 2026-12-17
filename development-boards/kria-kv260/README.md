@@ -35,9 +35,25 @@ The kit pairs a K26 system-on-module (SOM) with a vision carrier card. The SOM c
 
 ### KV260 starter kit block diagram
 
-[![KV260 carrier card and K26 SOM showing power, video splitter, Ethernet PHY, USB hub, camera interfaces and Pmod](images/kv260-starter-kit-block-diagram.webp)](images/kv260-starter-kit-block-diagram.webp)
+[![KV260 carrier card and K26 SOM showing power, video splitter, Ethernet PHY, USB hub, camera interfaces and Pmod](images/kv260-starter-kit-block-diagram.svg)](images/kv260-starter-kit-block-diagram.svg)
 
-*Source — AMD, [Kria KV260 Vision AI Starter Kit Data Sheet (DS986), Figure 1](https://docs.amd.com/r/en-US/ds986-kv260-starter-kit/Product-Details).*
+Adapted from [AMD DS986, Figure 1](https://docs.amd.com/r/en-US/ds986-kv260-starter-kit/Product-Details) · [Original diagram](images/kv260-starter-kit-block-diagram.webp)
+
+### Component datasheets and references
+
+| Component | Function | Technical reference |
+|---|---|---|
+| AMD XCK26 | Zynq UltraScale+ MPSoC on the K26 SOM | [AMD DS987 – K26 SOM](https://docs.amd.com/r/en-US/ds987-k26-som/Functional-Overview-and-Block-Diagram) |
+| Micron MT25QU512A | 512 Mb QSPI NOR flash for boot firmware | [MT25QU512A datasheet](https://datasheet.lcsc.com/datasheet/pdf/ed5ed512a59ab63690c81d352ccdc1be.pdf?productCode=C2061934) |
+| Infineon SLM 9670 | SPI trusted platform module, TPM 2.0 | [Infineon product details](https://www.infineon.com/part/SLM-9670) |
+| onsemi AP1302 | Image processing on the IAS0 camera path (J7) | [AP1302 product overview](https://www.onsemi.com/parametrics/AP1302/create-overview-pdf) |
+| Kinetic Technologies STDP4320 | DisplayPort splitter serving HDMI and DisplayPort outputs | [STDP4320 datasheet brief](https://www.mouser.com/datasheet/2/936/STDP4320_03c-3105399.pdf) |
+| Texas Instruments DP83867 | Gigabit Ethernet PHY between the MPSoC and RJ45 | [DP83867IR family reference](https://www.ti.com/lit/ds/symlink/dp83867ir.pdf) |
+| Microchip USB5744 | Four-port USB 3.0 hub | [USB5744 datasheet](https://ww1.microchip.com/downloads/en/DeviceDoc/USB5744-Data-Sheet-DS00001855H.pdf) |
+| FTDI FT4232H | USB bridge for JTAG and UART (J4) | [FT4232H datasheet](https://ftdichip.com/wp-content/uploads/2024/09/DS_FT4232H.pdf) |
+| Skyworks Si5332 | Carrier clock generator (U17) | [Si5332 datasheet](https://www.skyworksinc.com/Application-Pages/-/media/SkyWorks/SL/documents/public/data-sheets/si5332-datasheet.pdf) |
+
+**Revision notes.** The part numbers refer to the [KV260 Rev B carrier overlay](https://github.com/Xilinx/linux-xlnx/blob/master/arch/arm64/boot/dts/xilinx/zynqmp-sck-kv-g-revB.dtso), [K26 Rev A device tree](https://github.com/Xilinx/linux-xlnx/blob/master/arch/arm64/boot/dts/xilinx/zynqmp-sm-k26-revA.dts) and [FTDI bring-up notes](https://github.com/tomverbeure/kv260_bringup). The K26 source identifies U144 as SLM9670 and uses the `infineon,slb9670` driver compatibility string. Check the physical board revision before selecting replacement parts.
 
 ### K26 SOM and Smart Camera interfaces
 

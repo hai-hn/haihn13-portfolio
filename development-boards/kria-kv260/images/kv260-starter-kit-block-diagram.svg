@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="672" viewBox="0 0 1200 672" role="img" aria-labelledby="title desc">
+<title id="title">KV260 Starter Kit Block Diagram</title><desc id="desc">K26 SOM with carrier power, camera inputs, boot, debug, display, Ethernet, USB and Pmod. J7 passes through the AP1302. J8 and J9 connect directly.</desc>
+<defs><marker id="m" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#445e79"/></marker></defs>
+<rect width="1200" height="672" fill="white"/><g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" fill="#152f4c"><text x="600" y="36" font-size="28" font-weight="bold" fill="#152f4c">KV260 Starter Kit Block Diagram</text>
+<text x="161" y="78" font-size="16" font-weight="bold" fill="#06675e">CARRIER  /  INPUTS &amp; DEBUG</text>
+<text x="1039" y="78" font-size="16" font-weight="bold" fill="#06675e">CARRIER  /  DISPLAY &amp; I/O</text>
+<rect x="406" y="62" width="388" height="582" rx="6" fill="#eaf2ff" stroke="#275993" stroke-width="1.6"/>
+<text x="600" y="100" font-size="25" font-weight="bold" fill="#152f4c">Kria K26 SOM</text>
+<rect x="426" y="128" width="164" height="90" rx="6" fill="white" stroke="#8299b4" stroke-width="1.6"/>
+<text x="508" y="168" font-size="18" font-weight="bold" fill="#152f4c">4 GB DDR4</text>
+<text x="508" y="192" font-size="16" font-weight="normal" fill="#152f4c">64-bit bus</text>
+<rect x="610" y="128" width="164" height="90" rx="6" fill="white" stroke="#8299b4" stroke-width="1.6"/>
+<text x="692" y="168" font-size="18" font-weight="bold" fill="#152f4c">SOM power</text>
+<text x="692" y="192" font-size="16" font-weight="normal" fill="#152f4c">On-module rails</text>
+<rect x="426" y="266" width="348" height="164" rx="6" fill="white" stroke="#275993" stroke-width="1.6"/>
+<text x="600" y="303" font-size="22" font-weight="bold" fill="#152f4c">Zynq UltraScale+ MPSoC</text>
+<text x="600" y="337" font-size="21" font-weight="bold" fill="#215994">AMD XCK26</text>
+<text x="600" y="375" font-size="18" font-weight="normal" fill="#152f4c">4 × Cortex-A53  ·  2 × Cortex-R5F</text>
+<text x="600" y="403" font-size="18" font-weight="normal" fill="#152f4c">Programmable logic</text>
+<rect x="426" y="483" width="164" height="90" rx="6" fill="white" stroke="#8299b4" stroke-width="1.6"/>
+<text x="508" y="523" font-size="18" font-weight="bold" fill="#152f4c">QSPI flash</text>
+<text x="508" y="547" font-size="16" font-weight="normal" fill="#152f4c">MT25QU512A</text>
+<rect x="610" y="483" width="164" height="90" rx="6" fill="white" stroke="#8299b4" stroke-width="1.6"/>
+<text x="692" y="523" font-size="18" font-weight="bold" fill="#152f4c">TPM 2.0</text>
+<text x="692" y="547" font-size="16" font-weight="normal" fill="#152f4c">Infineon</text>
+<path d="M508 218V266" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#m)" marker-start="url(#m)"/>
+<path d="M692 218V266" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#m)" />
+<path d="M508 430V483" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#m)" marker-start="url(#m)"/>
+<path d="M692 430V483" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#m)" marker-start="url(#m)"/>
+<text x="600" y="614" font-size="17" font-weight="normal" fill="#152f4c">SOM-to-carrier interfaces</text>
+<rect x="18" y="100" width="286" height="76" rx="6" fill="#effaf8" stroke="#8299b4" stroke-width="1.6"/>
+<text x="161" y="133" font-size="18" font-weight="bold" fill="#152f4c">12 V input  ·  J12</text>
+<text x="161" y="157" font-size="16" font-weight="normal" fill="#152f4c">Carrier power supply</text>
+<path d="M304 138H406" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#m)" />
+<text x="355" y="128" font-size="15" font-weight="normal" fill="#152f4c">Power</text>
+<rect x="18" y="193" width="286" height="76" rx="6" fill="#effaf8" stroke="#8299b4" stroke-width="1.6"/>
+<text x="161" y="226" font-size="18" font-weight="bold" fill="#152f4c">IAS0  ·  J7</text>
+<text x="161" y="250" font-size="16" font-weight="normal" fill="#152f4c">AP1302 image processor</text>
+<path d="M304 231H406" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#m)" />
+<text x="355" y="221" font-size="15" font-weight="normal" fill="#152f4c">4 lanes</text>
+<rect x="18" y="286" width="286" height="76" rx="6" fill="#effaf8" stroke="#8299b4" stroke-width="1.6"/>
+<text x="161" y="319" font-size="18" font-weight="bold" fill="#152f4c">IAS1  ·  J8</text>
+<text x="161" y="343" font-size="16" font-weight="normal" fill="#152f4c">Direct MIPI CSI-2</text>
+<path d="M304 324H406" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#m)" />
+<text x="355" y="314" font-size="15" font-weight="normal" fill="#152f4c">4 lanes</text>
+<rect x="18" y="379" width="286" height="76" rx="6" fill="#effaf8" stroke="#8299b4" stroke-width="1.6"/>
+<text x="161" y="412" font-size="18" font-weight="bold" fill="#152f4c">RPi camera  ·  J9</text>
+<text x="161" y="436" font-size="16" font-weight="normal" fill="#152f4c">Direct MIPI CSI-2</text>
+<path d="M304 417H406" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#m)" />
+<text x="355" y="407" font-size="15" font-weight="normal" fill="#152f4c">2 lanes</text>
+<rect x="18" y="472" width="286" height="76" rx="6" fill="#effaf8" stroke="#8299b4" stroke-width="1.6"/>
+<text x="161" y="505" font-size="18" font-weight="bold" fill="#152f4c">microSD  ·  J11</text>
+<text x="161" y="529" font-size="16" font-weight="normal" fill="#152f4c">Boot media</text>
+<path d="M304 510H406" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#m)" marker-start="url(#m)"/>
+<text x="355" y="500" font-size="15" font-weight="normal" fill="#152f4c">SDIO</text>
+<rect x="18" y="565" width="286" height="76" rx="6" fill="#effaf8" stroke="#8299b4" stroke-width="1.6"/>
+<text x="161" y="598" font-size="18" font-weight="bold" fill="#152f4c">Micro-USB  ·  J4</text>
+<text x="161" y="622" font-size="16" font-weight="normal" fill="#152f4c">FT4232H UART / JTAG</text>
+<path d="M304 603H406" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#m)" marker-start="url(#m)"/>
+<text x="355" y="593" font-size="15" font-weight="normal" fill="#152f4c">Debug</text>
+<rect x="896" y="100" width="286" height="64" rx="6" fill="white" stroke="#8299b4" stroke-width="1.6"/>
+<text x="1039" y="127" font-size="18" font-weight="bold" fill="#152f4c">HDMI 1.4  ·  J5</text>
+<text x="1039" y="151" font-size="16" font-weight="normal" fill="#152f4c">Video output</text>
+<rect x="896" y="182" width="286" height="64" rx="6" fill="white" stroke="#8299b4" stroke-width="1.6"/>
+<text x="1039" y="209" font-size="18" font-weight="bold" fill="#152f4c">DisplayPort 1.2a  ·  J6</text>
+<text x="1039" y="233" font-size="16" font-weight="normal" fill="#152f4c">Video output</text>
+<rect x="896" y="276" width="286" height="74" rx="6" fill="#effaf8" stroke="#8299b4" stroke-width="1.6"/>
+<text x="1039" y="308" font-size="18" font-weight="bold" fill="#152f4c">STDP4320</text>
+<text x="1039" y="332" font-size="16" font-weight="normal" fill="#152f4c">DisplayPort splitter</text>
+<path d="M794 313H896" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#m)" />
+<text x="845" y="303" font-size="15" font-weight="normal" fill="#152f4c">DP</text>
+<path d="M896 294H873V132H896" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#m)" />
+<path d="M873 214H896" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#m)" />
+<rect x="896" y="367" width="286" height="76" rx="6" fill="#effaf8" stroke="#8299b4" stroke-width="1.6"/>
+<text x="1039" y="400" font-size="18" font-weight="bold" fill="#152f4c">Gigabit Ethernet  ·  J10</text>
+<text x="1039" y="424" font-size="16" font-weight="normal" fill="#152f4c">DP83867 PHY  ·  RJ45</text>
+<path d="M794 405H896" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#m)" marker-start="url(#m)"/>
+<text x="845" y="395" font-size="15" font-weight="normal" fill="#152f4c">RGMII</text>
+<rect x="896" y="460" width="286" height="76" rx="6" fill="#effaf8" stroke="#8299b4" stroke-width="1.6"/>
+<text x="1039" y="493" font-size="18" font-weight="bold" fill="#152f4c">USB 3.0  ·  U44 / U46</text>
+<text x="1039" y="517" font-size="16" font-weight="normal" fill="#152f4c">USB5744 hub  ·  4 ports</text>
+<path d="M794 498H896" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#m)" marker-start="url(#m)"/>
+<text x="845" y="488" font-size="15" font-weight="normal" fill="#152f4c">USB</text>
+<rect x="896" y="553" width="286" height="76" rx="6" fill="#effaf8" stroke="#8299b4" stroke-width="1.6"/>
+<text x="1039" y="586" font-size="18" font-weight="bold" fill="#152f4c">Pmod  ·  J2</text>
+<text x="1039" y="610" font-size="16" font-weight="normal" fill="#152f4c">12-pin header</text>
+<path d="M794 591H896" fill="none" stroke="#445e79" stroke-width="2" marker-end="url(#m)" marker-start="url(#m)"/>
+<text x="845" y="581" font-size="15" font-weight="normal" fill="#152f4c">GPIO</text>
+</g></svg>
