@@ -6,7 +6,7 @@
 
 **EZ-ZYNQ7 — EBAZ4205 Main Board + Expansion Daughter Board**
 
-EZ-ZYNQ7 combines the EBAZ4205 Zynq-7010 main board with an expansion daughter board providing 18-pin I/O for IoT devices, HDMI and UART. The platform is used for FPGA and SoC teaching, ARM/FPGA development, embedded Linux and hands-on hardware/software integration.
+EZ-ZYNQ7 is available in two versions, **Zynq-7010** and **Zynq-7020**. Both pair the main board with an expansion daughter board providing 18-pin I/O for IoT devices, HDMI and UART. The platform is used for FPGA and SoC teaching, ARM/FPGA development, embedded Linux and hands-on hardware/software integration.
 
 *AI-edited illustration of the assembled platform. For original markings, see the [EBAZ4205 board photo](https://raw.githubusercontent.com/xjtuecho/EBAZ4205/master/image/01-PCB-TL.jpg).*
 
@@ -14,13 +14,13 @@ EZ-ZYNQ7 combines the EBAZ4205 Zynq-7010 main board with an expansion daughter b
 
 ## Hardware interfaces
 
-![EZ-ZYNQ7 hardware map showing the 18-pin I/O header, two buttons, LEDs D2 and D3, UART bridge, Micro-USB, HDMI, Ethernet, UART header, S2, S3, microSD, PWM I/O and JTAG](images/ez-zynq7-interfaces.jpg)
+![EZ-ZYNQ7 Zynq-7010 / Zynq-7020 hardware map showing the 18-pin I/O header, two buttons, LEDs D2 and D3, UART bridge, Micro-USB, HDMI, Ethernet, UART header, S2, S3, microSD, PWM I/O and JTAG](images/ez-zynq7-interfaces.jpg)
 
 This AI-edited illustration shows the expansion board on the left and the EBAZ4205 on the right. The two MIO buttons beside the UART header are S2 (upper) and S3 (lower). The PWM I/O callout covers both white connectors below the microSD slot. On the photographed board, the upper connector reads J5 and the lower reads J3. Both list GND, VCC, SPEED and PWM. The 18-pin header includes power and ground.
 
 ## Main board — EBAZ4205
 
-### Hardware specifications
+### Hardware specifications (Zynq-7010 reference board)
 
 | Component | Specification |
 |---|---|
@@ -63,7 +63,7 @@ The community schematic labels test points TP1 (3V3), TP2 (VDD_1V5), TP3 (1V8), 
 
 | Part / interface | Function | Datasheet / reference |
 |---|---|---|
-| XC7Z010 | Zynq-7000 SoC | [AMD DS190](https://www.amd.com/content/dam/xilinx/support/documents/data_sheets/ds190-Zynq-7000-Overview.pdf) |
+| XC7Z010 / XC7Z020 | Zynq-7000 SoC | [AMD DS190](https://www.amd.com/content/dam/xilinx/support/documents/data_sheets/ds190-Zynq-7000-Overview.pdf) |
 | Zynq PS / PL | Architecture, AXI, MIO, EMIO and boot | [AMD UG585](https://docs.amd.com/r/en-US/ug585-zynq-7000-SoC-TRM) |
 | Zynq supply rails | Electrical specifications | [AMD DS187](https://docs.amd.com/v/u/en-US/ds187-XC7Z010-XC7Z020-Data-Sheet) |
 | EM6GD16EWKG-12H | DDR3 SDRAM | [Memory schematic sheet](https://github.com/xjtuecho/EBAZ4205/blob/master/HW/ebaz4205/kicad/Mem_Zynq.kicad_sch) |
