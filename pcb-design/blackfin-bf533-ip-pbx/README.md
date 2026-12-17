@@ -2,6 +2,10 @@
 
 [PCB Design](../) · [System project](../../projects/08-blackfin-ip-pbx/) · [BF533 EZ-KIT Lite reference](../../development-boards/adsp-bf533-ezkit/)
 
+<p align="center"><img src="images/pcb-illustration.webp" width="680" alt="Archived 3D PCB rendering with module headers and status LEDs"></p>
+
+<p align="center"><em>Illustrative PCB rendering from my design archive. The board revision and its correspondence to the Blackfin design below are unconfirmed.</em></p>
+
 ## Design background
 
 I designed the **four-layer Blackfin mainboard** in **Cadence OrCAD / Allegro** using the IP08 schematic as a reference. The mainboard carries **four plug-in modules**. Each module has one Si32260 dual-channel ProSLIC, giving **eight FXS ports** in total.
