@@ -72,9 +72,20 @@ The community schematic labels test points TP1 (3V3), TP2 (VDD_1V5), TP3 (1V8), 
 - Vitis: bare-metal software and board bring-up.
 - Embedded Linux: FSBL, U-Boot, kernel, device tree and root filesystem; Buildroot or PetaLinux.
 
-## Extension boards
+## Expansion daughter board
 
-The DATA1, DATA2 and DATA3 connectors provide access to board expansion signals for external modules and training peripherals. Extension board details, component part numbers and pin assignments will be documented for the actual hardware used in the labs.
+The EBAZ4205 extension daughter board provides a convenient platform for connecting external IoT devices, HDMI displays and UART serial devices during FPGA and SoC training.
+
+![EBAZ4205 expansion daughter board architecture](ebaz4205-extension-board.svg)
+
+| Interface | Function |
+|---|---|
+| 18-pin I/O expansion header | Connect external IoT modules and digital peripherals |
+| HDMI | Digital video output to an external display |
+| UART | Serial communication with a host or external module |
+
+The diagram shows the functional interfaces of the training setup. Connector pin assignments, I/O voltage levels, HDMI circuitry and UART electrical interface depend on the actual daughter board design and are not specified here.
+
 
 ## Teaching & hands-on labs
 

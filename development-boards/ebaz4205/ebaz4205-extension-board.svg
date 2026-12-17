@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370" role="img" aria-labelledby="title desc">
+<title id="title">EBAZ4205 expansion daughter board</title>
+<desc id="desc">EBAZ4205 Zynq-7010 connects to an expansion daughter board that provides an 18-pin I/O interface for IoT devices, HDMI output to a display, and UART serial communication.</desc>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#475569"/></marker></defs>
+<rect width="1000" height="370" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#172b4d">
+<text x="500" y="29" font-size="22" font-weight="bold">EBAZ4205 — Expansion Daughter Board</text>
+<rect x="20" y="65" width="240" height="280" fill="#dbeafe" stroke="#2563a0" stroke-width="2"/>
+<text x="140" y="96" font-size="20" font-weight="bold">EBAZ4205</text>
+<rect x="36" y="115" width="208" height="177" fill="white" stroke="#2563a0" stroke-width="1.5"/>
+<text x="140" y="145" font-size="20" font-weight="bold">Zynq-7010 SoC</text>
+<text x="140" y="169" font-size="14">XC7Z010</text>
+<text x="140" y="202" font-size="15" font-weight="bold">Processing System</text>
+<text x="140" y="222" font-size="13">Dual ARM Cortex-A9</text>
+<text x="140" y="249" font-size="15" font-weight="bold">Programmable Logic</text>
+<text x="140" y="270" font-size="13">Custom RTL / I/O</text>
+<text x="140" y="322" font-size="13">Board expansion interface</text>
+
+<rect x="384" y="65" width="284" height="280" fill="#eef2ff" stroke="#5261a0" stroke-width="2"/>
+<text x="526" y="96" font-size="18" font-weight="bold">Expansion Daughter Board</text>
+<rect x="399" y="119" width="254" height="58" fill="white" stroke="#5261a0"/>
+<text x="526" y="142" font-size="17" font-weight="bold">18-pin I/O</text>
+<text x="526" y="162" font-size="13">Digital expansion header</text>
+<rect x="399" y="193" width="254" height="58" fill="white" stroke="#5261a0"/>
+<text x="526" y="217" font-size="17" font-weight="bold">HDMI</text>
+<text x="526" y="237" font-size="13">Digital video output</text>
+<rect x="399" y="267" width="254" height="58" fill="white" stroke="#5261a0"/>
+<text x="526" y="291" font-size="17" font-weight="bold">UART</text>
+<text x="526" y="311" font-size="13">Serial interface</text>
+
+<rect x="802" y="119" width="178" height="58" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="891" y="143" font-size="16" font-weight="bold">IoT Devices</text>
+<text x="891" y="162" font-size="12">Sensors / modules</text>
+<rect x="802" y="193" width="178" height="58" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="891" y="217" font-size="16" font-weight="bold">HDMI Display</text>
+<text x="891" y="236" font-size="12">Monitor</text>
+<rect x="802" y="267" width="178" height="58" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="891" y="291" font-size="16" font-weight="bold">UART Device</text>
+<text x="891" y="310" font-size="12">Host / serial module</text>
+<text x="322" y="194" font-size="12">Expansion</text>
+<text x="322" y="222" font-size="12">signals</text>
+<text x="735" y="141" font-size="12">18-pin I/O</text>
+<text x="735" y="215" font-size="12">HDMI</text>
+<text x="735" y="289" font-size="12">TX / RX</text>
+</g>
+<g stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M260 205 H384" marker-start="url(#a)"/>
+<path d="M668 148 H802" marker-start="url(#a)"/>
+<path d="M668 222 H802"/>
+<path d="M668 296 H802" marker-start="url(#a)"/>
+</g>
+</svg>
