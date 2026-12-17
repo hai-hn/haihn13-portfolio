@@ -74,7 +74,7 @@ The separate **2.048 MHz oscillator Y2** on sheet 3 supplies the PCM clock netwo
 
 [FX08 IP PBX schematic, Rev. 1.0.1 (PDF, 6 pages)](schematic/FX08.pdf)
 
-The FX08 reference board has eight module headers. My board uses four dual-channel Si32260 modules. To trace the FX08 connections, follow the BF533 on page 2 and the CPLD on page 3 to the module headers on page 5 and the telephone jacks on page 6.
+The FX08 has eight module headers. The diagram below shows eight single-channel FXS modules, each with a Si3210 and a Si3201. To trace the FX08 connections, follow the BF533 on page 2 and the CPLD on page 3 to the module headers on page 5 and the telephone jacks on page 6.
 
 [![FX08 with eight single-channel FXS modules, BF533 SPORT connections, CPLD slot selection and memory map](images/fx08-astfin2.svg)](images/fx08-astfin2.svg)
 
