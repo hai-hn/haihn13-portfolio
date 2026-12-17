@@ -6,7 +6,7 @@ The 8-layer Zynq core board plugs into a 4-layer backplane. The backplane follow
 
 ## Board architecture
 
-![Zynq core board connected through the backplane to a Si32260 module serving two FXS lines](images/architecture.svg)
+[![Eight dual-channel Si32260 modules with 16 FXS lines above a Zynq core board](images/architecture.svg)](images/architecture.svg)
 
 | Board | PCB layers | Role |
 |---|---:|---|
@@ -14,4 +14,4 @@ The 8-layer Zynq core board plugs into a 4-layer backplane. The backplane follow
 | PBX backplane | 4 | Connects the core board to the plug-in voice modules. |
 | [Si32260 module](../module-fxs-32260/) | 2 | Provides two FXS ports for analog telephones. |
 
-The diagram shows one module to illustrate the connection. FXS A and FXS B are the two independent lines on each module.
+The illustrated configuration uses eight Si32260 modules for 16 FXS lines. Each module serves two independent TIP/RING pairs. The lower section follows the [MicroZed architecture](../../development-boards/microzed/). The slot count, peripheral connections and PS/PL partition are illustrative pending confirmation against the PBX schematic.
