@@ -6,7 +6,7 @@ SmartCamera / KV260 Edge AI development, including Yocto Linux and DPU integrati
 
 ## Related work
 
-[KV260 Edge AI](../../../../projects/04-kv260-edge-ai/) · [Kria KV260](../../../../development-boards/kria-kv260/)
+[Kria KV260](../../../../development-boards/kria-kv260/)
 
 ## Architecture and manufacturer references
 

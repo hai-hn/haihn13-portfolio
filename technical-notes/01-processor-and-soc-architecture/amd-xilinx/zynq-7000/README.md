@@ -6,7 +6,7 @@ FPGA SoC development and hardware/software integration using Zynq platforms.
 
 ## Related work
 
-[EZ-ZYNQ7 (EBAZ4205 main board)](../../../../development-boards/ez-zynq7/) · [FPGA IP PBX](../../../../projects/02-fpga-ip-pbx/) (project details pending review).
+[EZ-ZYNQ7 (EBAZ4205 main board)](../../../../development-boards/ez-zynq7/) · [Zynq PBX hardware](../../../../pcb-design/zynq-pbx/).
 
 ## Architecture and manufacturer references
 
