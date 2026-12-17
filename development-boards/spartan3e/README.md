@@ -4,9 +4,9 @@
 
 <a href="https://digilent.com/reference/_detail/spartan-3e_1600/s3e1600_p_l.jpg?id=spartan-3e_1600%3Aspartan-3e_1600"><img align="left" src="https://digilent.com/reference/_media/spartan-3e_1600/s3e1600_p_l.jpg" alt="Digilent Spartan-3E 1600E board" width="300" hspace="16"></a>
 
-**Spartan-3E FPGA Development Platform**
+**Spartan-3E XC3S500E · Master’s thesis platform**
 
-Used in my master's thesis for MicroBlaze-based embedded system development and uClinux porting.
+I used the XC3S500E Starter Kit to implement a MicroBlaze system and port uClinux for my master’s thesis.
 
 Photo: Digilent XC3S1600E variant (UG257); specifications below refer to the XC3S500E Starter Kit (UG230).
 

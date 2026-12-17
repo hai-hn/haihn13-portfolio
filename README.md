@@ -6,7 +6,7 @@ Selected engineering case studies and educational labs covering RTL design, FPGA
 
 ## Project index
 
-- [MicroBlaze Embedded Linux](projects/01-microblaze-uclinux/README.md) — Academic project exploring uClinux on a Xilinx MicroBlaze soft processor.
+- [MicroBlaze Embedded Linux](projects/01-microblaze-uclinux/README.md) — Master’s thesis on porting uClinux to MicroBlaze on the Spartan-3E XC3S500E Starter Kit.
 - [FPGA and IP PBX](projects/02-fpga-ip-pbx/README.md) — Hardware/software integration case study; implementation details pending review.
 - [FPGA Camera System](projects/03-fpga-camera-system/README.md) — Proposed portfolio entry; scope and implementation to be confirmed.
 - [KV260 Edge AI](projects/04-kv260-edge-ai/README.md) — Embedded Linux and FPGA acceleration case study; documentation pending review.
