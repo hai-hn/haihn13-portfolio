@@ -4,6 +4,12 @@
 
 A legacy FPGA development platform used in my master's thesis for MicroBlaze-based embedded system development and uClinux porting.
 
+## Board photograph — Spartan-3E 1600E variant
+
+![Digilent Spartan-3E 1600E MicroBlaze Development Kit](https://digilent.com/reference/_media/spartan-3e_1600/s3e1600_p_l.jpg)
+
+*Photo source: [Digilent](https://digilent.com/reference/_detail/spartan-3e_1600/s3e1600_p_l.jpg?id=spartan-3e_1600%3Aspartan-3e_1600). This is the XC3S1600E edition documented in [UG257](https://digilent.com/reference/_media/spartan-3e_1600/spartan-3e_1600_ug.pdf), not the XC3S500E Starter Kit described by UG230 below. The exact board edition used in the thesis remains to be confirmed.*
+
 ## Hardware specifications
 
 | Component | Specification |
