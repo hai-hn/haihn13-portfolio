@@ -1,6 +1,6 @@
 # Teaching — FPGA, SoC and Edge AI
 
-[Portfolio](../) · [ChipLab IDE](../projects/05-chiplab-ide/) · [PDF tổng hợp](AMD-15-khoa-hoc.pdf)
+[Portfolio](../) · [ChipLab IDE](../projects/05-chiplab-ide/)
 
 ## FPGA and SoC curriculum
 
