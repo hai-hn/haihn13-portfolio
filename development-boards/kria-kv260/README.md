@@ -6,7 +6,7 @@
 
 **Smart Camera development with Yocto Linux and FPGA acceleration**
 
-I used the KV260 to integrate a Yocto-based Linux system with a Deep Learning Processing Unit (DPU) for the Smart Camera project. Linux runs on the Arm Cortex-A53 cores. The DPU uses programmable logic to accelerate neural network inference.
+I used the KV260 to integrate a Yocto-based Linux system with a Deep Learning Processing Unit (DPU) for the [Smart Camera project](../../projects/06-smart-camera/). Linux runs on the Arm Cortex-A53 cores. The DPU uses programmable logic to accelerate neural network inference.
 
 The kit pairs a K26 system-on-module (SOM) with a vision carrier card. The SOM contains the MPSoC, DDR4 and boot flash. The carrier exposes camera inputs, display outputs, networking and debug ports.
 

@@ -11,6 +11,7 @@ Selected engineering case studies and educational labs covering RTL design, FPGA
 - [EZ-ZYNQ7 FPGA Research & Development Labs](projects/03-ez-zynq7-labs/) — Planned RTL, ILA, HDMI and Vitis experiments on Zynq-7010 and Zynq-7020.
 - [Hi3520D NVR](projects/04-hi3520d-nvr/) — High-speed routing on a two-layer PCB and a cross-team approach to diagnosing recording gaps.
 - [ChipLab IDE](projects/05-chiplab-ide/) — Browser-based SystemVerilog simulation, Python and Vivado Tcl automation, and waveform analysis with Surfer.
+- [Smart Camera on Kria KV260](projects/06-smart-camera/) — Yocto Linux and DPU integration for face detection, enrollment and recognition.
 - [FX08 IP PBX](projects/08-blackfin-ip-pbx/README.md) — ADSP-BF533, Si32260 ProSLIC, SPORT/TDM, DMA, uClinux and Asterisk integration case study.
 
 ## Repository sections
