@@ -2,6 +2,8 @@
 
 [Teaching overview](../) · [Project assessment](../11-student-projects/) · [Recorded ChipLab example](../../projects/05-chiplab-ide/)
 
+**Course book** · [SystemVerilog for Verification](SystemVerilog%20for%20Verification.pdf) (PDF, 500 pages)
+
 ## Can a test hit every state while missing a transition?
 
 Open the ChipLab trace. Compare 0 → 1 → 2 with 0 → 2 → 1. Each sequence visits all three states, but only the second contains a direct 0 → 2 transition.
