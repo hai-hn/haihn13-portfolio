@@ -1,6 +1,6 @@
 # 03 — SystemVerilog
 
-[Teaching overview](../) · [Project assessment](../11-student-projects/) · [Recorded ChipLab example](../../projects/05-chiplab-ide/)
+[Teaching overview](../) · [Recorded ChipLab example](../../projects/05-chiplab-ide/)
 
 **Course book** · [SystemVerilog for Verification](SystemVerilog%20for%20Verification.pdf) (PDF, 500 pages)
 

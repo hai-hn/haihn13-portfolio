@@ -22,7 +22,7 @@ Selected engineering case studies and educational labs covering RTL design, FPGA
 - [PCB design](pcb-design/) — [Blackfin IP PBX voice interface](pcb-design/blackfin-bf533-ip-pbx/) · [SunOcean PowerPBX AM335x core board](pcb-design/powerpbx-am335x-coreboard/)
 - [IoT modules](iot-modules/)
 - [Labs](labs/)
-- [Teaching](teaching/) — Digital design, verification, FPGA and embedded systems exercises · [Student project reviews](teaching/11-student-projects/)
+- [Teaching](teaching/) — Verilog HDL and SystemVerilog course materials
 
 ## Publication status
 
