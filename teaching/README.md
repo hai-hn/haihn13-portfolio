@@ -14,10 +14,10 @@ The waveform comes from a recorded demonstration. The modules below are suggeste
 
 ## Teaching modules
 
-| Topic | Question for the lab |
+| Topic | Lab question or resource |
 |---|---|
 | [01 · Digital Electronics](01-digital-electronics/) | How can one button press produce several counts? |
-| [02 · Verilog HDL](02-verilog-hdl/) | How can a UART transmit a byte without losing the next request? |
+| [02 · Verilog HDL](02-verilog-hdl/Verilog%20Books/) | Verilog reference books and quick reference (PDF) |
 | [03 · SystemVerilog](03-systemverilog/) | Can a test hit every state while missing a transition? |
 | [04 · UVM Verification](04-uvm-verification/) | How do we reuse a UART test across implementations? |
 | [05 · FPGA Design](05-fpga-design/) | Why can a pulse disappear between clock domains? |
