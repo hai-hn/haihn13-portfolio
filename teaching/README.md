@@ -1,23 +1,52 @@
 # Teaching — FPGA, SoC and Edge AI
 
-[Portfolio](../) · [ChipLab IDE](../projects/05-chiplab-ide/)
+[Portfolio](../) · [ChipLab IDE](../projects/05-chiplab-ide/) · [PDF tổng hợp](AMD-15-khoa-hoc.pdf)
 
 ## FPGA and SoC curriculum
 
-**[Từ thiết kế RTL đến ứng dụng AI trên FPGA](AMD-15-khoa-hoc.pdf)** · Vietnamese guide · 6 pages
+Chọn tên khóa để đọc đề cương tiếng Việt ngay trên GitHub. Mỗi nhóm có hướng dẫn chọn khóa và mỗi khóa có bài tập gợi ý riêng.
 
-I organized 15 AMD/Xilinx course specifications into five learning paths. The guide pairs each course with a suggested exercise, from checking a UART frame in simulation to measuring video latency on a Kria KV260.
+**15 khóa · 32 ngày · 299 bài giảng · 130 lab** theo các đề cương AMD/Xilinx. Thời lượng tính theo lớp có giảng viên. Các bài tập bổ sung không tính vào số lab của AMD. Liên kết tài liệu gốc trên Drive có thể yêu cầu quyền truy cập.
 
-| Learning path | Course codes | Days | Lectures | Labs |
+### [01 · RTL và kiểm chứng](01-rtl-verification/)
+
+| Khóa học | Mã AMD | Ngày | Bài giảng | Lab |
 |---|---|---:|---:|---:|
-| RTL design and verification | LANG-VERILOG, LANG-SVVER, FPGA-VDES1 | 7 | 71 | 25 |
-| FPGA design with Vivado | FPGA-VDES2, FPGA-VDES3, FPGA-VDES4 | 6 | 73 | 31 |
-| Zynq system integration | EMBD-ZSA, EMBD-HW, EMBD-SW | 7 | 68 | 32 |
-| Embedded Linux and acceleration | EMBD-YOCTO, DSP-HLS, AI-ACCEL | 6 | 56 | 28 |
-| Video and Edge AI | EMBD-MMEDIA, AI-INFER, SOM-VISION | 6 | 31 | 14 |
-| **Total** | **15 courses** | **32** | **299** | **130** |
+| [Designing with Verilog](01-rtl-verification/01-designing-with-verilog/) | LANG-VERILOG | 3 | 35 | 9 |
+| [Verification with SystemVerilog](01-rtl-verification/02-verification-with-systemverilog/) | LANG-SVVER | 2 | 10 | 6 |
+| [Designing FPGAs Using the Vivado Design Suite 1](01-rtl-verification/03-designing-fpgas-using-the-vivado-design-suite-1/) | FPGA-VDES1 | 2 | 26 | 10 |
 
-The totals reflect the original course specifications. The suggested exercises are separate teaching ideas. Links to the original PDFs require access to the source files on Google Drive.
+### [02 · Thiết kế FPGA với Vivado](02-vivado-design/)
+
+| Khóa học | Mã AMD | Ngày | Bài giảng | Lab |
+|---|---|---:|---:|---:|
+| [Designing FPGAs Using the Vivado Design Suite 2](02-vivado-design/04-designing-fpgas-using-the-vivado-design-suite-2/) | FPGA-VDES2 | 2 | 25 | 9 |
+| [Designing FPGAs Using the Vivado Design Suite 3](02-vivado-design/05-designing-fpgas-using-the-vivado-design-suite-3/) | FPGA-VDES3 | 2 | 22 | 12 |
+| [Designing FPGAs Using the Vivado Design Suite 4](02-vivado-design/06-designing-fpgas-using-the-vivado-design-suite-4/) | FPGA-VDES4 | 2 | 26 | 10 |
+
+### [03 · Tích hợp hệ thống Zynq](03-zynq-embedded/)
+
+| Khóa học | Mã AMD | Ngày | Bài giảng | Lab |
+|---|---|---:|---:|---:|
+| [Zynq SoC System Architecture](03-zynq-embedded/07-zynq-soc-system-architecture/) | EMBD-ZSA | 2 | 28 | 10 |
+| [Embedded Systems Design](03-zynq-embedded/08-embedded-systems-design/) | EMBD-HW | 2 | 20 | 10 |
+| [Embedded Systems Software Design](03-zynq-embedded/09-embedded-systems-software-design/) | EMBD-SW | 3 | 20 | 12 |
+
+### [04 · Linux nhúng và tăng tốc phần cứng](04-linux-acceleration/)
+
+| Khóa học | Mã AMD | Ngày | Bài giảng | Lab |
+|---|---|---:|---:|---:|
+| [Embedded Linux Development Using Yocto](04-linux-acceleration/10-embedded-linux-development-using-yocto/) | EMBD-YOCTO | 1 | 9 | 3 |
+| [High-Level Synthesis with the Vitis Unified IDE](04-linux-acceleration/11-high-level-synthesis-with-the-vitis-unified-ide/) | DSP-HLS | 2 | 23 | 13 |
+| [Accelerating Applications with the Vitis Unified Software Environment](04-linux-acceleration/12-accelerating-applications-with-the-vitis-unified-software-environment/) | AI-ACCEL | 3 | 24 | 12 |
+
+### [05 · Video và AI trên thiết bị biên](05-video-edge-ai/)
+
+| Khóa học | Mã AMD | Ngày | Bài giảng | Lab |
+|---|---|---:|---:|---:|
+| [Developing Multimedia Solutions Using a Hardened VCU/VDU](05-video-edge-ai/13-developing-multimedia-solutions-using-a-hardened-vcu-vdu/) | EMBD-MMEDIA | 2 | 13 | 5 |
+| [Developing AI Inference Solutions with the Vitis AI Platform](05-video-edge-ai/14-developing-ai-inference-solutions-with-the-vitis-ai-platform/) | AI-INFER | 2 | 10 | 5 |
+| [Using Vision-based Applications with the Kria KV260 Vision AI Starter Kit & System-on-Module](05-video-edge-ai/15-using-vision-based-applications-with-the-kria-kv260-vision-ai-starter-kit-system-on-module/) | SOM-VISION | 2 | 8 | 4 |
 
 ## Course materials
 
