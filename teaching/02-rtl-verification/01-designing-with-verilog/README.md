@@ -1,6 +1,6 @@
 # Designing with Verilog
 
-[Teaching](../../) · [RTL và kiểm chứng](../) · [Verilog Books](../../02-verilog-hdl/Verilog%20Books/)
+[Teaching](../../) · [RTL và kiểm chứng](../) · [Verilog Basic](../../01-verilog-basic/)
 
 ## Thiết kế RTL bằng Verilog
 
