@@ -1,15 +1,17 @@
-# Hi3520D NVR — High-speed PCB and system integration
+# Hi3520D NVR — High-speed design on a two-layer PCB
 
 [Project index](../../#project-index)
 
-My work on this Hi3520D network video recorder included high-speed PCB design on a **four-layer board**. Two engineering questions shape this case study. How do I prioritize routing when several interfaces compete for board space? How do I coordinate a team when a recording problem could originate in hardware, firmware or storage?
+I worked on the **two-layer high-speed PCB** for this Hi3520D network video recorder. The central layout challenge was fitting DDR, SATA and HDMI routing alongside power distribution while keeping return paths continuous. This case study covers that design trade-off and how I would coordinate a recording investigation across hardware, firmware and QA teams.
 
 > **Confidentiality**  
 > The detailed Hi3520D datasheet and NVR design documents are marked confidential and cannot be shared. This case study describes engineering decisions and team coordination at a high level. It excludes proprietary drawings, routing constraints, register settings, source code and internal test data.
 
-## Design review on a four-layer board
+## Why two layers matter
 
-I start the review with placement and return paths. A short trace can still cross a gap in its reference plane. When space is tight, I would revisit placement before accepting a route that introduces that discontinuity.
+With only two copper layers, a routing decision on one side can disturb the return path for a signal on the other. For example, a power trace cut through a ground pour can force return current around a gap beneath a DDR trace. The DDR trace may look short in isolation.
+
+My first review question is whether moving a component would remove the crossing. I would inspect both copper layers together, reserve space for DDR data groups and strobes, then check the reference copper along each high-speed pair before approving the layout.
 
 | Design challenge | Review decision | Evidence to request |
 |---|---|---|

@@ -2,7 +2,9 @@
 
 [PCB Design](../) · [Hi3520D DVR reference architecture](../../development-boards/hi3520d/)
 
-The Hi3520D NVR uses a **4-layer PCB**.
+The Hi3520D NVR uses a **2-layer PCB**. Placement has to leave room for signal routing, power distribution and continuous ground return paths on just two copper layers. Review both sides together to spot breaks in the ground copper beneath critical signals.
+
+[Project case study — two-layer routing and system integration](../../projects/04-hi3520d-nvr/)
 
 ## Component placement
 
