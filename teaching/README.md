@@ -1,6 +1,6 @@
 # Teaching — FPGA, SoC and Edge AI
 
-[Portfolio](../) · [ChipLab IDE](../projects/05-chiplab-ide/)
+[Portfolio](../) · [Labs](labs/) · [ChipLab IDE](../projects/05-chiplab-ide/)
 
 ## FPGA and SoC curriculum
 
