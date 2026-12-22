@@ -205,53 +205,51 @@ An independently developed, hands-on course focused on implementing, analyzing a
 
 ## Planned practical labs
 
-The following 41 original exercise proposals map to the lab-labelled topics in the four AMD/Xilinx FPGA-VDES1–4 course specifications reviewed (January 2026 for V1, December 2024 for V2, February 2025 for V3 and V4). They are ordered by the reference coverage check, not the teaching sequence; the module column identifies where to teach each exercise. The exercise designs and deliverables are independently developed, not reproductions of vendor lab instructions.
+The 41 planned labs develop practical FPGA engineering skills through hands-on design, implementation, analysis and hardware debugging. Exercises are organized by course module, progressing from project setup and RTL synthesis to timing closure, reusable IP and automated workflows. Additional exercises and a capstone extend the core lab sequence.
 
-| Lab | Module | Independent exercise | Practical task | Coverage reference |
-|---|---:|---|---|---|
-| L01 | M2 | Reproducible starter project | Create an EZ-ZYNQ7 counter project, add RTL and simulation sources, run a behavioral test. | V1 · project setup |
-| L02 | M12 | Parameterized IP integration | Configure and instantiate a FIFO or clocking IP; inspect its hierarchy and functional behavior. | V1 · IP flow |
-| L03 | M2 | Counter implementation | Constrain clock and pins, synthesize, implement and generate a bitstream; program an available board. | V1 · implementation |
-| L04 | M2 | Design structure inspection | Trace a counter output through hierarchy, schematic and utilization views. | V1 · design analysis |
-| L05 | M2 | Early DRC audit | Introduce and then correct a controlled design-rule issue; compare elaborated-design checks. | V1 · DRC |
-| L06 | M6 | Clock constraint audit | Constrain the board oscillator, inspect generated clocks and validate timing reports. | V1 · clock constraints |
-| L07 | M6 | Peripheral I/O timing | Define a virtual reference clock and input/output delays for a simple synchronous peripheral. | V1 · I/O constraints |
-| L08 | M6 | Missing-constraint review | Use the constraint wizard and independent checks to resolve an unconstrained path. | V1 · constraint wizard |
-| L09 | M5 | Board pin-mapping review | Use board documentation to map LEDs and buttons to supported I/O banks and standards. | V1 · pin planning |
-| L10 | M10 | Early power budget | Estimate resource use and activity in a small PWM design using the supported estimation tool; record assumptions. | V1 · early power |
-| L11 | M4 | Reset architecture comparison | Compare synchronous and asynchronous reset variants for resource inference and timing; use synchronized release where needed. | V2 · resets |
-| L12 | M15 | Project recreation from Tcl | Build an existing RTL project from a clean directory using Tcl project commands. | V2 · project scripting |
-| L13 | M15 | Non-project batch flow | Synthesize and implement a counter through ordered batch commands; save checkpoints and reports. | V2 · batch scripting |
-| L14 | M4 | Clock resource exploration | Build an MMCM/PLL clocking example and inspect clock buffers and clock networks on the target device. | V2 · clock architecture |
-| L15 | M12 | Block design assembly | Create a clock/reset and peripheral subsystem; validate interface connections. | V2 · IP Integrator |
-| L16 | M12 | Reusable PWM IP | Package a parameterized PWM block, add it to a reusable repository and integrate it. | V2 · custom IP |
-| L17 | M6 | Timing exception validation | Apply justified asynchronous clock groups or path-specific exceptions only after CDC/functional analysis; confirm affected paths. | V2 · exceptions |
-| L18 | M10 | Power-aware design comparison | Compare power reports for two counter architectures with controlled activity assumptions. | V2 · power optimization |
-| L19 | M14 | HDL-instantiated debug cores | Instantiate ILA/VIO cores in a PWM or counter design and capture changing signals. | V2 · HDL debug |
-| L20 | M2 | Implementation timing simulation | Simulate an implemented datapath with supported timing annotation; compare to behavioral simulation. | V3 · timing simulation |
-| L21 | M9 | Baseline timing review | Establish a complete constraint baseline and record timing, utilization and unresolved checks. | V3 · baselining |
-| L22 | M9 | Pipeline performance trade-off | Pipeline a combinational datapath; compare latency, WNS/TNS and resource use. | V3 · pipelining |
-| L23 | M3 | Resource inference comparison | Compare RTL coding styles for RAM and multiplier inference and review mapped resources. | V3 · inference |
-| L24 | M5 | DDR source-synchronous interface | Model source-synchronous data and clock capture, constrain input delays and review edge/center timing; hardware optional. | V3 · DDR I/O |
-| L25 | M14 | Independent clock-domain capture | Observe source and destination domains with separate ILAs in a dual-clock transfer; correlate events. | V3 · multi-clock debug |
-| L26 | M4 | CDC handshake and FIFO | Exercise a handshake and asynchronous FIFO; inspect CDC reports and explain limitations of functional simulation. | V3 · synchronization |
-| L27 | M15 | Version-controlled design rebuild | Track RTL, XDC and Tcl in Git; rebuild from a clean checkout without generated artifacts. | V3 · revision control |
-| L28 | M10 | Activity-based power estimation | Generate switching activity from simulation and compare SAIF-based estimates against assumed activity. | V3 · dynamic power |
-| L29 | M14 | Netlist-based instrumentation | Insert debug cores after synthesis and check that probe selection and implementation are valid. | V3 · netlist debug |
-| L30 | M14 | Block-design debug | Instrument an AXI peripheral in IP Integrator and inspect transactions. | V3 · block design debug |
-| L31 | M14 | Remote hardware debug | Use an authorized remote hardware server session to capture a counter waveform; local simulation/demo if unavailable. | V3 · remote debug |
-| L32 | M11 | Incremental implementation experiment | Modify one RTL block and compare a reference-checkpoint incremental run with a full build. | V4 · incremental flow |
-| L33 | M11 | Implemented-design change | Use the supported ECO flow for a small controlled netlist change; reconcile the RTL source and recheck timing. | V4 · ECO |
-| L34 | M12 | Shared IP repository | Build two projects referencing a versioned shared IP directory outside the project folder. | V4 · remote IP |
-| L35 | M9 | Physical optimization experiment | Compare implementation with and without a supported physical optimization option. | V4 · physical optimization |
-| L36 | M9 | Clock margin experiment | Compare valid clocking configurations and inspect uncertainty, skew and crossing paths without relaxing required constraints. | V4 · clock uncertainty |
-| L37 | M11 | Automated implementation strategy | Compare alternative implementation runs and use IDR where available; record timing/resource outcomes. | V4 · IDR |
-| L38 | M8 | Constraint-guided floorplanning | Use Pblocks and reports to evaluate a small datapath placement change; compare congestion/timing. | V4 · floorplanning |
-| L39 | M14 | Advanced ILA trigger sequence | Capture an ordered sequence of UART or FIFO events using an advanced trigger state machine. | V4 · trigger state machine |
-| L40 | M14 | Automated debug setup | Create or connect probes and configure a supported debug workflow using Tcl. | V4 · debug Tcl |
-| L41 | M15 | Report processing with Tcl | Use regular expressions to extract selected fields from generated reports and handle absent values. | V4 · Tcl text processing |
-
-Coverage check: V1 — 10, V2 — 9, V3 — 12, V4 — 10; total **41 lab topics**. This is topic-level alignment only, not a verification of equivalence to the original lab manuals or evidence of completed labs.
+| Lab | Module | Exercise | Practical task |
+|---|---:|---|---|
+| L01 | M2 | Reproducible starter project | Create an EZ-ZYNQ7 counter project, add RTL and simulation sources, run a behavioral test. |
+| L02 | M2 | Design structure inspection | Trace a counter output through hierarchy, schematic and utilization views. |
+| L03 | M2 | Early DRC audit | Introduce and then correct a controlled design-rule issue; compare elaborated-design checks. |
+| L04 | M2 | Counter implementation | Constrain clock and pins, synthesize, implement and generate a bitstream; program an available board. |
+| L05 | M2 | Implementation timing simulation | Simulate an implemented datapath with supported timing annotation; compare to behavioral simulation. |
+| L06 | M3 | Resource inference comparison | Compare RTL coding styles for RAM and multiplier inference and review mapped resources. |
+| L07 | M4 | Reset architecture comparison | Compare synchronous and asynchronous reset variants for resource inference and timing; use synchronized release where needed. |
+| L08 | M4 | Clock resource exploration | Build an MMCM/PLL clocking example and inspect clock buffers and clock networks on the target device. |
+| L09 | M4 | CDC handshake and FIFO | Exercise a handshake and asynchronous FIFO; inspect CDC reports and explain limitations of functional simulation. |
+| L10 | M5 | Board pin-mapping review | Use board documentation to map LEDs and buttons to supported I/O banks and standards. |
+| L11 | M5 | DDR source-synchronous interface | Model source-synchronous data and clock capture, constrain input delays and review edge/center timing; hardware optional. |
+| L12 | M6 | Clock constraint audit | Constrain the board oscillator, inspect generated clocks and validate timing reports. |
+| L13 | M6 | Peripheral I/O timing | Define a virtual reference clock and input/output delays for a simple synchronous peripheral. |
+| L14 | M6 | Missing-constraint review | Use the constraint wizard and independent checks to resolve an unconstrained path. |
+| L15 | M6 | Timing exception validation | Apply justified asynchronous clock groups or path-specific exceptions only after CDC/functional analysis; confirm affected paths. |
+| L16 | M8 | Constraint-guided floorplanning | Use Pblocks and reports to evaluate a small datapath placement change; compare congestion/timing. |
+| L17 | M9 | Baseline timing review | Establish a complete constraint baseline and record timing, utilization and unresolved checks. |
+| L18 | M9 | Pipeline performance trade-off | Pipeline a combinational datapath; compare latency, WNS/TNS and resource use. |
+| L19 | M9 | Physical optimization experiment | Compare implementation with and without a supported physical optimization option. |
+| L20 | M9 | Clock margin experiment | Compare valid clocking configurations and inspect uncertainty, skew and crossing paths without relaxing required constraints. |
+| L21 | M10 | Early power budget | Estimate resource use and activity in a small PWM design using the supported estimation tool; record assumptions. |
+| L22 | M10 | Power-aware design comparison | Compare power reports for two counter architectures with controlled activity assumptions. |
+| L23 | M10 | Activity-based power estimation | Generate switching activity from simulation and compare SAIF-based estimates against assumed activity. |
+| L24 | M11 | Incremental implementation experiment | Modify one RTL block and compare a reference-checkpoint incremental run with a full build. |
+| L25 | M11 | Implemented-design change | Use the supported ECO flow for a small controlled netlist change; reconcile the RTL source and recheck timing. |
+| L26 | M11 | Automated implementation strategy | Compare alternative implementation runs and use IDR where available; record timing/resource outcomes. |
+| L27 | M12 | Parameterized IP integration | Configure and instantiate a FIFO or clocking IP; inspect its hierarchy and functional behavior. |
+| L28 | M12 | Block design assembly | Create a clock/reset and peripheral subsystem; validate interface connections. |
+| L29 | M12 | Reusable PWM IP | Package a parameterized PWM block, add it to a reusable repository and integrate it. |
+| L30 | M12 | Shared IP repository | Build two projects referencing a versioned shared IP directory outside the project folder. |
+| L31 | M14 | HDL-instantiated debug cores | Instantiate ILA/VIO cores in a PWM or counter design and capture changing signals. |
+| L32 | M14 | Independent clock-domain capture | Observe source and destination domains with separate ILAs in a dual-clock transfer; correlate events. |
+| L33 | M14 | Netlist-based instrumentation | Insert debug cores after synthesis and check that probe selection and implementation are valid. |
+| L34 | M14 | Block-design debug | Instrument an AXI peripheral in IP Integrator and inspect transactions. |
+| L35 | M14 | Remote hardware debug | Use an authorized remote hardware server session to capture a counter waveform; local simulation/demo if unavailable. |
+| L36 | M14 | Advanced ILA trigger sequence | Capture an ordered sequence of UART or FIFO events using an advanced trigger state machine. |
+| L37 | M14 | Automated debug setup | Create or connect probes and configure a supported debug workflow using Tcl. |
+| L38 | M15 | Project recreation from Tcl | Build an existing RTL project from a clean directory using Tcl project commands. |
+| L39 | M15 | Non-project batch flow | Synthesize and implement a counter through ordered batch commands; save checkpoints and reports. |
+| L40 | M15 | Version-controlled design rebuild | Track RTL, XDC and Tcl in Git; rebuild from a clean checkout without generated artifacts. |
+| L41 | M15 | Report processing with Tcl | Use regular expressions to extract selected fields from generated reports and handle absent values. |
 
 ### Additional exercises and capstone
 
@@ -305,6 +303,6 @@ flowchart TD
 
 ## Course status
 
-**Syllabus drafted.** The 16 modules, 41 mapped lab proposals and supplementary exercises are a planned curriculum. No claim is made that all exercises have been implemented or tested, or that they reproduce the vendor training labs. This is an independent course; Vivado is the tool used for instruction and is not a claim of AMD/Xilinx endorsement or certification.
+**Syllabus drafted.** The 16 modules, 41 planned labs and supplementary exercises form the proposed curriculum. The practical exercises will be implemented and validated progressively. This is an independent course; Vivado is the tool used for instruction and is not a claim of AMD/Xilinx endorsement or certification.
 
 [Back to teaching portfolio](../)
