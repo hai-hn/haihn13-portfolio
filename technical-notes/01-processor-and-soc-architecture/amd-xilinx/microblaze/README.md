@@ -1,35 +1,38 @@
-# MicroBlaze
+# MicroBlaze — FPGA Soft-Core Processor
 
-## Experience
+[Processor and SoC architecture](../../)
 
-Academic research — Spartan-3E, MicroBlaze and uClinux for an embedded IP PBX system.
+## Engineering context
 
-[MicroBlaze Embedded Linux](../../../../projects/01-microblaze-uclinux/) · [Spartan-3E board](../../../../development-boards/spartan3e/)
+Academic research — porting uClinux to a MicroBlaze-based system on Spartan-3E for an embedded IP PBX. The historical project used the original MicroBlaze architecture, not MicroBlaze V.
 
-## System architecture
+[Master's thesis project](../../../../projects/01-microblaze-uclinux/) · [Spartan-3E starter kit](../../../../development-boards/spartan3e/)
 
-![MicroBlaze FPGA-based SoC architecture](microblaze-architecture.svg)
+## Architecture
 
-*Original simplified reference diagram for a modern AXI-based MicroBlaze system, not the verified Spartan-3E thesis design. Specific interfaces and optional IP depend on configuration.*
+<p align="center">
+  <img src="microblaze-architecture.svg" alt="Conceptual MicroBlaze AXI-based architecture" width="650">
+</p>
 
-## Architecture summary
+*Modern AXI-based reference architecture, not a reconstruction of the historical thesis hardware.*
 
-| Component | Function |
-| --- | --- |
-| Soft processor | Configurable CPU synthesized into FPGA resources, unlike a fixed hard processor. |
-| Harvard architecture | Separate instruction and data access paths. |
-| Pipeline and execution | Instruction execution through a configurable pipeline, register file and ALU. |
-| Cache and MMU | Optional memory acceleration and address translation, depending on core configuration. |
-| LMB | Low-latency access to local BRAM through instruction and data interfaces. |
-| AXI | Memory-mapped access to external memory, standard peripherals and custom RTL IP; older systems may use OPB or PLB. |
-| Interrupt and debug | Interrupt handling through an interrupt controller; MDM provides processor debugging. |
-| Embedded software | BSP, memory map, drivers, boot flow and uClinux/Linux integration. |
+| Subsystem | Architecture and engineering relevance |
+|---|---|
+| CPU | Configurable RISC soft processor synthesized into FPGA fabric; separate instruction and data paths. |
+| Execution | Configurable pipeline, register file, ALU and optional arithmetic units. |
+| Local memory | LMB interfaces provide access to local block RAM for code/data. |
+| External memory | AXI memory-mapped interfaces can connect a memory controller and peripherals; older designs may use OPB or PLB. |
+| Cache and memory management | Optional cache and MMU features depend on the selected configuration. |
+| Interrupt / debug | Interrupt controller, processor debug interface and software-visible address map. |
 
-## Historical project
+## Integration considerations
 
-The Spartan-3E/uClinux thesis demonstrates FPGA-based processor-system integration and hardware/software co-design. The original FPGA part, EDK/XPS configuration, OPB/PLB bus selection, memory map, peripheral list and boot medium remain to be confirmed from the original project. The modern AXI diagram above must not be presented as the historical implementation.
+- The original EDK/XPS bus configuration, memory map, boot medium and peripheral list must be confirmed from the thesis archive before publishing implementation details.
+- Hardware platform configuration and embedded software must agree on addresses, interrupt IDs, memory placement and startup code.
+- uClinux targets systems without a conventional virtual-memory MMU; the exact historical kernel configuration remains to be verified.
 
 ## Manufacturer references
 
-- [AMD UG984 — MicroBlaze Processor Reference Guide: Overview](https://docs.amd.com/r/en-US/ug984-vivado-microblaze-ref/Overview?tocId=YtiQvU5Mg_qrVGFKdbbySw)
+- [AMD UG984 — MicroBlaze Processor Reference Guide](https://docs.amd.com/r/en-US/ug984-vivado-microblaze-ref/Overview)
 - [AMD UG984 — MicroBlaze I/O Overview](https://docs.amd.com/r/en-US/ug984-vivado-microblaze-ref/MicroBlaze-I/O-Overview)
+
