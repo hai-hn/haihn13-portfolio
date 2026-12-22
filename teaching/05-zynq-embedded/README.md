@@ -265,7 +265,9 @@ The 40 planned exercises progress from architecture analysis and platform creati
 
 ## Hardware and software development flow
 
-![Zynq hardware and software development flow](images/zynq-hardware-software-flow.svg)
+<p align="center">
+  <img src="images/zynq-hardware-software-flow.svg" alt="Zynq hardware and software development flow" width="650">
+</p>
 
 XSA is a hardware handoff artifact, not a BSP. The software platform and domain generate or configure the appropriate software support for the target processor and execution environment.
 
