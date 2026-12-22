@@ -24,9 +24,9 @@ I teach digital design and semiconductor IC design through hands-on FPGA project
 
 The catalog below contains **15 Vietnamese course outlines** based on AMD/Xilinx training materials. The source outlines list **32 instructor-led days, 299 lectures, and 130 labs**. Additional exercises in this portfolio are counted separately. Some original materials on Drive may require access.
 
-### [01 · Verilog Basic](01-verilog-basic/)
+### [01 · Verilog HDL – Digital Design and FPGA Fundamentals](01-verilog-hdl-digital-design/)
 
-[Verilog Quick Reference](01-verilog-basic/VerilogQuickRef.pdf) · [Digital design and Verilog books](01-verilog-basic/)
+[View the 10-module course outline](01-verilog-hdl-digital-design/) · [Verilog Quick Reference](01-verilog-hdl-digital-design/Books/VerilogQuickRef.pdf) · [Reference books](01-verilog-hdl-digital-design/Books/)
 
 ### [02 · RTL design and verification](02-rtl-verification/)
 
