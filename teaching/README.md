@@ -22,7 +22,7 @@ I teach digital design and semiconductor IC design through hands-on FPGA project
 
 ## FPGA and SoC curriculum
 
-The catalog includes proposed course syllabi alongside **15 Vietnamese course outlines** based on AMD/Xilinx training materials. The source outlines list **32 instructor-led days, 299 lectures, and 130 labs**. Additional exercises in this portfolio are counted separately. Some original materials on Drive may require access.
+The catalog includes independently developed course syllabi alongside 11 remaining Vietnamese reference course summaries based on AMD/Xilinx training materials. Some reference materials on Drive may require access.
 
 ### [01 · Verilog HDL – Digital Design and FPGA Fundamentals](01-verilog-hdl-digital-design/)
 
@@ -39,14 +39,9 @@ The catalog includes proposed course syllabi alongside **15 Vietnamese course ou
 
 [View the 12-module course outline](03-systemverilog-functional-verification/) · [Reference book](03-systemverilog-functional-verification/SystemVerilog%20for%20Verification.pdf) · [Functional coverage exercise](03-systemverilog-functional-verification/#existing-classroom-exercise-functional-coverage)
 
-### [04 · Vivado Design Suite](04-vivado-design-suite/)
+### [04 · Vivado Design Suite – FPGA Implementation and Timing Closure](04-vivado-design-suite/)
 
-| Course | AMD code | Days | Lectures | Lab |
-|---|---|---:|---:|---:|
-| [Designing FPGAs Using the Vivado Design Suite 1](04-vivado-design-suite/03-designing-fpgas-using-the-vivado-design-suite-1/) | FPGA-VDES1 | 2 | 26 | 10 |
-| [Designing FPGAs Using the Vivado Design Suite 2](04-vivado-design-suite/04-designing-fpgas-using-the-vivado-design-suite-2/) | FPGA-VDES2 | 2 | 25 | 9 |
-| [Designing FPGAs Using the Vivado Design Suite 3](04-vivado-design-suite/05-designing-fpgas-using-the-vivado-design-suite-3/) | FPGA-VDES3 | 2 | 22 | 12 |
-| [Designing FPGAs Using the Vivado Design Suite 4](04-vivado-design-suite/06-designing-fpgas-using-the-vivado-design-suite-4/) | FPGA-VDES4 | 2 | 26 | 10 |
+[View the 12-module course outline](04-vivado-design-suite/) · FPGA implementation, XDC, STA, timing closure, IP integration, Tcl and hardware debugging.
 
 ### [05 · Zynq system integration](05-zynq-embedded/)
 
