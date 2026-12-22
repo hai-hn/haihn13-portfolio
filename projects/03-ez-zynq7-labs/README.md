@@ -10,21 +10,9 @@
 
 ## Proposed demonstration
 
-```mermaid
-flowchart TD
-    A["Cortex-A9 · Vitis application"] -->|AXI4-Lite| B["Pattern control registers"]
-    B -->|Request and stable data| C["Clock crossing handshake"]
-    C --> D["Pending pattern"]
-    E["Pixel timing"] -->|Frame start| F["Active pattern register"]
-    D --> F
-    F --> G["Color bar generator"]
-    E -->|Coordinates and video enable| G
-    G --> H["Board-specific video output"]
-    H --> I["HDMI display"]
-    D -.-> J["ILA · pixel clock"]
-    F -.-> J
-    E -.-> J
-```
+<p align="center">
+  <a href="images/hdmi-pattern-control.svg"><img src="images/hdmi-pattern-control.svg" alt="AXI4-Lite and CDC frame-synchronous HDMI pattern control with ILA probes" width="620"></a>
+</p>
 
 Start with a generated pattern so the first display test has no DDR or DMA dependency. The processor writes a pattern ID. The pixel logic holds the request until the next frame boundary. A mid-frame write should leave every remaining pixel of the current frame unchanged.
 
