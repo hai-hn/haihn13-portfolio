@@ -22,7 +22,7 @@ I teach digital design and semiconductor IC design through hands-on FPGA project
 
 ## FPGA and SoC curriculum
 
-The catalog includes independently developed course syllabi alongside 3 remaining Vietnamese reference course summaries based on AMD/Xilinx training materials. Some reference materials on Drive may require access.
+The curriculum contains independently developed course syllabi spanning RTL design, functional verification, FPGA implementation, SoC integration, embedded Linux, hardware acceleration and edge AI. The planned labs and projects will be developed and validated progressively.
 
 ### [01 · Verilog HDL – Digital Design and FPGA Fundamentals](01-verilog-hdl-digital-design/)
 
@@ -44,10 +44,6 @@ The catalog includes independently developed course syllabi alongside 3 remainin
 
 [View the 16-module course outline](06-linux-acceleration/) · 42 planned labs covering Linux images, Yocto, board support, device tree, drivers, DMA, HLS, Vitis acceleration, XRT and performance profiling.
 
-### [07 · Video and Edge AI](07-video-edge-ai/)
+### [07 · FPGA Video Processing and Edge AI Systems](07-video-edge-ai/)
 
-| Course | AMD code | Days | Lectures | Lab |
-|---|---|---:|---:|---:|
-| [Developing Multimedia Solutions Using a Hardened VCU/VDU](07-video-edge-ai/13-developing-multimedia-solutions-using-a-hardened-vcu-vdu/) | EMBD-MMEDIA | 2 | 13 | 5 |
-| [Developing AI Inference Solutions with the Vitis AI Platform](07-video-edge-ai/14-developing-ai-inference-solutions-with-the-vitis-ai-platform/) | AI-INFER | 2 | 10 | 5 |
-| [Using Vision-based Applications with the Kria KV260 Vision AI Starter Kit & System-on-Module](07-video-edge-ai/15-using-vision-based-applications-with-the-kria-kv260-vision-ai-starter-kit-system-on-module/) | SOM-VISION | 2 | 8 | 4 |
+[View the 16-module course outline](07-video-edge-ai/) · 40 planned labs covering camera interfaces, FPGA image processing, display, codecs, Linux multimedia, GStreamer, quantization, DPU inference and Kria KV260.
