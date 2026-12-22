@@ -4,20 +4,9 @@
 
 The Lab 2 solution targets XC3S500E-FG320-4. The EDK 8.1.01 hardware description selects MicroBlaze 4.00.a with debug enabled and the FPU disabled. The software specification selects the standalone BSP and RS232_DCE for standard input and output.
 
-```mermaid
-flowchart TD
-    CPU[MicroBlaze 4.00.a] -->|ILMB| I[Instruction BRAM controller]
-    CPU -->|DLMB| D[Data BRAM controller]
-    I --> B[Shared 32 KiB BRAM]
-    D --> B
-    CPU -->|IOPB and DOPB| O[OPB v2.0]
-    O --> P[UARTLite and GPIO]
-    O --> T[Timers and interrupt controller]
-    O --> L[LCD controller]
-    O --> M[Custom memory controller]
-    M --> RAM[mem_block]
-    O --> DBG[Debug module]
-```
+<p align="center">
+  <img src="microblaze-workshop-hardware.svg" alt="MicroBlaze workshop Lab 2 hardware architecture using LMB and OPB" width="650">
+</p>
 
 ## Address map
 
