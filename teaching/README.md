@@ -34,19 +34,19 @@ The catalog includes proposed course syllabi alongside **15 Vietnamese course ou
 |---|---|---:|---:|---:|
 | [Designing with Verilog](02-rtl-verification/01-designing-with-verilog/) | LANG-VERILOG | 3 | 35 | 9 |
 | [Verification with SystemVerilog](02-rtl-verification/02-verification-with-systemverilog/) | LANG-SVVER | 2 | 10 | 6 |
-| [Designing FPGAs Using the Vivado Design Suite 1](02-rtl-verification/03-designing-fpgas-using-the-vivado-design-suite-1/) | FPGA-VDES1 | 2 | 26 | 10 |
 
 ### [03 · SystemVerilog for Functional Verification](03-systemverilog-functional-verification/)
 
 [View the 12-module course outline](03-systemverilog-functional-verification/) · [Reference book](03-systemverilog-functional-verification/SystemVerilog%20for%20Verification.pdf) · [Functional coverage exercise](03-systemverilog-functional-verification/#existing-classroom-exercise-functional-coverage)
 
-### [04 · FPGA design with Vivado](04-vivado-design/)
+### [04 · Vivado Design Suite](04-vivado-design-suite/)
 
 | Course | AMD code | Days | Lectures | Lab |
 |---|---|---:|---:|---:|
-| [Designing FPGAs Using the Vivado Design Suite 2](04-vivado-design/04-designing-fpgas-using-the-vivado-design-suite-2/) | FPGA-VDES2 | 2 | 25 | 9 |
-| [Designing FPGAs Using the Vivado Design Suite 3](04-vivado-design/05-designing-fpgas-using-the-vivado-design-suite-3/) | FPGA-VDES3 | 2 | 22 | 12 |
-| [Designing FPGAs Using the Vivado Design Suite 4](04-vivado-design/06-designing-fpgas-using-the-vivado-design-suite-4/) | FPGA-VDES4 | 2 | 26 | 10 |
+| [Designing FPGAs Using the Vivado Design Suite 1](04-vivado-design-suite/03-designing-fpgas-using-the-vivado-design-suite-1/) | FPGA-VDES1 | 2 | 26 | 10 |
+| [Designing FPGAs Using the Vivado Design Suite 2](04-vivado-design-suite/04-designing-fpgas-using-the-vivado-design-suite-2/) | FPGA-VDES2 | 2 | 25 | 9 |
+| [Designing FPGAs Using the Vivado Design Suite 3](04-vivado-design-suite/05-designing-fpgas-using-the-vivado-design-suite-3/) | FPGA-VDES3 | 2 | 22 | 12 |
+| [Designing FPGAs Using the Vivado Design Suite 4](04-vivado-design-suite/06-designing-fpgas-using-the-vivado-design-suite-4/) | FPGA-VDES4 | 2 | 26 | 10 |
 
 ### [05 · Zynq system integration](05-zynq-embedded/)
 

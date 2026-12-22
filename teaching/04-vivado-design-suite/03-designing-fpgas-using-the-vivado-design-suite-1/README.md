@@ -1,6 +1,6 @@
 # Designing FPGAs Using the Vivado Design Suite 1
 
-[Teaching](../../) · [RTL và kiểm chứng](../)
+[Teaching](../../) · [Vivado Design Suite](../)
 
 ## Vivado 1 · Từ RTL đến FPGA
 
