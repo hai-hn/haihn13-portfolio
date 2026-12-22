@@ -20,17 +20,7 @@ I built the PBX firmware from **Astfin2 0.4.0**. The [build and driver walkthrou
 
 ## How a call moves through the system
 
-```mermaid
-flowchart TB
-    phone["8 analog telephone lines"] <--> slic["4 × Si32260 dual FXS modules"]
-    slic <-->|PCM / TDM| sport["Blackfin SPORT"]
-    sport <-->|RX and TX DMA| ram["Audio buffers in RAM"]
-    ram <--> drv["uClinux telephony driver"]
-    slic <-->|Registers and line events| ctrl["SLIC control and module selection"]
-    ctrl <--> drv
-    drv <--> ast["Asterisk"]
-    ast <-->|SIP and RTP| net["VoIP network via Ethernet"]
-```
+[![Blackfin IP PBX bidirectional voice and SLIC control paths](images/blackfin-pbx-call-flow.png)](images/blackfin-pbx-call-flow.png)
 
 **Voice path.** Each Si32260 converts analog speech to PCM samples. SPORT receives the shared TDM stream and DMA moves samples into memory. The transmit path carries playback samples back to the corresponding telephone line.
 
