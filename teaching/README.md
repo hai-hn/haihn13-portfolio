@@ -22,18 +22,11 @@ I teach digital design and semiconductor IC design through hands-on FPGA project
 
 ## FPGA and SoC curriculum
 
-The catalog includes independently developed course syllabi alongside 11 remaining Vietnamese reference course summaries based on AMD/Xilinx training materials. Some reference materials on Drive may require access.
+The catalog includes independently developed course syllabi alongside 9 remaining Vietnamese reference course summaries based on AMD/Xilinx training materials. Some reference materials on Drive may require access.
 
 ### [01 · Verilog HDL – Digital Design and FPGA Fundamentals](01-verilog-hdl-digital-design/)
 
 [View the 10-module course outline](01-verilog-hdl-digital-design/) · [Verilog Quick Reference](01-verilog-hdl-digital-design/Books/VerilogQuickRef.pdf) · [Reference books](01-verilog-hdl-digital-design/Books/)
-
-### [02 · RTL design and verification](02-rtl-verification/)
-
-| Course | AMD code | Days | Lectures | Lab |
-|---|---|---:|---:|---:|
-| [Designing with Verilog](02-rtl-verification/01-designing-with-verilog/) | LANG-VERILOG | 3 | 35 | 9 |
-| [Verification with SystemVerilog](02-rtl-verification/02-verification-with-systemverilog/) | LANG-SVVER | 2 | 10 | 6 |
 
 ### [03 · SystemVerilog for Functional Verification](03-systemverilog-functional-verification/)
 
