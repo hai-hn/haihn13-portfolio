@@ -124,15 +124,21 @@ The diagram is conceptual. Port names, interconnect behavior and coherency mecha
 - M9L8 — DMA buffers, alignment, cache clean/invalidate and memory barriers
 - M9L9 — Measuring throughput, latency and DDR contention
 
-### Module 10 — Soft-Core Processor Systems (10 hours)
-- M10L1 — MicroBlaze soft-processor architecture and configurations
+### Module 10 — Soft-Core Processor Systems — MicroBlaze and MicroBlaze V (10 hours)
+- M10L1 — Classic MicroBlaze architecture and processor configurations
 - M10L2 — Local memory, block RAM, cache and AXI peripherals
-- M10L3 — MicroBlaze V and RISC-V software-toolchain concepts
-- M10L4 — Comparison of classical MicroBlaze, MicroBlaze V and PicoRV32
-- M10L5 — Building a PL processor subsystem and memory map
-- M10L6 — Executable loading, debugger connection and processor bring-up
-- M10L7 — Standalone versus OS-capable processor configuration
-- M10L8 — Choosing hard processors versus soft cores
+- M10L3 — MicroBlaze V: RISC-V ISA, RV32/RV64 configurations and optional extensions
+- M10L4 — Classic MicroBlaze, MicroBlaze V and PicoRV32: ISA, tools, resources and software portability
+- M10L5 — Vivado MicroBlaze V subsystem: BRAM, AXI peripherals, interrupts and address map
+- M10L6 — Vitis RISC-V standalone application, BSP, JTAG/debug and processor bring-up
+- M10L7 — MicroBlaze V privilege modes, cache and optional MMU; standalone, RTOS and Linux-capable configurations
+- M10L8 — Arm PS plus MicroBlaze V in PL: heterogeneous processing, optional shared registers/mailbox and synchronization
+
+<p align="center">
+  <img src="images/zynq-microblaze-v-architecture.svg" alt="Conceptual Zynq processing system with MicroBlaze V RISC-V soft processor in programmable logic" width="650">
+</p>
+
+MicroBlaze V implements the RISC-V ISA in programmable logic; the Arm processing system remains a separate hard processor subsystem. The diagram shows a proposed standalone PL processor with local memory and AXI peripherals, plus an optional communication interface to the PS. Tool, device and configuration support must be checked before implementation. See [AMD MicroBlaze V Processor Reference Guide (UG1629)](https://docs.amd.com/r/en-US/ug1629-microblaze-v-user-guide).
 
 ### Module 11 — Vitis Embedded Software Development and BSP (10 hours)
 - M11L1 — Hardware XSA, Vitis platform, software domains and applications
@@ -189,7 +195,7 @@ The diagram is conceptual. Port names, interconnect behavior and coherency mecha
 - M16L1 — AXI4-Lite register-mapped GPIO/PWM subsystem
 - M16L2 — Interrupt-driven UART or I2C peripheral system
 - M16L3 — DDR-to-PL streaming datapath and DMA loopback
-- M16L4 — MicroBlaze or RISC-V processor subsystem
+- M16L4 — MicroBlaze V RISC-V or classic MicroBlaze processor subsystem
 - M16L5 — Frame-buffer/HDMI pipeline where supported
 - M16L6 — Compact voice PCM/TDM data-path demonstrator (optional)
 - M16L7 — SoC integration capstone, validation and technical documentation
@@ -207,7 +213,7 @@ The diagram is conceptual. Port names, interconnect behavior and coherency mecha
 | 7. Vivado Embedded Hardware Design and Handoff | 3 h | 9 h | 12 h |
 | 8. Custom AXI IP Design and Functional Verification | 4 h | 10 h | 14 h |
 | 9. Memory Architecture, DMA and Data Movement | 4 h | 10 h | 14 h |
-| 10. Soft-Core Processor Systems | 3 h | 7 h | 10 h |
+| 10. Soft-Core Processor Systems — MicroBlaze and MicroBlaze V | 3 h | 7 h | 10 h |
 | 11. Vitis Embedded Software Development and BSP | 3 h | 7 h | 10 h |
 | 12. Bare-Metal Software and Peripheral Drivers | 3 h | 9 h | 12 h |
 | 13. Boot Architecture and System Bring-Up | 3 h | 7 h | 10 h |
@@ -244,7 +250,7 @@ The 40 planned exercises progress from architecture analysis and platform creati
 | L20 | M9 | DMA cache coherency | Compare correct buffer cache maintenance with a controlled stale-data test; document coherent/non-coherent assumptions. |
 | L21 | M9 | Scatter-gather and throughput | Where supported, compare simple and descriptor-based DMA, transfer lengths and interrupt overhead. |
 | L22 | M10 | MicroBlaze in PL | Construct a BRAM-based processor system with AXI GPIO/UART and run a standalone application. |
-| L23 | M10 | MicroBlaze V or RISC-V subsystem | Build a supported soft-core system or simulate PicoRV32; compare development and resource trade-offs. |
+| L23 | M10 | MicroBlaze V RISC-V subsystem | Configure a supported MicroBlaze V core with local BRAM, AXI UART/GPIO and optional interrupt controller; build a standalone RISC-V application in Vitis, validate execution and compare timing/utilization with classic MicroBlaze. Use a documented simulation alternative if the target is unsupported. |
 | L24 | M11 | Vitis platform and BSP | Import hardware XSA, select a processor/domain, generate software support and run Hello World. |
 | L25 | M11 | Platform update workflow | Modify hardware address or peripheral configuration, export updated XSA and regenerate the software platform. |
 | L26 | M11 | Linker and memory regions | Place selected code/data in valid memory regions and inspect ELF sections and map files. |
@@ -286,7 +292,7 @@ Check tool versions, IP availability, board pinout and device support before eac
 
 - **Register-mapped peripheral controller:** GPIO, PWM, UART, SPI or I2C with AXI control and interrupt-driven C software.
 - **Streaming data acquisition:** PL FIFO and AXI DMA with DDR buffers, correctness tests and measured throughput.
-- **MicroBlaze or RISC-V subsystem:** Soft processor, BRAM, AXI peripherals and standalone firmware.
+- **RISC-V embedded system on Zynq-7000 (planned):** Implement MicroBlaze V in the PL of a supported EZ-ZYNQ7 configuration with BRAM, AXI UART/GPIO, timer and standalone RISC-V firmware. Extend with PS/PL mailbox communication where feasible; compare resource utilization, execution and debugging with classic MicroBlaze. Linux bring-up is an optional advanced extension requiring an appropriate MMU configuration, memory and supported software stack.
 - **Image/display pipeline:** Frame-buffer and HDMI output using a compatible board, with optional DMA/VDMA.
 - **Voice data-path integration:** Optional PCM/TDM buffering, SPI control and DDR data movement demonstrator inspired by modular embedded PBX architecture; not a claim of a completed Zynq PBX product.
 

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="492" viewBox="0 0 1000 410" role="img" aria-labelledby="title desc">
+<title id="title">Zynq ARM processing system with MicroBlaze V in programmable logic</title><desc id="desc">Proposed Zynq-7000 system with Arm PS, a separate MicroBlaze V soft core, dedicated local BRAM, and AXI peripherals. Optional communication is through an explicitly designed mailbox or register interface.</desc>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6Z" fill="#2563eb"/></marker><marker id="g" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6Z" fill="#059669"/></marker></defs>
+<rect width="1000" height="410" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<g fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"><rect x="15" y="44" width="340" height="340"/><rect x="405" y="44" width="580" height="340"/></g>
+<g font-size="16" font-weight="bold" fill="#334155"><text x="15" y="31">PROCESSING SYSTEM (PS)</text><text x="405" y="31">PROGRAMMABLE LOGIC (PL)</text></g>
+<g fill="none" stroke="#2563eb" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"><path d="M185 135 V231"/><path d="M325 262 H425"/><path d="M575 262 H635"/><path d="M740 135 V231"/><path d="M835 105 H855"/><path d="M695 292 V329"/><path d="M785 292 V329"/><path d="M875 292 V329"/></g>
+<g fill="#fff" stroke="#64748b" stroke-width="1.4">
+<rect x="45" y="75" width="280" height="60"/><rect x="45" y="231" width="280" height="61"/>
+<rect x="425" y="231" width="150" height="61"/><rect x="635" y="231" width="320" height="61"/>
+<rect x="645" y="75" width="190" height="60" fill="#eff6ff" stroke="#2563eb" stroke-width="1.7"/><rect x="855" y="75" width="100" height="60"/>
+<rect x="655" y="329" width="80" height="38"/><rect x="745" y="329" width="80" height="38"/><rect x="835" y="329" width="80" height="38"/>
+</g>
+<g font-size="15" text-anchor="middle" fill="#1e293b">
+<text x="185" y="100">Arm Cortex-A9<tspan x="185" dy="18">Hard processor</tspan></text>
+<text x="185" y="257">PS-to-PL AXI port<tspan x="185" dy="18">Control access</tspan></text>
+<text x="500" y="257">Mailbox / registers<tspan x="500" dy="18">Optional</tspan></text>
+<text x="795" y="267">PL AXI interconnect</text>
+<text x="740" y="99" font-weight="bold">MicroBlaze V<tspan x="740" dy="18" font-weight="normal">RISC-V soft-core</tspan></text>
+<text x="905" y="100">Local<tspan x="905" dy="18">BRAM</tspan></text>
+<text x="695" y="353">UART</text><text x="785" y="353">GPIO</text><text x="875" y="353">Timer</text>
+</g>
+<text x="371" y="183" font-size="12" fill="#475569" text-anchor="middle">Optional PS/PL communication</text>
+</g></svg>
