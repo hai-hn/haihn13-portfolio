@@ -16,13 +16,13 @@ I teach digital design and semiconductor IC design through hands-on FPGA project
 
 **Can a test visit every state and still miss a transition?** Compare `0 → 1 → 2` with `0 → 2 → 1`. Both sequences hit the same three state values. Only the second hits the direct transition `0 → 2`. In the exercise, students predict the hits, define separate state and transition bins, and compare the coverage reports.
 
-[Open the SystemVerilog exercise](03-systemverilog/) · [See the ChipLab simulation workflow](../projects/05-chiplab-ide/)
+[Open the SystemVerilog exercise](03-systemverilog-functional-verification/#existing-classroom-exercise-functional-coverage) · [See the ChipLab simulation workflow](../projects/05-chiplab-ide/)
 
-[![ChipLab waveform comparing two sequences of the same three state values](../projects/05-chiplab-ide/images/wave.png)](03-systemverilog/)
+[![ChipLab waveform comparing two sequences of the same three state values](../projects/05-chiplab-ide/images/wave.png)](03-systemverilog-functional-verification/)
 
 ## FPGA and SoC curriculum
 
-The catalog below contains **15 Vietnamese course outlines** based on AMD/Xilinx training materials. The source outlines list **32 instructor-led days, 299 lectures, and 130 labs**. Additional exercises in this portfolio are counted separately. Some original materials on Drive may require access.
+The catalog includes proposed course syllabi alongside **15 Vietnamese course outlines** based on AMD/Xilinx training materials. The source outlines list **32 instructor-led days, 299 lectures, and 130 labs**. Additional exercises in this portfolio are counted separately. Some original materials on Drive may require access.
 
 ### [01 · Verilog HDL – Digital Design and FPGA Fundamentals](01-verilog-hdl-digital-design/)
 
@@ -36,9 +36,9 @@ The catalog below contains **15 Vietnamese course outlines** based on AMD/Xilinx
 | [Verification with SystemVerilog](02-rtl-verification/02-verification-with-systemverilog/) | LANG-SVVER | 2 | 10 | 6 |
 | [Designing FPGAs Using the Vivado Design Suite 1](02-rtl-verification/03-designing-fpgas-using-the-vivado-design-suite-1/) | FPGA-VDES1 | 2 | 26 | 10 |
 
-### [03 · SystemVerilog](03-systemverilog/)
+### [03 · SystemVerilog for Functional Verification](03-systemverilog-functional-verification/)
 
-[SystemVerilog for Verification](03-systemverilog/SystemVerilog%20for%20Verification.pdf) · [Functional coverage exercise](03-systemverilog/)
+[View the 12-module course outline](03-systemverilog-functional-verification/) · [Reference book](03-systemverilog-functional-verification/SystemVerilog%20for%20Verification.pdf) · [Functional coverage exercise](03-systemverilog-functional-verification/#existing-classroom-exercise-functional-coverage)
 
 ### [04 · FPGA design with Vivado](04-vivado-design/)
 
