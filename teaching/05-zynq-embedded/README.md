@@ -263,21 +263,7 @@ The 40 planned exercises progress from architecture analysis and platform creati
 
 ## Hardware and software development flow
 
-```mermaid
-flowchart TD
-    R["Requirements and PS/PL partitioning"] --> HW["Vivado: PS configuration, AXI, custom RTL"]
-    HW --> VER["RTL / protocol verification"]
-    VER --> IMP["Synthesis, implementation and bitstream"]
-    IMP --> XSA["Export hardware platform: XSA"]
-    XSA --> PLAT["Vitis: platform and processor domain"]
-    PLAT --> BSP["Generate / configure BSP"]
-    BSP --> APP["Build C/C++ application: ELF"]
-    APP --> RUN["JTAG run or supported boot image"]
-    XSA --> LIN["Linux hardware description / system integration"]
-    LIN --> RUN
-    RUN --> TEST["Hardware/software validation, ILA and profiling"]
-    TEST --> DOC["Document results and release artifacts"]
-```
+![Zynq hardware and software development flow](images/zynq-hardware-software-flow.svg)
 
 XSA is a hardware handoff artifact, not a BSP. The software platform and domain generate or configure the appropriate software support for the target processor and execution environment.
 

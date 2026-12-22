@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1000 550" role="img" aria-labelledby="title desc">
+<title id="title">Zynq hardware and software development flow</title>
+<desc id="desc">Three horizontal bands show hardware design from requirements to exported XSA, software development using Vitis and BSP or Linux system integration, and deployment, validation and release. All arrows use orthogonal routing outside the boxes.</desc>
+<defs>
+<marker id="blue" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#2563eb"/></marker>
+<marker id="green" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#059669"/></marker>
+<marker id="gray" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#475569"/></marker>
+</defs>
+<rect width="1000" height="550" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="12" y="12" width="976" height="152" fill="#f8fafc" stroke="#334155" stroke-width="1.4"/><rect x="12" y="12" width="360" height="30" fill="#334155"/><text x="27" y="32" font-size="13" font-weight="bold" fill="#fff">HARDWARE DESIGN — VIVADO</text>
+<rect x="12" y="174" width="976" height="224" fill="#f8fafc" stroke="#334155" stroke-width="1.4"/><rect x="12" y="174" width="360" height="30" fill="#334155"/><text x="27" y="194" font-size="13" font-weight="bold" fill="#fff">SOFTWARE PLATFORM — VITIS / LINUX</text>
+<rect x="12" y="410" width="976" height="128" fill="#f8fafc" stroke="#334155" stroke-width="1.4"/><rect x="12" y="410" width="360" height="30" fill="#334155"/><text x="27" y="430" font-size="13" font-weight="bold" fill="#fff">SYSTEM BRING-UP, VALIDATION AND RELEASE</text>
+<g fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#blue)">
+<path d="M198 102 H223"/><path d="M391 102 H416"/><path d="M584 102 H609"/><path d="M777 102 H802"/>
+<path d="M886 140 V217"/>
+</g>
+<g fill="none" stroke="#059669" stroke-width="2" marker-end="url(#green)">
+<path d="M802 248 H777"/><path d="M609 248 H584"/>
+<path d="M886 207 H978 V337 H777"/>
+</g>
+<circle cx="886" cy="207" r="3" fill="#2563eb"/>
+<g fill="none" stroke="#059669" stroke-width="2">
+<path d="M416 248 H335 V337"/>
+<path d="M609 337 H335"/>
+<path d="M335 337 V402 H388 V448 H155 V456" marker-end="url(#green)"/>
+</g>
+<circle cx="335" cy="337" r="3" fill="#059669"/>
+<g fill="none" stroke="#475569" stroke-width="2" marker-end="url(#gray)">
+<path d="M280 488 H375"/><path d="M625 488 H720"/>
+</g>
+<rect x="30" y="64" width="168" height="76" fill="#fff" stroke="#64748b" stroke-width="1.3"/><text x="114" y="96" fill="#1e293b" text-anchor="middle" font-size="12" font-weight="500">Requirements<tspan x="114" dy="17">PS/PL partitioning</tspan></text>
+<rect x="223" y="64" width="168" height="76" fill="#fff" stroke="#64748b" stroke-width="1.3"/><text x="307" y="96" fill="#1e293b" text-anchor="middle" font-size="12" font-weight="500">Vivado hardware<tspan x="307" dy="17">PS, AXI, custom RTL</tspan></text>
+<rect x="416" y="64" width="168" height="76" fill="#fff" stroke="#64748b" stroke-width="1.3"/><text x="500" y="96" fill="#1e293b" text-anchor="middle" font-size="12" font-weight="500">RTL / protocol<tspan x="500" dy="17">verification</tspan></text>
+<rect x="609" y="64" width="168" height="76" fill="#fff" stroke="#64748b" stroke-width="1.3"/><text x="693" y="96" fill="#1e293b" text-anchor="middle" font-size="12" font-weight="500">Synthesis, implementation<tspan x="693" dy="17">and bitstream</tspan></text>
+<rect x="802" y="64" width="168" height="76" fill="#eff6ff" stroke="#2563eb" stroke-width="1.7"/><text x="886" y="96" fill="#1e293b" text-anchor="middle" font-size="12" font-weight="bold">Export hardware<tspan x="886" dy="17">platform (XSA)</tspan></text>
+<rect x="802" y="217" width="168" height="62" fill="#fff" stroke="#64748b" stroke-width="1.3"/><text x="886" y="242" fill="#1e293b" text-anchor="middle" font-size="12" font-weight="500">Vitis platform<tspan x="886" dy="17">and processor domain</tspan></text>
+<rect x="609" y="217" width="168" height="62" fill="#fff" stroke="#64748b" stroke-width="1.3"/><text x="693" y="242" fill="#1e293b" text-anchor="middle" font-size="12" font-weight="500">Generate /<tspan x="693" dy="17">configure BSP</tspan></text>
+<rect x="416" y="217" width="168" height="62" fill="#fff" stroke="#64748b" stroke-width="1.3"/><text x="500" y="242" fill="#1e293b" text-anchor="middle" font-size="12" font-weight="500">Build C/C++<tspan x="500" dy="17">application (ELF)</tspan></text>
+<rect x="609" y="306" width="168" height="62" fill="#fff" stroke="#64748b" stroke-width="1.3"/><text x="693" y="331" fill="#1e293b" text-anchor="middle" font-size="12" font-weight="500">Linux hardware description<tspan x="693" dy="17">and system integration</tspan></text>
+<rect x="30" y="456" width="250" height="64" fill="#fff" stroke="#64748b" stroke-width="1.3"/><text x="155" y="482" fill="#1e293b" text-anchor="middle" font-size="13" font-weight="500">JTAG run or<tspan x="155" dy="17">supported boot image</tspan></text>
+<rect x="375" y="456" width="250" height="64" fill="#fff" stroke="#64748b" stroke-width="1.3"/><text x="500" y="482" fill="#1e293b" text-anchor="middle" font-size="13" font-weight="500">Hardware/software validation<tspan x="500" dy="17">ILA and profiling</tspan></text>
+<rect x="720" y="456" width="250" height="64" fill="#fff" stroke="#64748b" stroke-width="1.3"/><text x="845" y="482" fill="#1e293b" text-anchor="middle" font-size="13" font-weight="500">Document results<tspan x="845" dy="17">and release artifacts</tspan></text>
+<g fill="#475569" font-size="11">
+<text x="584" y="211" text-anchor="end">Standalone / bare-metal path</text>
+<text x="795" y="321">Linux path</text>
+</g>
+</g>
+</svg>
