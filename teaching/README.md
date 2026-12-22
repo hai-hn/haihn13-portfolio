@@ -41,7 +41,7 @@ The catalog includes independently developed course syllabi alongside 11 remaini
 
 ### [04 · Vivado Design Suite – FPGA Implementation and Timing Closure](04-vivado-design-suite/)
 
-[View the 12-module course outline](04-vivado-design-suite/) · FPGA implementation, XDC, STA, timing closure, IP integration, Tcl and hardware debugging.
+[View the 16-module course outline](04-vivado-design-suite/) · 41 mapped lab proposals covering FPGA implementation, XDC, STA, timing closure, power, advanced implementation, IP integration, Tcl and debugging.
 
 ### [05 · Zynq system integration](05-zynq-embedded/)
 
