@@ -25,26 +25,7 @@ The course emphasizes Zynq-7000 and Zynq UltraScale+ MPSoC, with soft-core proce
 
 ## PS/PL integration architecture
 
-```mermaid
-flowchart LR
-    subgraph PS["Processing System (PS)"]
-        CPU["Arm CPU / caches"] --> IC["PS interconnect"]
-        IC --> DDR["DDR controller and memory"]
-        IC --> P["PS peripherals"]
-        GIC["Interrupt controller"] --> CPU
-    end
-    subgraph PL["Programmable Logic (PL)"]
-        CTRL["AXI4-Lite register interface"] --> IP["Custom RTL / accelerator"]
-        DMA["AXI DMA"] --> STR["AXI-Stream FIFO / datapath"]
-        STR --> DMA
-        CTRL --> DMA
-        IP --> IRQ["Interrupt status"]
-        DMA --> IRQ
-    end
-    IC -->|"PS-to-PL control port"| CTRL
-    DMA <-->|"PL-to-PS high-performance memory port"| IC
-    IRQ --> GIC
-```
+![Zynq SoC PS/PL integration architecture](images/zynq-ps-pl-architecture.svg)
 
 The diagram is conceptual. Port names, interconnect behavior and coherency mechanisms differ across device families.
 
