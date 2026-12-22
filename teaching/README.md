@@ -22,7 +22,7 @@ I teach digital design and semiconductor IC design through hands-on FPGA project
 
 ## FPGA and SoC curriculum
 
-The catalog includes independently developed course syllabi alongside 6 remaining Vietnamese reference course summaries based on AMD/Xilinx training materials. Some reference materials on Drive may require access.
+The catalog includes independently developed course syllabi alongside 3 remaining Vietnamese reference course summaries based on AMD/Xilinx training materials. Some reference materials on Drive may require access.
 
 ### [01 · Verilog HDL – Digital Design and FPGA Fundamentals](01-verilog-hdl-digital-design/)
 
@@ -40,13 +40,9 @@ The catalog includes independently developed course syllabi alongside 6 remainin
 
 [View the 16-module course outline](05-zynq-embedded/) · 40 planned labs covering PS/PL integration, AXI, interrupts, DMA, Vitis, BSP, boot and system-level debugging.
 
-### [06 · Embedded Linux and hardware acceleration](06-linux-acceleration/)
+### [06 · Embedded Linux and FPGA Hardware Acceleration](06-linux-acceleration/)
 
-| Course | AMD code | Days | Lectures | Lab |
-|---|---|---:|---:|---:|
-| [Embedded Linux Development Using Yocto](06-linux-acceleration/10-embedded-linux-development-using-yocto/) | EMBD-YOCTO | 1 | 9 | 3 |
-| [High-Level Synthesis with the Vitis Unified IDE](06-linux-acceleration/11-high-level-synthesis-with-the-vitis-unified-ide/) | DSP-HLS | 2 | 23 | 13 |
-| [Accelerating Applications with the Vitis Unified Software Environment](06-linux-acceleration/12-accelerating-applications-with-the-vitis-unified-software-environment/) | AI-ACCEL | 3 | 24 | 12 |
+[View the 16-module course outline](06-linux-acceleration/) · 42 planned labs covering Linux images, Yocto, board support, device tree, drivers, DMA, HLS, Vitis acceleration, XRT and performance profiling.
 
 ### [07 · Video and Edge AI](07-video-edge-ai/)
 
