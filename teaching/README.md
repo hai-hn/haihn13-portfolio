@@ -22,7 +22,7 @@ I teach digital design and semiconductor IC design through hands-on FPGA project
 
 ## FPGA and SoC curriculum
 
-The catalog includes independently developed course syllabi alongside 9 remaining Vietnamese reference course summaries based on AMD/Xilinx training materials. Some reference materials on Drive may require access.
+The catalog includes independently developed course syllabi alongside 6 remaining Vietnamese reference course summaries based on AMD/Xilinx training materials. Some reference materials on Drive may require access.
 
 ### [01 · Verilog HDL – Digital Design and FPGA Fundamentals](01-verilog-hdl-digital-design/)
 
@@ -36,13 +36,9 @@ The catalog includes independently developed course syllabi alongside 9 remainin
 
 [View the 16-module course outline](04-vivado-design-suite/) · 41 planned labs covering FPGA implementation, XDC, STA, timing closure, power, advanced implementation, IP integration, Tcl and debugging.
 
-### [05 · Zynq system integration](05-zynq-embedded/)
+### [05 · Zynq SoC Architecture and Embedded Systems Design](05-zynq-embedded/)
 
-| Course | AMD code | Days | Lectures | Lab |
-|---|---|---:|---:|---:|
-| [Zynq SoC System Architecture](05-zynq-embedded/07-zynq-soc-system-architecture/) | EMBD-ZSA | 2 | 28 | 10 |
-| [Embedded Systems Design](05-zynq-embedded/08-embedded-systems-design/) | EMBD-HW | 2 | 20 | 10 |
-| [Embedded Systems Software Design](05-zynq-embedded/09-embedded-systems-software-design/) | EMBD-SW | 3 | 20 | 12 |
+[View the 16-module course outline](05-zynq-embedded/) · 40 planned labs covering PS/PL integration, AXI, interrupts, DMA, Vitis, BSP, boot and system-level debugging.
 
 ### [06 · Embedded Linux and hardware acceleration](06-linux-acceleration/)
 
