@@ -21,7 +21,7 @@ Selected engineering case studies and educational labs covering RTL design, FPGA
 - [Development boards](development-boards/) — [MicroZed 7010 · 1 GB DDR3](development-boards/microzed/) · [Blackfin BF533 EZ-KIT Lite](development-boards/adsp-bf533-ezkit/) · [Blackfin BF548 EZ-KIT Lite](development-boards/adsp-bf548-ezkit/) · [BeagleBone Black](development-boards/beaglebone-black/) · [Hi3520D DVR](development-boards/hi3520d/) · [STM32 NUCLEO-H743ZI2 (reference)](development-boards/stm32/)
 - [PCB design](pcb-design/) — [Blackfin IP PBX voice interface](pcb-design/blackfin-bf533-ip-pbx/) · [SunOcean PowerPBX AM335x core board](pcb-design/powerpbx-am335x-coreboard/)
 - [IoT modules](iot-modules/)
-- [Teaching](teaching/) — [FPGA and SoC curriculum](teaching/#fpga-and-soc-curriculum) · Independent Verilog, SystemVerilog, Vivado, Zynq SoC, Embedded Linux/FPGA acceleration and Video/Edge AI course syllabi · [Labs](teaching/labs/)
+- [Teaching](teaching/) — [FPGA and SoC curriculum](teaching/#fpga-and-soc-curriculum) · [FPT Jetking teaching experience](teaching/fpt-jetking-chip-design/) · Independent Verilog, SystemVerilog, Vivado, Zynq SoC, Embedded Linux/FPGA acceleration and Video/Edge AI course syllabi · [Labs](teaching/labs/)
 
 ## Publication status
 

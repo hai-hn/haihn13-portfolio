@@ -4,6 +4,12 @@
 
 I teach digital design and semiconductor IC design through hands-on FPGA projects. Students start with Verilog RTL and simulation, then move to SystemVerilog verification, FPGA implementation in Vivado, and hardware/software integration on Zynq.
 
+## Professional teaching experience
+
+[**FPT Jetking — Higher Diploma in Chip Design**](fpt-jetking-chip-design/) · Lecturer, 2024–Present
+
+A two-year, four-semester chip design program covering electronics, digital design, HDL/EDA, FPGA, verification and SoC design. My teaching and mentoring focus is on practical FPGA design, functional verification and embedded systems.
+
 ## What students build and verify
 
 | Topic | Lab work |
