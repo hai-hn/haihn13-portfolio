@@ -4,9 +4,11 @@
 
 The FX08 reference design shown below uses eight single-channel Si3210/Si3201 modules. The BF533 carries PCM audio over SPORT0 and selects modules through the CPLD over SPORT1.
 
-[![FX08 reference architecture with eight FXS modules, BF533 interfaces, CPLD slot selection and memory map](../../pcb-design/blackfin-bf533-ip-pbx/images/fx08-astfin2.svg)](../../pcb-design/blackfin-bf533-ip-pbx/images/fx08-astfin2.svg)
+[![FX08 reference architecture with eight FXS modules, BF533 interfaces, CPLD slot selection](../../pcb-design/blackfin-bf533-ip-pbx/images/fx08-astfin2.png)](../../pcb-design/blackfin-bf533-ip-pbx/images/fx08-astfin2.png)
 
-[Full-size diagram (SVG)](../../pcb-design/blackfin-bf533-ip-pbx/images/fx08-astfin2.svg) · [FX08 schematic (PDF)](../../pcb-design/blackfin-bf533-ip-pbx/schematic/FX08.pdf)
+[Full-size diagram (PNG)](../../pcb-design/blackfin-bf533-ip-pbx/images/fx08-astfin2.png) · [Technical reference (SVG)](../../pcb-design/blackfin-bf533-ip-pbx/images/fx08-astfin2.svg) · [FX08 schematic (PDF)](../../pcb-design/blackfin-bf533-ip-pbx/schematic/FX08.pdf)
+
+> Diagram note: the illustration's upper caption says SPORT1 for PCM, while the Astfin2 driver and schematic reference identify SPORT0 as the PCM path and SPORT1 as the module-selection control path. The original SVG remains available for technical reference.
 
 **My eight-port design.** I designed a four-layer Blackfin mainboard in Cadence OrCAD / Allegro, ported uClinux and integrated Asterisk. Four plug-in Si32260 modules provide two FXS ports each. The integration challenge was to keep audio moving in both directions while the software handled line events and call setup.
 

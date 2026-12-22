@@ -10,9 +10,11 @@
 
 The FX08 has eight module headers. The diagram below shows eight single-channel FXS modules, each with a Si3210 and a Si3201. To trace the FX08 connections, follow the BF533 on page 2 and the CPLD on page 3 to the module headers on page 5 and the telephone jacks on page 6.
 
-[![FX08 with eight single-channel FXS modules, BF533 SPORT connections, CPLD slot selection and memory map](images/fx08-astfin2.svg)](images/fx08-astfin2.svg)
+[![FX08 with eight single-channel FXS modules, BF533 SPORT connections, CPLD slot selection](images/fx08-astfin2.png)](images/fx08-astfin2.png)
 
-[Full-size diagram (SVG)](images/fx08-astfin2.svg) · [High-resolution PNG](images/fx08-astfin2.png)
+[Full-size diagram (PNG)](images/fx08-astfin2.png) · [Technical reference (SVG)](images/fx08-astfin2.svg)
+
+> Diagram note: the illustration's upper caption says SPORT1 for PCM, while the Astfin2 driver and schematic reference identify SPORT0 as the PCM path and SPORT1 as the module-selection control path. The original SVG remains available for technical reference.
 
 The diagram shows how the Astfin2 0.4.0 driver selects each FX08 module through the CPLD over SPORT1 while SPORT0 carries PCM audio. The schematic specifies 256 MiB of NAND, while the kernel configuration declares 512 MiB. Check the installed device before using the partition offsets.
 
