@@ -1,54 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-labelledby="title desc">
-<title id="title">MicroBlaze FPGA-based SoC — AXI reference architecture</title>
-<desc id="desc">MicroBlaze connects to local BRAM through separate instruction and data local memory buses, to external memory and peripherals through AXI, and to JTAG through MDM. An interrupt controller sends an interrupt to the processor.</desc>
-<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#294662"/></marker></defs>
-<rect width="1000" height="600" fill="#ffffff"/>
-<g font-family="Arial, Helvetica, sans-serif" fill="#18324c" font-size="15">
-<text x="24" y="32" font-size="23" font-weight="bold">MicroBlaze FPGA-based SoC</text>
-<text x="24" y="55" font-size="14" fill="#52677b">Conceptual modern AXI configuration · optional blocks depend on configuration</text>
-<rect x="24" y="76" width="952" height="469" fill="#f8fafc" stroke="#8394a5" stroke-width="1.5"/>
-<text x="40" y="99" font-size="13" font-weight="bold" fill="#52677b">FPGA</text>
-<g stroke="#294662" stroke-width="2" fill="none" stroke-linejoin="miter">
-<path d="M360 149 H338 V136 H322"/>
-<path d="M360 182 H338 V205 H322"/>
-<path d="M210 136 H180 V166 H160"/>
-<path d="M210 205 H180 V203 H160"/>
-<path d="M640 149 H710"/>
-<path d="M875 149 H976 V149 H990"/>
-<path d="M500 220 V278"/>
-<path d="M500 332 V369 H147 V394 M500 369 H383 V394 M500 369 H620 V394 M620 369 H854 V394"/>
-<path d="M147 458 V574"/>
-<path d="M930 426 H956 V246 H666 V182 H641" marker-end="url(#arrow)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="504" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+<title id="title">MicroBlaze processor subsystem</title><desc id="desc">Modern AXI-based conceptual MicroBlaze system with separate local memory paths to dual-port BRAM, debug logic, external DDR and memory mapped peripherals.</desc>
+<defs><marker id="b" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6Z" fill="#2563eb"/></marker><marker id="g" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6Z" fill="#059669"/></marker><marker id="s" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#475569"/></marker></defs>
+<rect width="1000" height="420" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="12" y="40" width="976" height="323" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"/><text x="12" y="27" font-size="16" font-weight="bold" fill="#334155">FPGA — MICROBLAZE PROCESSOR SUBSYSTEM (AXI REFERENCE)</text>
+<g fill="none" stroke-width="2">
+<g stroke="#2563eb" marker-end="url(#b)" marker-start="url(#b)"><path d="M395 85 H346"/><path d="M395 139 H346"/><path d="M196 85 H150"/><path d="M196 139 H150"/><path d="M525 165 V203"/><path d="M145 253 V285"/><path d="M381 253 V285"/><path d="M619 253 V285"/><path d="M855 253 V285"/></g>
+<path d="M655 112 H776" stroke="#475569" marker-end="url(#s)"/>
+<path d="M960 315 H975 V176 H675 V140 H655" stroke="#475569" stroke-dasharray="6 4" marker-end="url(#s)"/>
+<path d="M145 345 V380" stroke="#059669" marker-start="url(#g)" marker-end="url(#g)"/>
 </g>
-<g fill="#e8f0f8" stroke="#294662" stroke-width="1.6">
-<rect x="360" y="116" width="280" height="104" fill="#24486b"/>
-<rect x="44" y="140" width="116" height="88"/>
-<rect x="210" y="116" width="112" height="40"/>
-<rect x="210" y="185" width="112" height="40"/>
-<rect x="710" y="116" width="165" height="66"/>
-<rect x="75" y="394" width="144" height="64"/>
-<rect x="311" y="394" width="144" height="64"/>
-<rect x="548" y="394" width="144" height="64"/>
-<rect x="778" y="394" width="152" height="64"/>
-<rect x="75" y="557" width="144" height="30" fill="#edf3f8"/>
+<g fill="#fff" stroke="#64748b" stroke-width="1.4">
+<rect x="28" y="60" width="122" height="105"/><rect x="196" y="63" width="150" height="44"/><rect x="196" y="117" width="150" height="44"/><rect x="395" y="60" width="260" height="105" fill="#eff6ff" stroke="#2563eb" stroke-width="1.7"/>
+<rect x="776" y="80" width="180" height="64"/><rect x="40" y="203" width="920" height="50"/>
+<rect x="40" y="285" width="210" height="60"/><rect x="276" y="285" width="210" height="60"/><rect x="514" y="285" width="210" height="60"/><rect x="750" y="285" width="210" height="60"/><rect x="40" y="380" width="210" height="30"/>
 </g>
-<rect x="285" y="278" width="430" height="54" fill="#d8eae8" stroke="#286b67" stroke-width="1.8"/>
-<g text-anchor="middle">
-<text x="500" y="143" font-size="18" font-weight="bold" fill="#fff">MicroBlaze CPU</text>
-<text x="500" y="167" fill="#fff">Pipeline · ALU · Register file</text>
-<text x="500" y="192" fill="#fff">I/D cache · MMU (optional)</text>
-<text x="102" y="175" font-weight="bold">Dual-port</text><text x="102" y="198" font-weight="bold">BRAM</text>
-<text x="266" y="141" font-size="13">ILMB ctrl.</text>
-<text x="266" y="210" font-size="13">DLMB ctrl.</text>
-<text x="792" y="143" font-weight="bold">MDM</text><text x="792" y="162" font-size="13">Debug module</text>
-<text x="933" y="139" font-size="13">JTAG</text>
-<text x="500" y="311" font-size="18" font-weight="bold">AXI Interconnect / SmartConnect</text>
-<text x="147" y="420" font-weight="bold">Memory</text><text x="147" y="441">controller</text>
-<text x="383" y="420" font-weight="bold">UART / GPIO</text><text x="383" y="441">SPI / I2C</text>
-<text x="620" y="420" font-weight="bold">Custom RTL IP</text><text x="620" y="441">AXI slave</text>
-<text x="854" y="420" font-weight="bold">Interrupt</text><text x="854" y="441">controller</text>
-<text x="147" y="578" font-weight="bold">External DDR</text>
+<g fill="#1e293b" font-size="15" text-anchor="middle">
+<text x="89" y="104">Local BRAM<tspan x="89" dy="18">dual-port</tspan></text><text x="271" y="90">ILMB controller</text><text x="271" y="144">DLMB controller</text>
+<text x="525" y="86" font-size="18" font-weight="bold">MicroBlaze CPU</text><text x="525" y="111">Pipeline · ALU · registers</text><text x="525" y="135">Optional cache / MMU</text><text x="866" y="107">MDM / JTAG<tspan x="866" dy="18">debug</tspan></text>
+<text x="500" y="233" font-weight="bold">AXI INTERCONNECT</text>
+<text x="145" y="311">DDR memory<tspan x="145" dy="18">controller</tspan></text><text x="381" y="311">UART / GPIO<tspan x="381" dy="18">peripheral IP</tspan></text><text x="619" y="311">Timer / custom RTL<tspan x="619" dy="18">peripheral IP</tspan></text><text x="855" y="311">Interrupt<tspan x="855" dy="18">controller</tspan></text><text x="145" y="400">External DDR memory</text>
 </g>
-<g font-size="13" fill="#52677b"><text x="511" y="253">AXI instruction / data paths</text><text x="706" y="237">IRQ to processor</text><text x="651" y="137">Debug</text><text x="40" y="515">Local boot memory and system memory are separate paths; the physical memory map is design-specific.</text></g>
-</g>
-</svg>
+<text x="692" y="169" font-size="12" fill="#475569">Interrupt</text>
+</g></svg>
