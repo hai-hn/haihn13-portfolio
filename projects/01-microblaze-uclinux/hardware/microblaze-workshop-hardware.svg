@@ -1,40 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="468" viewBox="0 0 1000 390" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="482" viewBox="0 0 1000 402" role="img" aria-labelledby="title desc">
 <title id="title">MicroBlaze workshop hardware — EDK 8.1 Lab 2</title>
 <desc id="desc">Compact horizontal local memory subsystem at the left of MicroBlaze 4.00.a; instruction and data LMB controllers share 32 KiB BRAM. OPB v2.0 connects its peripherals below the processor.</desc>
 <defs>
 <marker id="blue" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#2563eb"/></marker>
 <marker id="green" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#059669"/></marker>
 </defs>
-<rect width="1000" height="390" fill="#fff"/>
+<rect width="1000" height="402" fill="#fff"/>
 <g font-family="Arial, Helvetica, sans-serif">
-<g fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"><rect x="12" y="54" width="340" height="146"/><rect x="365" y="181" width="623" height="199"/></g>
-<g font-size="16" font-weight="bold" fill="#334155"><text x="12" y="42">LMB</text><text x="365" y="169">OPB PERIPHERALS</text></g>
+<g fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"><rect x="12" y="66" width="340" height="122"/><rect x="365" y="193" width="623" height="199"/></g>
+<g font-size="16" font-weight="bold" fill="#334155"><text x="12" y="54">LMB</text><text x="365" y="181">OPB PERIPHERALS</text></g>
 <g fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#blue)">
-<path d="M415 96 H373 V91 H337"/><path d="M415 128 H373 V157 H337"/>
-<path d="M185 91 H165 V113 H143"/><path d="M185 157 H165 V143 H143"/>
+<path d="M415 102 H337"/><path d="M415 152 H337"/>
+<path d="M185 102 H165 V113 H143"/><path d="M185 152 H165 V141 H143"/>
 </g>
 <g fill="none" stroke="#059669" stroke-width="2" marker-end="url(#green)">
-<path d="M560 144 V160 H676 V197"/>
-<path d="M431 235 V260"/><path d="M553 235 V260"/><path d="M675 235 V260"/><path d="M797 235 V260"/><path d="M919 235 V260"/><path d="M797 317 V334"/>
+<path d="M560 159 V172 H676 V209"/>
+<path d="M431 247 V272"/><path d="M553 247 V272"/><path d="M675 247 V272"/><path d="M797 247 V272"/><path d="M919 247 V272"/><path d="M797 329 V346"/>
 </g>
 <g fill="#fff" stroke="#64748b" stroke-width="1.4">
-<rect x="28" y="101" width="115" height="54"/>
-<rect x="185" y="64" width="152" height="54"/><rect x="185" y="130" width="152" height="54"/>
-<rect x="415" y="80" width="172" height="64" fill="#eff6ff" stroke="#2563eb" stroke-width="1.7"/>
-<rect x="380" y="197" width="593" height="38" fill="#f0fdf4" stroke="#059669"/>
-<rect x="375" y="260" width="112" height="57"/><rect x="497" y="260" width="112" height="57"/><rect x="619" y="260" width="112" height="57"/><rect x="741" y="260" width="112" height="57"/><rect x="863" y="260" width="112" height="57"/><rect x="741" y="334" width="112" height="32"/>
+<rect x="28" y="100" width="115" height="54"/>
+<rect x="185" y="80" width="152" height="44"/><rect x="185" y="130" width="152" height="44"/>
+<rect x="415" y="95" width="172" height="64" fill="#eff6ff" stroke="#2563eb" stroke-width="1.7"/>
+<rect x="380" y="209" width="593" height="38" fill="#f0fdf4" stroke="#059669"/>
+<rect x="375" y="272" width="112" height="57"/><rect x="497" y="272" width="112" height="57"/><rect x="619" y="272" width="112" height="57"/><rect x="741" y="272" width="112" height="57"/><rect x="863" y="272" width="112" height="57"/><rect x="741" y="346" width="112" height="32"/>
 </g>
 <g fill="#1e293b" font-size="14" text-anchor="middle">
-<text x="85.5" y="122">Shared 32 KiB<tspan x="85.5" dy="17">BRAM</tspan></text>
-<text x="261" y="87">Instruction BRAM<tspan x="261" dy="17">controller</tspan></text>
-<text x="261" y="153">Data BRAM<tspan x="261" dy="17">controller</tspan></text>
-<text x="501" y="107" font-size="17" font-weight="bold">MicroBlaze</text><text x="501" y="127">4.00.a</text>
-<text x="676" y="220" font-size="15" font-weight="bold">OPB v2.0</text>
-<text x="431" y="284">UARTLite<tspan x="431" dy="17">and GPIO</tspan></text>
-<text x="553" y="276">Timers and<tspan x="553" dy="16">interrupt</tspan><tspan x="553" dy="16">controller</tspan></text>
-<text x="675" y="284">LCD<tspan x="675" dy="17">controller</tspan></text>
-<text x="797" y="276">Custom<tspan x="797" dy="16">memory</tspan><tspan x="797" dy="16">controller</tspan></text>
-<text x="919" y="284">Debug<tspan x="919" dy="17">module</tspan></text>
-<text x="797" y="354">mem_block</text></g>
-<g font-size="12"><text x="378" y="87" fill="#2563eb">ILMB</text><text x="378" y="151" fill="#2563eb">DLMB</text><text x="689" y="190" fill="#059669">IOPB and DOPB</text></g>
+<text x="85.5" y="121">Shared 32 KiB<tspan x="85.5" dy="17">BRAM</tspan></text>
+<text x="261" y="98">Instruction BRAM<tspan x="261" dy="17">controller</tspan></text>
+<text x="261" y="148">Data BRAM<tspan x="261" dy="17">controller</tspan></text>
+<text x="501" y="122" font-size="17" font-weight="bold">MicroBlaze</text><text x="501" y="142">4.00.a</text>
+<text x="676" y="232" font-size="15" font-weight="bold">OPB v2.0</text>
+<text x="431" y="296">UARTLite<tspan x="431" dy="17">and GPIO</tspan></text>
+<text x="553" y="288">Timers and<tspan x="553" dy="16">interrupt</tspan><tspan x="553" dy="16">controller</tspan></text>
+<text x="675" y="296">LCD<tspan x="675" dy="17">controller</tspan></text>
+<text x="797" y="288">Custom<tspan x="797" dy="16">memory</tspan><tspan x="797" dy="16">controller</tspan></text>
+<text x="919" y="296">Debug<tspan x="919" dy="17">module</tspan></text>
+<text x="797" y="366">mem_block</text></g>
+<g font-size="12"><text x="365" y="94" fill="#2563eb">ILMB</text><text x="365" y="144" fill="#2563eb">DLMB</text><text x="689" y="202" fill="#059669">IOPB and DOPB</text></g>
 </g></svg>
