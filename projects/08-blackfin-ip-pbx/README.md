@@ -20,7 +20,9 @@ I built the PBX firmware from **Astfin2 0.4.0**. The [build and driver walkthrou
 
 ## How a call moves through the system
 
-[![Blackfin IP PBX bidirectional voice and SLIC control paths](images/blackfin-pbx-call-flow.png)](images/blackfin-pbx-call-flow.png)
+<p align="center">
+  <a href="images/blackfin-pbx-call-flow.png"><img src="images/blackfin-pbx-call-flow.png" alt="Blackfin IP PBX bidirectional voice and SLIC control paths" width="480"></a>
+</p>
 
 **Voice path.** Each Si32260 converts analog speech to PCM samples. SPORT receives the shared TDM stream and DMA moves samples into memory. The transmit path carries playback samples back to the corresponding telephone line.
 
