@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+<title id="title">Layered SystemVerilog testbench architecture</title>
+<desc id="desc">The generator supplies transactions to both the driver and reference model. The monitor observes DUT output; the scoreboard compares actual and expected results.</desc>
+<defs>
+<marker id="gray" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#475569"/></marker>
+<marker id="blue" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#2563eb"/></marker>
+<marker id="green" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#059669"/></marker>
+</defs>
+<rect width="1000" height="280" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<g fill="none" stroke-width="2">
+<path d="M140 135 H172" stroke="#475569" marker-end="url(#gray)"/>
+<path d="M310 135 H330 V76 H350" stroke="#2563eb" marker-end="url(#blue)"/>
+<path d="M480 76 H510" stroke="#2563eb" marker-end="url(#blue)"/>
+<path d="M640 76 H670" stroke="#2563eb" marker-end="url(#blue)"/>
+<path d="M810 76 H830 V120 H850" stroke="#2563eb" marker-end="url(#blue)"/>
+<path d="M330 135 V215 H510" stroke="#059669" marker-end="url(#green)"/>
+<path d="M640 215 H830 V150 H850" stroke="#059669" marker-end="url(#green)"/>
+</g>
+<circle cx="330" cy="135" r="3.5" fill="#475569"/>
+<g fill="#fff" stroke="#64748b" stroke-width="1.4">
+<rect x="20" y="105" width="120" height="60"/>
+<rect x="172" y="105" width="138" height="60"/>
+<rect x="350" y="46" width="130" height="60"/>
+<rect x="510" y="46" width="130" height="60" fill="#eff6ff" stroke="#2563eb" stroke-width="1.7"/>
+<rect x="670" y="46" width="140" height="60"/>
+<rect x="510" y="185" width="130" height="60"/>
+<rect x="850" y="105" width="130" height="60" fill="#f8fafc" stroke="#334155" stroke-width="1.7"/>
+</g>
+<g text-anchor="middle" font-size="17" fill="#1e293b">
+<text x="80" y="141">Test</text><text x="241" y="141">Generator</text>
+<text x="415" y="82">Driver</text><text x="575" y="82" font-weight="bold">DUT</text><text x="740" y="82">Monitor</text>
+<text x="575" y="211">Reference<tspan x="575" dy="19">model</tspan></text>
+<text x="915" y="141" font-weight="bold">Scoreboard</text>
+</g>
+<g font-size="14">
+<text x="350" y="202" fill="#059669">Input transaction</text>
+<text x="842" y="88" fill="#2563eb">Actual results</text>
+<text x="672" y="202" fill="#059669">Expected results</text>
+</g>
+</g>
+</svg>

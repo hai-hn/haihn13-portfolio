@@ -114,16 +114,9 @@ This course builds on Verilog RTL design and introduces functional verification 
 
 The central exercise is a pure SystemVerilog layered testbench, with transactions passed from generator to driver, DUT observations collected by a monitor, and actual results compared against a reference model in the scoreboard. It prepares learners for UVM without requiring the framework.
 
-```mermaid
-flowchart LR
-    T[Test] --> G[Generator]
-    G --> D[Driver]
-    D --> DUT[DUT]
-    DUT --> M[Monitor]
-    G --> R[Reference model]
-    R --> S[Scoreboard]
-    M --> S
-```
+<p align="center">
+  <img src="images/layered-systemverilog-testbench.svg" alt="Layered SystemVerilog testbench architecture with expected and actual results" width="650">
+</p>
 
 ### Module 9 — SystemVerilog Assertions (SVA) (10 hours)
 - M9L1 — Introduction to Assertion-Based Verification
