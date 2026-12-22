@@ -25,7 +25,9 @@ The course emphasizes Zynq-7000 and Zynq UltraScale+ MPSoC, with soft-core proce
 
 ## PS/PL integration architecture
 
-![Zynq SoC PS/PL integration architecture](images/zynq-ps-pl-architecture.svg)
+<p align="center">
+  <img src="images/zynq-ps-pl-architecture.svg" alt="Zynq SoC PS/PL integration architecture" width="650">
+</p>
 
 The diagram is conceptual. Port names, interconnect behavior and coherency mechanisms differ across device families.
 
